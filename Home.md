@@ -2,4 +2,10 @@
 
 The UHH2 analysis framework is the successor of the [UHHAnalysis Framework](https://github.com/UHHAnalysis/), meant to be used for 13 TeV data with CMSSW7X. Like UHHAnalysis, it also uses SFrame to process data locally; however, it is not as tightly coupled to SFrame and in fact also allows to run the same code within CMSSW directly.
 
-More details on the installation and code can be found on a separate page.
+For installing and compiling, see [[Installation|Install]].
+
+See the [[Running|Running]] page for a step-by-step introduction how to actually run over data; it will use the example code.
+
+The code structure and conventions are discussed at [[Code Structure|Code]], which also explains the choices made.
+
+Finally, a separate page discusses [[Performance|Performance]] -- both in terms of data size and runtime -- which can help estimating the time required for certain workflows.
