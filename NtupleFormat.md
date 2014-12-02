@@ -6,3 +6,4 @@ The ROOT ntuple format is the same as for `UHHAnalysis`. However, 13TeV data ana
 
 Currently proposed changes (i.e. against current master) are:
  * Change the jet data format, adding a new b-tagging discriminator value for the "classical" CSV discriminator value (currently, only CSVIVFV2 and CSVMVA are saved).
+ * Change electron (lepton?) format to save other ids, specifically the PHYS14 electron ids directly as booleans.
