@@ -12,7 +12,15 @@ Apart from the central classes just discussed, some helper classes exist to help
  * `Selection`: This is a base class for event selection. The `AndSelection` is a special implementation of `Selection` which also creates a cutflow histogram.
  * Finally, please implement all object ids (lepton ids, b-tagging, etc.) as functions with the signature `bool my_id(const Object & obj, const Event & event)`. This allows re-using ids at many different places. As an example, look at the ids in `common`; note that `common/ObjectIdUtils.h` contains some typedefs like `MuonId`, `JetId`, etc. which allow to save objects conforming to the above interface.
 
-# Code Structure and Conventions
+# Starting a new Analysis
+
+To start a new analysis request a new repository in the `UHH2` group and create a new subdirectory of the same name in `UHH2`.
+
+The minimal reasonable contents of a new analysis directory is a `Makefile` and an implementation of a new class `AnalysisModule` (in `src/...`), and an xml configuration which refers to that new class. Make sure to set the `LIBRARY` variable in the `Makefile` correctly (=to a unique name corresponding to the directory name).
+
+A good starting point is the `examples` directory.
+
+# Code Structure
 
 This section discusses the file structure of the code.
 
