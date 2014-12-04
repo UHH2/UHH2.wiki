@@ -7,7 +7,9 @@ The central classes in UHH2 are:
 
 These classes are defined in `core/include/Event.hpp` and `core/include/analysismodule.hpp`. The details for these classes are documented in the header; here, only the "big picture" will be discussed.
 
-To start a new analysis, it is a good idea to start a new subdirectory. Use the `examples` as a template, but change the `Makefile` to use a unique value for `LIBRARY`, which controls the shared object file name, as discussed in the next section.
+Apart from the central classes just discussed, some helper classes exist to help with certain common tasks:
+ * `Hists`: This is an abstract base class for filling histograms. Derived classes have to implement a `fill` method and have access to a `book` method. All histograms booked by an instance of `Hists` will be created in the same directory in the output file.
+ * `Selection`: This is a base class for event selection. The `AndSelection` is a special implementation of `Selection` which also creates a cutflow histogram.
 
 # Code Structure and Conventions
 
@@ -22,6 +24,7 @@ The subdirectories of `UHH2` contain:
 
 All subdirectories containing code have the include files in `include` and the C++ source code in `src`. A special case is `NtupleWriter` which is the only package also providing code to be compiled within CMSSW only; it is located in `plugins`.
 
+# Notes on Build System
+
 The two-level directory structure is a result of the desire to be able to build the same code either within CMSSW via `scram` and also to build it for SFrame via `make`. It also allows to create analysis-specific subdirectories which helps to stay out of each other's way when creating new analyses and testing stuff. Within the two-level directory structure, `src`, `include` contain the C++ cource and include files, respectively; this is also to follow the CMSSW convention to allow building via `scram`. Therefore, please stick to the structure for new code, unless you want to do something special (such as creating code build only in CMSSW or only in SFrame, which should be rarely necessary).
 
-When creating a new subdirectory, make sure to also create an appropriate `BuildFile.xml` and `Makefile`; you can use the files in the `examples` directory as template. One important thing to adapt is the `LIBRARY` variable in the `Makefile` which controls the name of the shared-object file. Please stick to the naming conventions, i.e. use `SUHH2<subdirname>` (you might notice that this is slightly different from CMSSW, which uses `UHH2<subdirname>` as library name. This difference is intentional and avoids name clashes between library names built for SFrame and built for CMSSW).
