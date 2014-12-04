@@ -6,8 +6,8 @@ Note that currently, the new `UHH2` framework uses the exact same ntuple format 
 
 For installing and compiling, see [[Installation|Install]].
 
-See the [[Running|Running]] page for a step-by-step introduction how to actually run over data; it will use the example code.
+The code structure and conventions are discussed at [[Code Structure|Code]], which also explains the choices made. This page also explains how to start a new analysis.
 
-The code structure and conventions are discussed at [[Code Structure|Code]], which also explains the choices made.
+See the [[Running|Running]] page for a step-by-step introduction how to actually run over data; it will use the example code.
 
 Finally, a separate page discusses [[Performance|Performance]] -- both in terms of data size and runtime -- which can help estimating the time required for certain workflows.
