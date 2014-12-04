@@ -10,6 +10,7 @@ These classes are defined in `core/include/Event.hpp` and `core/include/analysis
 Apart from the central classes just discussed, some helper classes exist to help with certain common tasks:
  * `Hists`: This is an abstract base class for filling histograms. Derived classes have to implement a `fill` method and have access to a `book` method. All histograms booked by an instance of `Hists` will be created in the same directory in the output file.
  * `Selection`: This is a base class for event selection. The `AndSelection` is a special implementation of `Selection` which also creates a cutflow histogram.
+ * Finally, please implement all object ids (lepton ids, b-tagging, etc.) as functions with the signature `bool my_id(const Object & obj, const Event & event)`. This allows re-using ids at many different places. As an example, look at the ids in `common`; note that `common/ObjectIdUtils.h` contains some typedefs like `MuonId`, `JetId`, etc. which allow to save objects conforming to the above interface.
 
 # Code Structure and Conventions
 
