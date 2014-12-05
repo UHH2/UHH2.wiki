@@ -29,6 +29,8 @@ As a rule, `GenericEvent` is only accessible at time of setup, i.e. during const
 
 ### Implementation
 
-Internally, the framework mostly deals with methods from `GenericEvent`. This means that _all_ event input to be read from the input rot file and _all_ event output to be written to the output tree are saved as data members in the `GenericEvent`. To allow also the direct access, the two are synchronized:
+Internally, the framework mostly deals with methods from `GenericEvent`, and then synchronizes with `Event` only when needed. In particular, this means that _all_ event input to be read from the input file and _all_ event output to be written to the output file are saved as data members in the `GenericEvent`. This also means that the very same data can be accessed in multiple ways. For example, jets can be accessed both via `Event::jets`, but also via the `GenericEvent` methods using a `Handle` constructed with the name "jets". The convention is that the name of the `Handle` is the same as the member name in the `Event` class.
+
+The two ways of accessing data have to be synchronized. This is achieved by:
  * after reading an event from disk (into `GenericEvent`), the data is copied into `Event` as required. This is only required for plain data, as the pointers of `Event` point to the data members of `GenericEvent`. This coupling of the `Event` pointers to the `GenericEvent` content is the reason for the rule never to change the pointers directly, as this would break the coupling.
  * just before writing to disk (from `GenericEvent`), the `GenericEvent` content is set to the content of `Event`. This only affects plain data, as the pointers always point to the `GenericEvent` anyway.
