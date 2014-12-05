@@ -1,0 +1,34 @@
+# Event Class
+
+The `Event` class is a central class in this framework and provides access to (read and modify) the event content; it is passed to the `process` method of an `AnalysisModule`. This page explains how the `Event` class can be used.
+
+Broadly, there are two ways how data is stored in the `Event` container: as direct data members for accessing common data and via the mechanisms provided by `GenericEvent`, the base class of `Event` (triggers are a somewhat special case which is considered a part of the "direct data members" here). The main reason for having two different mechanisms is because it allows combining the simplicity of a "simple struct" approach of the `Event` container with the power of the `GenericEvent` which allows to store data of arbitrary types. It is expected that many analyses do not need `GenericEvent` at all and it is enough to use the members of `Event`.
+
+With this parallel structure of `Event`, however, it is good to know the rules and conventions which governs the access and how to use the `Event` class efficiently.
+
+## Direct Data Access
+
+The first way of accessing event data is via the data members a defined in `UHH2/core/include/Event.h`. This comprises basic event information such as runid, eventid, but also jets, electrons, muons, etc. The `AnalysisModule` can read and also modify the event content using the data members. However, there is one **important rule**: never change the data members **pointers**, only change the content pointed-to. This means code like this is forbidden:
+```
+event.jets = new vector<Jet>();
+```
+The reason is that this will break synchronization assumptions with `GenericEvent`, which are explained in the next section. Instead of the above, change the thing pointed-to instead:
+```
+*event.jets = vector<Jet>();
+```
+
+### Trigger Access
+
+A special case is accessing trigger information: As the set of triggers can change from run to run, a mapping between trigger names (string "HLT_...") and trigger indices, i.e. the index into the vector of booleans which is stored for each event, has to be handled efficiently. This is done in the `Event` class by providing the `get_trigger_index`, `passes_trigger` and `lookup_trigger` methods in the `Event` class; see the documentation in the header file for usage instructions.
+
+## Access via GenericEvent
+
+The `GenericEvent` can be used to save arbitrary data in the `Event` container. Saving a new data member in the `GenericEvent` is a two-step process: first, the member has to be _declared_ via the `GenericEventStructure`; this usually happens behind-the-scenes when using `Context::declare_event_input` and `Context::declare_event_output`. The result of declaring an member of type `T` is a `Event::Handle<T>`. With this `Handle`, one can get or set the value of the `GenericEvent`.
+
+As a rule, `GenericEvent` is only accessible at time of setup, i.e. during construction of `AnalysisModule`. At this time, all event members have to be declared. Once the `Event` is created, it is not possible to add new members.
+
+### Implementation
+
+Internally, the framework mostly deals with methods from `GenericEvent`. This means that _all_ event input to be read from the input rot file and _all_ event output to be written to the output tree are saved as data members in the `GenericEvent`. To allow also the direct access, the two are synchronized:
+ * after reading an event from disk (into `GenericEvent`), the data is copied into `Event` as required. This is only required for plain data, as the pointers of `Event` point to the data members of `GenericEvent`. This coupling of the `Event` pointers to the `GenericEvent` content is the reason for the rule never to change the pointers directly, as this would break the coupling.
+ * just before writing to disk (from `GenericEvent`), the `GenericEvent` content is set to the content of `Event`. This only affects plain data, as the pointers always point to the `GenericEvent` anyway.
