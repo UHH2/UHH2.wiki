@@ -12,7 +12,8 @@ sframe_main config/Example.xml
 
 This will construct the `ExampleModule` class (which is an implementation of the abstract `AnalysisModule`) and execute its `process` method each time.
 
-Note that the SFrame xml file is used to specify options for the input and output, including details of running, such as whether to run in a single process or in multiple processes ("proof lite"; see comments in the xml file). The SFrame Cycle name should always be `uhh2::AnalysisModuleRunner`; which `AnalysisModule` to run is controlled by the `AnalysisModule` configuration.
+For available options, see the comments in `UHH2/examples/config/Example.xml`. In particular, the options in the `UserConfig` section in the xml file control which branches are read and which `AnalysisModule` is run. Besides these `UHH2`-specific options, the xml files are usual SFrame xml configurations, so in particular for specifying the input dataset, running mode (local vs. proof), logging and other things, refer to the SFrame documentation. Some comments for frequently used options exist in `Example.xml`.
+
 
 ### Miscellaneous notes for running SFrame
 
