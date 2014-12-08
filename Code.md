@@ -14,11 +14,15 @@ Apart from the central classes just discussed, some helper classes exist to help
 
 # Starting a new Analysis
 
-To start a new analysis request a new repository in the `UHH2` group and create a new subdirectory of the same name in `UHH2`.
+To start a new analysis, choose a unique new name for the analysis, which serves both as repository name in github and as subdirectory name in `UHH2`. The name should be able to tell people what it is about; here, we use `ZPrimeToTTbar`. Using that name, you can create a (almost) minimal analysis directory by running
 
-The minimal reasonable contents of a new analysis directory is a `Makefile` and an implementation of a new class `AnalysisModule` (in `src/...`), and an xml configuration which refers to that new class. Make sure to set the `LIBRARY` variable in the `Makefile` correctly (=to a unique name corresponding to the directory name).
+```
+./create-new-analysis ZPrimeToTTbar
+```
 
-A good starting point is the `examples` directory.
+This will copy some of the code in `examples`, reanaming the classes and make adaptions in the new `ZPrimeToTTbar/Makefile` such that you can immediately start modifying the code in `ZPrimeToTTbar/src/ZPrimeToTTbarModule.cxx`.
+
+Do not forget to initialize the directory as git repository and push your changes to the according `UHH2` group repository.
 
 # Code Structure
 
