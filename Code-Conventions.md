@@ -1,0 +1,41 @@
+# Code Conventions
+
+## Header Files
+
+ * protect against multiple inclusion via `#pragma once`
+ * only include necessary headers. For header files, it might be enough to forward-declare or include `core/include/fwd.h` for many classes
+ * do not use `using namespace` in header files; use that only in source files
+
+## Memory
+
+Make use of smart pointers for managing memory explicitly. A good choice is `std::unique_ptr` or (for shared ownership) `std::shared_ptr`. Remember you can create `std::vector`s (or other containers) of smart pointers, if necessary. In particular, do that if the actual type is not known at declaration time and only the base class is known, e.g. for abstract classes such as `AnalysisModule`.
+
+For example, you could write quite generically in your `AnalysisModule`:
+```
+// in the class:
+std::vector<std::unique_ptr<uhh2::AnalysisModule>> modules;
+
+// in the constructor, add new modules:
+modules.emplace_back(new JetCorrector(JERFiles::PHYS14_L123_MC));
+
+// in process, call; all modules:
+for(auto & m : modules){
+   m->process(event);
+}
+```
+
+## Documentation
+
+Document what each class and each function does, including a description of all input / output parameters. If applicable, also describe which event input is used or modified. Also document what happens in the case of an error.
+
+## Function Arguments
+
+As function input arguments, use pass-by-value for non-compound types (int, float, double, etc.) and const-reference for compound types (vectors, strings, Jets, Leptons, etc.). Only if the argument is optional, pass by pointer-to-const.
+
+To return the result, use the return value of the function if possible. Alternatively, accept a parameter by reference which is modified, e.g. the Event container. Only if the argument is optional, pass by pointer.
+
+Only pass smart pointers if ownership is transferred / shared between caller and callee. This can be the case for a constructor where the object takes (shared or exclusive) ownership of one or more objects. For functions, it is almost always better to use references, const-references, or raw pointers instead of smart pointers, as discussed above.
+
+## Formatting
+
+Use spaces only (no tabs), preferentially 4 spaces per indentation level.
