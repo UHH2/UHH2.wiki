@@ -28,6 +28,8 @@ for(auto & m : modules){
 
 Document what each class and each function does, including a description of all input / output parameters. If applicable, also describe which event input is used or modified. Also document what happens in the case of an error.
 
+For `AnalysisModules` document which `Event` content is read, written, or modified and whether some input / output is optional. State which options from the `Context` class are interpreted (if any) and what the allowed values are.
+
 ## Function Arguments
 
 As function input arguments, use pass-by-value for non-compound types (int, float, double, etc.) and const-reference for compound types (vectors, strings, Jets, Leptons, etc.). Only if the argument is optional, pass by pointer-to-const.
