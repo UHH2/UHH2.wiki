@@ -14,3 +14,17 @@ git push my-uhh2
 ```
 
 Then, go to the github interface and make a pull request for `UHH2/master`.
+
+# Branching Model
+
+So far, there is only one single branch, 'master'. This is going to stay for a while: to allow for faster development, everyone is expected to pull in and merge with the changes in `UHH2/master`. Once an analysis is advanced (approach pre-approval) and thus cannot tolerate any changes but bug fixes, we will likely create a branch for that analysis which is more stable than master. In this branch, only bug-fixes are allowed. Note, however, that the overall intention is to keep 'master' stable enough that all analyzers are up-to-date for the most time (except maybe the very last weeks of the approval process).
+
+To keep master this stable, it is **forbidden** to introduce code to master which might change the outcome of analyses. In particular, code that changes object ids or the logic of event selection, the logic of event reconstruction is not allowed, not even for bug-fixes(!). Instead, for creating a new (bug-free) version:
+ * in case of a bug, mark the current version as deprecated and announce that (and the reason for it) to the mailing list
+ * create a new analysis module / object id function for the new behaviour with a new name. CLearly document the relation to exiting classes (e.g. how it is an improvement over the current one).
+
+It **is** allowed to
+ * add more histogram to one of the `Hists` classes, if not changing existing ones
+ * add new classes or functions, as described in the second item above
+
+Major new developments,  i.e. developments which require chaning a lot of analysis code, will also be done in a separate branch. For new developments, favour changes in which a successfull compilation is a good sign that the code works. In particular, also do not introduce any changes that might change the behavior.
