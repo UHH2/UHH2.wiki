@@ -17,6 +17,6 @@
 
 |Sample|Status|Submitter|Lumi|XML-file|Path|
 |------+------+---------+----+--------+----|
-|MC_TTJets_MSDecaysCKM_central_20x25|DONE|Dominik|-|-|/nfs/dust/cms/user/nowatsd/grid_control_new/gc-output/PHYS14v1-1/backgrounds|
-|MC_TTJets_MSDecaysCKM_central_40x50|DONE|Dominik|-|-|"|
+|MC_TTJets_MSDecaysCKM_central_20x25|PARTIALLY|Dominik|-|-|/nfs/dust/cms/user/nowatsd/grid_control_new/gc-output/PHYS14v1-1/backgrounds|
+|MC_TTJets_MSDecaysCKM_central_40x50|PARTIALLY|Dominik|-|-|"|
 
