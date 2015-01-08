@@ -1,0 +1,22 @@
+* List of available PHYS14 Ntuples
+
+** Signal samples
+
+|Sample|Status|Submitter|Lumi|XML-file|Path|
+|------+------+---------+----+--------+----|
+|MC_BpJ_TW_M1200_20x25|DONE|Jochen|-|-|/nfs/dust/cms/user/ottjoc/gc-output/PHYS14v1/signals|
+|MC_BpJ_TW_M800_20x25|DONE|Jochen|-|-|"|
+|MC_TpJ_TH_M800_20x25|DONE|Jochen|-|-|"|
+|MC_TpTp_M1000_20x25|DONE|Jochen|-|-|"|
+|MC_TpTp_M1000_40x25|DONE|Jochen|-|-|"|
+|MC_Zp_TTJets_M1000W10_20x25|DONE|Jochen|-|-|"|
+|MC_BpBp_M1000_20x25|DONE|Dominik|-|-|/nfs/dust/cms/user/nowatsd/grid_control_new/gc-output/PHYS14v1/signals_pairprod|
+|MC_BpBp_M1000_40x25|DONE|Dominik|-|-|"|
+
+** Background samples
+
+|Sample|Status|Submitter|Lumi|XML-file|Path|
+|------+------+---------+----+--------+----|
+|MC_TTJets_MSDecaysCKM_central_20x25|DONE|Dominik|-|-|/nfs/dust/cms/user/nowatsd/grid_control_new/gc-output/PHYS14v1-1/backgrounds|
+|MC_TTJets_MSDecaysCKM_central_40x50|DONE|Dominik|-|-|"|
+
