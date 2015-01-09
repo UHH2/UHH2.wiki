@@ -36,7 +36,7 @@ ctx.register_metadata_callback<bool>("jer_smearing_applied", [](const bool & new
 });
 ```
 
-The first argument is the metadata name, teh second is a callback which is a function-like object with the signature `void (const T & new_value)` where `T` is the metadata type. Once registered, the callback will be called each time the assignment is made or a new value is available from the input file.
+The first argument is the metadata name, the second is a callback which is a function-like object with the signature `void (const T & new_value)` where `T` is the metadata type. Once registered, the callback will be called each time the assignment is made or a new value is available from the input file.
 
 # Metadata Persistence and Sources
 
@@ -55,3 +55,8 @@ While the ability to create the metadata of the same name and type twice, this a
 infile_only, handle_only, infile_then_handle, handle_then_infile
 ```
 They behave as the same suggests: callbacks registered with `infile_only` policy will only get values available in the input file, `handle_only` callbacks only those set via a `MetadataObject` handle (possibly in another `AnalysisModule`), and so on. The default policy is `handle_then_infile`, as this corresponds to the typical desire to use the "most recent value available"; this is also the policy used to decide what to write to the output file, as discussed above.
+
+# Notes
+One might wonder why metadata are not stored in simpler way using objects shared by all `AnalysisModule`s. The reason is that some use-cases of metadata are expected to trigger expensive handling once metadata changes. If using pseudo-global objects, each `AnalysisModule` which watches for metadata changes would have to cache the current value and for each event perform a (potentially expensive) comparison between the previous (cached) value and the current one, although in most cases, there would be no change. Therefore, the data model is not the "pull" model (where each `AnalysisModule` "pulls" the current value from the pseudo-glbal object), but rather the "push" model, where the change to metadata is "pushed" to all callbacks.
+
+If considering the various components in metadata handling, it should also be clear why the rules are needed that setup of metadata (creating metadata and registering callbacks) is only allowed during setup, and setting values is only allowed during processing: During setup, not all `AnalysisModule` constructors have been run, so setting a value would not trigger a callback of the `AnalysisModule` not yet registered and that module would not get the callback for that assignment. Conversely, if registering a callback or creating metadata in the processing phase, it would be much harder for the framework to correctly implement the source policy, as the availability of metadata could change any time.
