@@ -15,7 +15,7 @@
 
 ** Background samples
 
-All xml files are in `UHH2/common/datasets`.
+All xml files are in UHH2/common/datasets.
 
 |Short Name|Sample|Status|Submitter|Lumi|XML-file|
 |----------+------+------+---------+----+--------|
@@ -24,9 +24,9 @@ All xml files are in `UHH2/common/datasets`.
 
 ** Creating xml files
 
-After processing a dataset, create the corresponding `xml` file for SFrame with the script `UHH2/scripts/create-dataset-xmlfile`. This script takes the filename pattern as first argument and the output xml filename as second. Make sure to use quotation marks to prevent the shell from expanding the pattern. For example:
+After processing a dataset, create the corresponding xml file for SFrame with the script UHH2/scripts/create-dataset-xmlfile. This script takes the filename pattern as first argument and the output xml filename as second. Make sure to use quotation marks to prevent the shell from expanding the pattern. For example:
 ```
 ./create-dataset-xmlfile '/nfs/dust/cms/user/nowatsd/grid_control_new/gc-output/PHYS14v1-1/backgrounds/MC_TTJets_MSDecaysCKM_central_20x25_*_Ntuple.root' MC_TTJets_MSDecaysCKM_central_20x25.xml
 ```
 
-Add the `xml` file to git, either in the analysis repository or centrally in `UHH2/common/datasets`.
+Add the xml file to git, either in the analysis repository or centrally in UHH2/common/datasets.
