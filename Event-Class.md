@@ -34,3 +34,5 @@ Internally, the framework mostly deals with methods from `GenericEvent`, and the
 The two ways of accessing data have to be synchronized. This is achieved by:
  * after reading an event from disk (into `GenericEvent`), the data is copied into `Event` as required. This is only required for plain data, as the pointers of `Event` point to the data members of `GenericEvent`. This coupling of the `Event` pointers to the `GenericEvent` content is the reason for the rule never to change the pointers directly, as this would break the coupling.
  * just before writing to disk (from `GenericEvent`), the `GenericEvent` content is set to the content of `Event`. This only affects plain data, as the pointers always point to the `GenericEvent` anyway.
+
+This synchronization is implemented in the `EventHelper` class.
