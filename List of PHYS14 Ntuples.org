@@ -15,8 +15,18 @@
 
 ** Background samples
 
-|Short Name|Sample|Status|Submitter|Lumi|XML-file|Path|
-|----------+------+------+---------+----+--------+----|
-|MC_TTJets_MSDecaysCKM_central_20x25|/TTJets_MSDecaysCKM_central_Tune4C_13TeV-madgraph-tauola/Phys14DR-PU20bx25_PHYS14_25_V1-v1/MINIAODSIM|PARTIALLY|Dominik|-|-|/nfs/dust/cms/user/nowatsd/grid_control_new/gc-output/PHYS14v1-1/backgrounds|
-|MC_TTJets_MSDecaysCKM_central_40x50|/TTJets_MSDecaysCKM_central_Tune4C_13TeV-madgraph-tauola/Phys14DR-PU4bx50_PHYS14_25_V1-v1/MINIAODSIM|PARTIALLY|Dominik|-|-|"|
+All xml files are in `UHH2/common/datasets`.
 
+|Short Name|Sample|Status|Submitter|Lumi|XML-file|
+|----------+------+------+---------+----+--------|
+|MC_TTJets_MSDecaysCKM_central_20x25|/TTJets_MSDecaysCKM_central_Tune4C_13TeV-madgraph-tauola/Phys14DR-PU20bx25_PHYS14_25_V1-v1/MINIAODSIM|PARTIALLY|Dominik|-|MC_TTJets_MSDecaysCKM_central_20x25.xml|
+|MC_TTJets_MSDecaysCKM_central_40x50|/TTJets_MSDecaysCKM_central_Tune4C_13TeV-madgraph-tauola/Phys14DR-PU4bx50_PHYS14_25_V1-v1/MINIAODSIM|PARTIALLY|Dominik|-|MC_TTJets_MSDecaysCKM_central_40x50.xml|
+
+** Creating xml files
+
+After processing a dataset, create the corresponding `xml` file for SFrame with the script `UHH2/scripts/create-dataset-xmlfile`. This script takes the filename pattern as first argument and the output xml filename as second. Make sure to use quotation marks to prevent the shell from expanding the pattern. For example:
+```
+./create-dataset-xmlfile '/nfs/dust/cms/user/nowatsd/grid_control_new/gc-output/PHYS14v1-1/backgrounds/MC_TTJets_MSDecaysCKM_central_20x25_*_Ntuple.root' MC_TTJets_MSDecaysCKM_central_20x25.xml
+```
+
+Add the `xml` file to git, either in the analysis repository or centrally in `UHH2/common/datasets`.
