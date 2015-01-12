@@ -23,7 +23,11 @@ A special case is accessing trigger information: As the set of triggers can chan
 
 ## Access via GenericEvent
 
-The `GenericEvent` can be used to save arbitrary data in the `Event` container. Saving a new data member in the `GenericEvent` is a two-step process: first, the member has to be _declared_ via the `GenericEventStructure`; this usually happens behind-the-scenes when using `Context::declare_event_input` and `Context::declare_event_output`. The result of declaring an member of type `T` is a `Event::Handle<T>`. With this `Handle`, one can get or set the value of the `GenericEvent`.
+The `GenericEvent` is the class which implements saving arbitrary data; as `GenericEvent` is the base class of `Event`, all of the below applying to `GenericEvent` also applies to `Event`.
+
+Saving a new data member in the `GenericEvent` is a two-step process: first, the member has to be _declared_ via the `GenericEventStructure`; this is usually not called cirectly, but happens behind the scenes when using `Context::declare_event_input` and `Context::declare_event_output`. The result of declaring an member of type `T` is a `GenericEvent::Handle<T>`. With this `Handle`, one can get or set the value of the `GenericEvent` via `GenericEvent::get` and `GenericEvent::set`; see documentation in the header.
+
+An example making use of this mechanism is provided in `examples/src/ExampleModuleComposing.cxx`: The `CalcHT1` method calculates HT and stores it in the `Event` using the mechanism described above, and `PrintHT1` reads that value. See comments in the `cxx` file for more information.
 
 As a rule, `GenericEventStructure` is only accessible at time of setup, i.e. during construction of `AnalysisModule`. At this time, all event members have to be declared. Once the `Event` is created (e.g. during `process`), it is not possible to add new members.
 
