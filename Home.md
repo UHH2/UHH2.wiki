@@ -10,6 +10,6 @@ To get a first overview of the structure of `UHH2`, read [[Code Overview|Code Ov
 
 See the [[Running|Running]] page for a step-by-step introduction how to actually run over data; it will use the example code. Here is a [[List of PHYS14 Ntuples]]. Some considerations of how to realize the data workflow for an analysis are discussed in [[Event Workflow]].
 
-How to contribute code to the `UHH2/UHH2` repository is described in [[Committinng Code]]. Please stick to the [[Code Conventions]] for new code.
+How to contribute code to the `UHH2/UHH2` repository is described in [[Commiting Code]]. Please stick to the [[Code Conventions]] for new code.
 
 Finally, a separate page discusses [[Performance|Performance]] -- both in terms of data size and runtime -- which can help estimating the time required for certain workflows.
