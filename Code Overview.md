@@ -22,7 +22,7 @@ To start a new analysis, choose a unique new name for the analysis, which serves
 
 This will copy some of the code in `examples`, reanaming the classes and make adaptions in the new `ZPrimeToTTbar/Makefile` such that you can immediately start modifying the code in `ZPrimeToTTbar/src/ZPrimeToTTbarModule.cxx`.
 
-Do not forget to initialize the directory as git repository and push your changes to the according `UHH2` group repository.
+One analysis typically consists of many subclasses for `AnalysisModule`s, `Hists`, and `Selection`, which implement the various components of the analysis. A good starting point for an `AnalysisModule` is to use the `CommonModules` class, which calls other `AnalysisModule` commonly used, such as jet energy corrections, jet smearing, and object filtering.
 
 # Code Structure
 
