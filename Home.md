@@ -8,7 +8,9 @@ For installing and compiling, see [[Installation|Install]].
 
 To get a first overview of the structure of `UHH2`, read [[Code Overview|Code Overview]]. This page also explains how to start a new analysis. Some more specific documentation is on the [[Event Class|Event Class]] and the [[Metadata|Metadata]] pages.
 
-See the [[Running|Running]] page for a step-by-step introduction how to actually run over data; it will use the example code. Here is a [[List of PHYS14 Ntuples]]. Some considerations of how to realize the data workflow for an analysis are discussed in [[Event Workflow]].
+See the [[Running|Running]] page for a step-by-step introduction how to actually run over data; it will use the example code. Here is a [[List of PHYS14 Ntuples]].
+
+One of the goals of `UHH2` was to be able to run the same code on standalone ntuples and within CMSSW. While this goal was achieved, some limitations and differences exist, see [[CMSSW vs. SFrame]].
 
 How to contribute code to the `UHH2/UHH2` repository is described in [[Commiting Code]]. Please stick to the [[Code Conventions]] for new code.
 
