@@ -30,7 +30,17 @@ Document what each class and each function does, including a description of all 
 
 For `AnalysisModules` document which `Event` content is read, written, or modified and whether some input / output is optional. State which options from the `Context` class are interpreted (if any) and what the allowed values are.
 
+## Classes
+
+Be minimalistic for both data and methods: Only declare data members which are actually used and only implement methods which are used.
+
+Hide details of the implementation by exposing no implementation-dependent data structures via the public interface.
+
 ## Function Arguments
+
+Be minimalistic: only use arguments actually needed.
+
+The simpler, the better: avoid using more advanced constructs (such as accepting smart pointers) if a simpler construct (such as accepting a bare pointer of reference) will also do. To judge what is "simpler" consider how many different classes are involved in the declaration and how easy it is for a caller to get these. For example, it is always easier for a caller to get a reference than a smart pointer, as the former can be trivially constructed from the latter.
 
 As function input arguments, use pass-by-value for non-compound types (int, float, double, etc.) and const-reference for compound types (vectors, strings, Jets, Leptons, etc.). Only if the argument is optional, pass by pointer-to-const.
 
