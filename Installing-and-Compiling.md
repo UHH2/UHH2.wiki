@@ -29,7 +29,9 @@ Note that it is important to do that within the `src` directory of a CMSSW insta
 
 Before compiling, make sure to set up CMSSW (via `cmsenv`) and SFrame (via `source setup.sh`), if not already done before.
 
-Then, go to the `UHH2` directory and type `make`. This will build both the code for SFrame and for CMSSW. To only build the code for SFrame use, execute
+Before goind on, it is important to realize that the code has -- in general -- to be compiled twice: once for CMSSW and once for SFrame execution. This is because both packages have different dependencies and naming conventions; for example, the SFrame binaries will be placed in `$SFRAME_LIB_DIR`, while the CMSSW binaries are in `$CMSSW_BASE/lib/$SCRAM_ARCH`.
+
+Usually, all you need to do is go to the `UHH2` directory and type `make`. This will build both the code for SFrame and for CMSSW. To only build the code for SFrame use, execute
 ```
 make sframe
 ```
@@ -37,7 +39,7 @@ and to only build code for CMSSW, execute
 ```
 make scram
 ```
-(this will actually run `scram b` in the CMSSW installation and thus also compile other CMSSW packages).
+This will actually run `scram b` in the whole CMSSW installation and thus also compile other CMSSW packages (if this is not what you want only run `make sframe` and run `scram b` manually).
 
 ### 3.a. Notes on SFrame compilation
 
@@ -62,7 +64,7 @@ For cleaning u the CMSSW build, run
 ```
 scram b clean
 ```
-(as is usual for CMSSW).
+(as is usual for CMSSW); note that `make clean` only cleans up the SFrame compilation, not the CMSSW one.
 
 
 ## Transition Notes
