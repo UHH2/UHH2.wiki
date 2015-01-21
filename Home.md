@@ -4,7 +4,7 @@ The UHH2 analysis framework is the successor of the [UHHAnalysis Framework](http
 
 Note that currently, the new `UHH2` framework uses the exact same ntuple format as `UHHAnalysis`. This might change in the future, though, and proposals on how to change the format are collected [[here|NtupleFormat]].
 
-For installing and compiling, see [[Installation|Install]].
+There is a page with instructions for [[Installing and Compiling]].
 
 To get a first overview of the structure of `UHH2`, read [[Code Overview|Code Overview]]. This page also explains how to start a new analysis. Some more specific documentation is on the [[Event Class|Event Class]] and the [[Metadata|Metadata]] pages.
 
