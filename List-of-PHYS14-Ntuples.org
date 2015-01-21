@@ -17,10 +17,9 @@
 
 All xml files are in =UHH2/common/datasets= using the short name as xml filename.
 
-|Short Name|Sample|Status|Submitter|Lumi|XML-file|
-|----------+------+------+---------+----+--------|
-|MC_TTJets_MSDecaysCKM_central_20x25|/TTJets_MSDecaysCKM_central_Tune4C_13TeV-madgraph-tauola/Phys14DR-PU20bx25_PHYS14_25_V1-v1/MINIAODSIM|PARTIALLY|Dominik|-|MC_TTJets_MSDecaysCKM_central_20x25.xml|
-|MC_TTJets_MSDecaysCKM_central_40x50|/TTJets_MSDecaysCKM_central_Tune4C_13TeV-madgraph-tauola/Phys14DR-PU4bx50_PHYS14_25_V1-v1/MINIAODSIM|PARTIALLY|Dominik|-|MC_TTJets_MSDecaysCKM_central_40x50.xml|
+|Short Name|Sample|
+|----------+------+
+|MC_TTJets_20x25|/TTJets_MSDecaysCKM_central_Tune4C_13TeV-madgraph-tauola/Phys14DR-PU20bx25_PHYS14_25_V1-v1/MINIAODSIM|
 
 Currently processing (Jochen):
 ```
