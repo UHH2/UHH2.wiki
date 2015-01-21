@@ -50,8 +50,22 @@ This will trigger the build also in the directories named `MyAnalysis1` and `MyA
 
 For cleaning up, use `make clean`. Cleaning up manually can be done by removing all files in the `obj` subdirectory (which is the location used by all auto-generated files) and the SFrame libraries, i.e. `$SFRAME_DIR/lib/libSUHH2*`.
 
+### 3.b. Notes on CMSSW compilation
 
-## Notes
+You can also compile the CMSSW part by executing
+```
+scram b
+```
+in the CMSSW directory yourself instead of using `make scram` (the main purpose of the latter command is to prevent accidentally forgetting to build the CMSSW part by making the `scram` the default).
+
+For cleaning u the CMSSW build, run
+```
+scram b clean
+```
+(as is usual for CMSSW).
+
+
+## Transition Notes
 
 In general, try to do all of the above in a clean environment, i.e. without other things installed that might interfere with compiling or executing UHH2.
 
