@@ -6,6 +6,9 @@ The ROOT ntuple format is the same as for `UHHAnalysis`. However, 13TeV data ana
  * For electrons, use the `Tags` mechanism to store electron ids as computed by the CMSSW module.
  * For `TopJet` change subjets to have type `vector<Jet>` instead of `vector<Particle>` for saving subjet information (flavor, JEC, area, etc.) consistently.
  * For `TopJet`, remove detailed btagging variables
+ * remove `PFParticle` class
+
+Adapt `NtupleWriter` to calculate substructure information in CMSSW instead of using own interface to fastjet. So far, this is done for nsubjettiness and qjet volatility.
 
 ## Further proposals
 Currently not included are these changes:
