@@ -1,14 +1,15 @@
 # Ntuple Format
 
-The ROOT ntuple format is the same as for `UHHAnalysis`. However, 13TeV data analysis likely requires changes at some point. To avoid frequent changes of data formats, only few (but larger) changes are desirable, and this page documents the changes currently proposed. The branch `next-ntuple-format` includes those changes.
- * Introduce a class `Tags` which allows to store arbitrary float data to allow easier evolution of the dataformat in the future.
- * Add the `Tags` mechanism to the classes `Jet`, `TopJet`, `Electron`, `Muon`, `Tau`.
- * For electrons, use the `Tags` mechanism to store electron ids as computed by the CMSSW module.
- * For `TopJet` change subjets to have type `vector<Jet>` instead of `vector<Particle>` for saving subjet information (flavor, JEC, area, etc.) consistently.
+The current ROOT ntuple format is the same as for `UHHAnalysis`. However, the transition to 13TeV data analysis offers the opportunity to make some cleanups while adding new variables. The dataformat is developed in a separate branch `next-ntuple-format` to allow testing while still keeping the current dataformat for ongoing analysis which can use the `master` branch. Currently included changes are:
+ * Introduce a class `Tags` which allows to store arbitrary (int-indexed) float data to allow easier evolution of the dataformat in the future by adding new integer keys (as new enum values).
+ * Add the `Tags` mechanism to the classes `Jet`, `TopJet`, `Electron`, `Muon`, `Tau` to add more b-tagging / top-tagging / lepton variables.
+ * For electrons, use the `Tags` mechanism to store the currently recommended PHYS14 electron ids as computed by the CMSSW module.
+ * For `TopJet` change subjets to have type `vector<Jet>` instead of `vector<Particle>` for saving subjet information (flavor, JEC, area, etc.) consistently; this also allows reducing the amount of code duplication in `SubjetCorrector`.
  * For `TopJet`, remove detailed btagging variables
- * remove `PFParticle` class
+ * remove `PFParticle` class, as these are never stored in the `UHH2` framework.
 
-Adapt `NtupleWriter` to calculate substructure information in CMSSW instead of using own interface to fastjet. So far, this is done for nsubjettiness and qjet volatility.
+While changing the dataformat, also changes to `NtupleWriter` have beeen made:
+ * calculate substructure information (nsubjettiness, qjets mass volatility) for `TopJet`s in CMSSW instead of using own interface to fastjet.
 
 ## Further proposals
 Currently not included are these changes:
