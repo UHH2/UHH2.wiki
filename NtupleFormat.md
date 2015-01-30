@@ -1,6 +1,11 @@
 # Ntuple Format
 
-The current ROOT ntuple format is the same as for `UHHAnalysis`. However, the transition to 13TeV data analysis offers the opportunity to make some cleanups while adding new variables. The dataformat is developed in a separate branch `next-ntuple-format` to allow testing while still keeping the current dataformat for ongoing analysis which can use the `master` branch. Currently included changes are:
+The current ROOT ntuple format is the same as for `UHHAnalysis`. However, the transition to 13TeV data analysis offers the opportunity to make some cleanups while adding new variables. The dataformat is developed in a separate branch `next-ntuple-format` to allow testing while still keeping the current dataformat for ongoing analysis which can use the `master` branch.
+
+**NOTE**: The `next-ntuple-format` branch should be used together with CMSSW74X which includes improvements in the candidate-based b-tagging, which is used by the ntuplewriter CMSSW python configuration.
+
+
+Currently included changes are:
  * Introduce a class `Tags` which allows to store arbitrary (int-indexed) float data to allow easier evolution of the dataformat in the future by adding new integer keys (as new enum values).
  * Add the `Tags` mechanism to the classes `Jet`, `TopJet`, `Electron`, `Muon`, `Tau` to add more b-tagging / top-tagging / lepton variables.
  * For electrons, use the `Tags` mechanism to store the currently recommended PHYS14 electron ids as computed by the CMSSW module.
