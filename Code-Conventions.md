@@ -32,9 +32,15 @@ For `AnalysisModules` document which `Event` content is read, written, or modifi
 
 ## Classes
 
+Use nouns as class names.
+
 Be minimalistic for both data and methods: Only declare data members which are actually used and only implement methods which are used.
 
 Hide details of the implementation by exposing no implementation-dependent data structures via the public interface.
+
+## Methods
+
+Use verbs as method names. An exception is getter methods: they should be named after what they get (without the 'get' itself). Mark methods as `const` whenever possible.
 
 ## Function Arguments
 
