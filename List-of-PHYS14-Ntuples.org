@@ -55,14 +55,19 @@ Add the xml file to git, either in the analysis repository or centrally in UHH2/
 
 ** Cross sections
 
-For the samples above, use the following cross sections:
+For the samples above, use the following cross sections; all cross sections are the highest available order; in case of ht-binned, the LO cross section was scaled to NNLO assuming a flat k-factor.
+
  * ttbar: 806pb 
  * W+Jets, W-> leptons: 61466 pb
    * HT100to200: 2235 pb
    * HT200to400: 580 pb
    * HT400to600: 68.4 pb
    * HT600toInf: 23.1 pb
- * Z+Jets, Z-> leptons: 6025 pb
+ * Z+Jets, Z-> leptons: 6025 pb ; k(LO->NNLO) = 1.10
+   * HT100to200: 214 pb
+   * HT200to400: 57.5 pb
+   * HT400to600: 7.20 pb
+   * HT600toInf: 2.40 pb
 
 
 Helpful pages:
