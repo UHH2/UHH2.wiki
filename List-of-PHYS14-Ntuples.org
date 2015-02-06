@@ -58,8 +58,14 @@ Add the xml file to git, either in the analysis repository or centrally in UHH2/
 For the samples above, use the following cross sections:
  * ttbar: 806pb 
  * W+Jets, W-> leptons: 61466 pb
+   * HT100to200: 2235 pb
+   * HT200to400: 580 pb
+   * HT400to600: 68.4 pb
+   * HT600toInf: 23.1 pb
  * Z+Jets, Z-> leptons: 6025 pb
 
+
 Helpful pages:
- * [[https://twiki.cern.ch/twiki/bin/view/CMS/StandardModelCrossSectionsat13TeV][Twiki: SM Cross Sections]]
- * [[https://twiki.cern.ch/twiki/bin/view/CMS/SingleTopSigma][Twiki: Single Top Cross Sections]]
+ * [[https://twiki.cern.ch/twiki/bin/view/CMS/StandardModelCrossSectionsat13TeV][Twiki: SM Cross Sections]] for ttbar, W, Z
+ * [[https://twiki.cern.ch/twiki/bin/view/CMS/SingleTopSigma][Twiki: Single Top Cross Sections]] for single-top cross sections
+ * [[https://twiki.cern.ch/twiki/bin/view/CMS/B2GPHYS14][Twiki: B2G PHYS14]] for cross sections of HT-binned W and Z samples
