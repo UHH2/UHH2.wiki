@@ -1,6 +1,6 @@
-* List of available PHYS14 Ntuples
+* PHYS14 Ntuples
 
-All datasets are available as xml file snippet in git at =UHH2/common/datasets= using the short name given below as xml filename.
+All datasets are available as =xml= file snippets (to be included in the main sframe =xml= configuration) in git at =UHH2/common/datasets=. Please refer to the git repository for an up-to-date list of the available samples. Note that this page does not exhaustively list the currently available samples; rather, it provides a "translation" from the xml filenames to the dbs sample name and provides other dataset-related information such as cross sections and instructions of how to generate the xml files.
 
 ** Signal samples
 
@@ -22,18 +22,11 @@ All datasets are available as xml file snippet in git at =UHH2/common/datasets= 
 |MC_TTJets_20x25|/TTJets_MSDecaysCKM_central_Tune4C_13TeV-madgraph-tauola/Phys14DR-PU20bx25_PHYS14_25_V1-v1/MINIAODSIM|
 |MC_WJets_LNu_20x25|/WJetsToLNu_13TeV-madgraph-pythia8-tauola/Phys14DR-PU20bx25_PHYS14_25_V1-v1/MINIAODSIM|
 |MC_ZJets_LNu_20x25|/DYJetsToLL_M-50_13TeV-madgraph-pythia8/Phys14DR-PU20bx25_PHYS14_25_V1-v1/MINIAODSIM|
+|MC_WJets_HTXtoY_LNu_20x25 | /WJetsToLNu_HT-XtoY_Tune4C_13TeV-madgraph-tauola/Phys14DR-PU20bx25_PHYS14_25_V1-v1/MINIAODSIM |
+|MC_ZJets_HTXtoY_LNu_20x25 | /DYJetsToLL_M-50_HT-XtoY_Tune4C_13TeV-madgraph-tauola/Phys14DR-PU20bx25_PHYS14_25_V1-v1/MINIAODSIM |
 
-To be done later, for more statistics at high HT for Z/W:
-```
-/DYJetsToLL_M-50_HT-100to200_Tune4C_13TeV-madgraph-tauola/Phys14DR-PU20bx25_PHYS14_25_V1-v1/MINIAODSIM
-/DYJetsToLL_M-50_HT-200to400_Tune4C_13TeV-madgraph-tauola/Phys14DR-PU20bx25_PHYS14_25_V1-v1/MINIAODSIM
-/DYJetsToLL_M-50_HT-400to600_Tune4C_13TeV-madgraph-tauola/Phys14DR-PU20bx25_PHYS14_25_V1-v1/MINIAODSIM
-/DYJetsToLL_M-50_HT-600toInf_Tune4C_13TeV-madgraph-tauola/Phys14DR-PU20bx25_PHYS14_25_V1-v1/MINIAODSIM
-/WJetsToLNu_HT-100to200_Tune4C_13TeV-madgraph-tauola/Phys14DR-PU20bx25_PHYS14_25_V1-v1/MINIAODSIM
-/WJetsToLNu_HT-200to400_Tune4C_13TeV-madgraph-tauola/Phys14DR-PU20bx25_PHYS14_25_V1-v1/MINIAODSIM
-/WJetsToLNu_HT-400to600_Tune4C_13TeV-madgraph-tauola/Phys14DR-PU20bx25_PHYS14_25_V1-v1/MINIAODSIM
-/WJetsToLNu_HT-600toInf_Tune4C_13TeV-madgraph-tauola/Phys14DR-PU20bx25_PHYS14_25_V1-v1/MINIAODSIM
-```
+where the ht bins =(X, Y)= is =(100, 200), (200, 400), (400, 600), (600, Inf)= and denotes the parton-level ht cuts. This variable can be calculated in =UHH2= using the class available at =common/interface/PartonHt.h=.
+
 Single Top samples, to be done:
 ```
 /T_tW-channel-DR_Tune4C_13TeV-CSA14-powheg-tauola/Phys14DR-PU20bx25_PHYS14_25_V1-v1/MINIAODSIM
@@ -44,7 +37,7 @@ Single Top samples, to be done:
 /TToLeptons_t-channel-CSA14_Tune4C_13TeV-aMCatNLO-tauola/Phys14DR-PU20bx25_PHYS14_25_V1-v1/MINIAODSIM
 ```
 
-** Creating xml files
+* Creating xml files
 
 After processing a dataset, create the corresponding xml file for SFrame with the script UHH2/scripts/create-dataset-xmlfile. This script takes the filename pattern as first argument and the output xml filename as second. Make sure to use quotation marks to prevent the shell from expanding the pattern. For example:
 ```
@@ -53,7 +46,7 @@ After processing a dataset, create the corresponding xml file for SFrame with th
 
 Add the xml file to git, either in the analysis repository or centrally in UHH2/common/datasets.
 
-** Cross sections
+* Cross sections
 
 For the samples above, use the following cross sections; all cross sections are the highest available order; in case of ht-binned, the LO cross section was scaled to NNLO assuming a flat k-factor.
 
