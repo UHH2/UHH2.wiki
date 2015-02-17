@@ -37,11 +37,11 @@ If, however, you want to read the data from the input root file, you have to tel
 ```
 ctx.declare_event_input<T>("branchname");
 ```
-which tells the framework that it should try to read a branch called "branchname" of type `T` from the input root file. The second method is to specify in the sframe `xml` file a special setting like this:
+which tells the framework that it should try to read a branch called "branchname" of type `T` from the input root file. The second method is to specify in the sframe `xml` file a special setting called "additionalBranches":
 ```
 <Item Name="additionalBranches" Value="branchname1 branchname2 branchname3" />
 ```
-This tells the framework to read in -- ans actually also write to the oputput, in case output is written at all -- the specified branches. In either case, the event data is acessible via an according `Handle`. Usually, the second method is preferred, unless you need more control about certain details. For example, when specifying additional branches via the xml file, they will be written to the output by default, which is *not* the case when calling `declare_event_input` (use in addition `declare_event_output` for that). Another difference allowing more control is that you can specify a branchname which is different from the handle name in case of `declare_event_input`, whereas the xml configuration, the branchname and `Handle` name are always the same.
+This tells the framework to read in -- and actually also write to the oputput, in case output is written at all -- the branches of the specified names. In either case, the event data is acessible via an according `Handle<T>` using the right name and type. In general, the second method is more compact and needs less code and thus is the preferred method. However, in some circumstances, you might need more control over some details, in which case you can use the first method. For example, when specifying additional branches via the xml file, they will be written to the output by default; this is *not* the case when calling `declare_event_input` (use in addition `declare_event_output` for writing output). Additionally, `declare_event_input` allows to specify a branchname which is different from the handle name; for the "additionalBranches" method, on the other hand, the branchname and `Handle` name are always the same.
 
 
 ### Implementation
