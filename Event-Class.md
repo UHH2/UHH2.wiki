@@ -25,11 +25,24 @@ A special case is accessing trigger information: As the set of triggers can chan
 
 The `GenericEvent` is the class which implements saving arbitrary data; as `GenericEvent` is the base class of `Event`, all of the below applying to `GenericEvent` also applies to `Event`.
 
-Saving a new data member in the `GenericEvent` is a two-step process: first, the member has to be _declared_ via the `GenericEventStructure`; this is usually not called cirectly, but happens behind the scenes when using `Context::declare_event_input` and `Context::declare_event_output`. The result of declaring an member of type `T` is a `GenericEvent::Handle<T>`. With this `Handle`, one can get or set the value of the `GenericEvent` via `GenericEvent::get` and `GenericEvent::set`; see documentation in the header.
+Saving a new data member in the `GenericEvent` is a two-step process: first, the member has to be _declared_ via the `GenericEventStructure`; this is usually not called cirectly, but happens behind the scenes when using `Context::get_handle<T>`. The result of this operation is a `GenericEvent::Handle<T>`. With this `Handle`, one can get or set the value of the `GenericEvent` via `GenericEvent::get` and `GenericEvent::set`; see documentation in the header.
 
 An example making use of this mechanism is provided in `examples/src/ExampleModuleComposing.cxx`: The `CalcHT1` method calculates HT and stores it in the `Event` using the mechanism described above, and `PrintHT1` reads that value. See comments in the `cxx` file for more information.
 
 As a rule, `GenericEventStructure` is only accessible at time of setup, i.e. during construction of `AnalysisModule`. At this time, all event members have to be declared. Once the `Event` is created (e.g. during `process`), it is not possible to add new members.
+
+Reading event data through a `Handle` assumes that the data is present. In general, there are two possible sources of data: another `AnalysisModule` called `GenericEvent::set` with a compatible `Handle` (=same name, same type), or the data is present in the input root file. For the former case, things work like you expect: both `AnalysisModule`s must construct a `Handle` with exactly the same name and type, which then refers to the same object stored in the `GenericEvent` container. As long as `GenericEvent::set` is called before `GenericEvent::get`, everything will work as expected and the value retrieved by `get` is the one set by `set`. (Note that trying to `get` a value before `set` will result in an exception).
+
+If, however, you want to read the data from the input root file, you have to tell the framework to do so. There are two methods: a low-level method for full control is to call
+```
+ctx.declare_event_input<T>("branchname");
+```
+which tells the framework that it should try to read a branch called "branchname" of type `T` from the input root file. The second method is to specify in the sframe `xml` file a special setting like this:
+```
+<Item Name="additionalBranches" Value="branchname1 branchname2 branchname3" />
+```
+This tells the framework to read in -- ans actually also write to the oputput, in case output is written at all -- the specified branches. In either case, the event data is acessible via an according `Handle`. Usually, the second method is preferred, unless you need more control about certain details. For example, when specifying additional branches via the xml file, they will be written to the output by default, which is *not* the case when calling `declare_event_input` (use in addition `declare_event_output` for that). Another difference allowing more control is that you can specify a branchname which is different from the handle name in case of `declare_event_input`, whereas the xml configuration, the branchname and `Handle` name are always the same.
+
 
 ### Implementation
 
