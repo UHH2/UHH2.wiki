@@ -19,9 +19,10 @@ Finally, a separate page discusses [[Performance|Performance]] -- both in terms 
 # News
 
 Latest notable changes, in reverse time order:
- * Added the "additionalBranches" option to the xml file to setup additional branches; see [[Event Class#access-via-genericevent]] for details. During this change, a few methods for `GenericEvent` have been made non-public. In particular, use `Event::is_valid` instead of `Event::get_state`.
- * Added drmin_ptRel method to `common/Utils.h` to calculate simultaneously DeltaR_min / ptrel w.r.t. the next jet as used in the 2D cut
- * Added HTLepCalculator to calculate HTlep and store it as double in the event
+ * Added `PrimaryVertexCleaner` to clean list of primary vertices, also introducing PrimaryVertexId in the process.
+ * Added the "additionalBranches" option to the xml file to setup additional branches; see [[Event Class#access-via-genericevent]] for details. During this change, a few methods for `GenericEvent` have been made non-public. In particular, please use `Event::is_valid` to check whether data for a handle is available; do not use the (now non-public) `Event::get_state`.
+ * Added `drmin_ptrel` function to `common/Utils.h` to calculate simultaneously DeltaR_min / ptrel w.r.t. the next jet as used in the 2D cut
+ * Added `HTLepCalculator` module to calculate HTlep and store it as double in the event
  * Added NGenParticleCalculator which counts gen-level particles of certain pdgid (optionally only those with certain parent pdgid). Useful to make gen-level selections in particular for selecting according to certain decays
  * Modified AndSelection to also store Selection objects via a shared_ptr (so far: only in-place construction)
  * Added MuonId cutting on isolation
