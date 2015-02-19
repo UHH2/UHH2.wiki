@@ -19,6 +19,7 @@ Finally, a separate page discusses [[Performance|Performance]] -- both in terms 
 # News
 
 Latest notable changes, in reverse time order:
+ * (2015-02-18, on branch `next-ntuple-format`): Fixed bug in writing muon information for calculating dz. This entailed a change inthe Muon data format, so this is a dataformat breaking change! Also, took the opportunity to cleanup the jet container from some unused/obscure members.
  * Added `PrimaryVertexCleaner` to clean list of primary vertices, also introducing PrimaryVertexId in the process.
  * Added the "additionalBranches" option to the xml file to setup additional branches; see [[Event Class#access-via-genericevent]] for details. During this change, a few methods for `GenericEvent` have been made non-public. In particular, please use `Event::is_valid` to check whether data for a handle is available; do not use the (now non-public) `Event::get_state`.
  * Added `drmin_ptrel` function to `common/Utils.h` to calculate simultaneously DeltaR_min / ptrel w.r.t. the next jet as used in the 2D cut
