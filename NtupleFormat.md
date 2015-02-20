@@ -4,7 +4,6 @@ The current ROOT ntuple format in the `master` branch is the same as for `UHHAna
 
 **NOTE**: The `next-ntuple-format` branch should be used together with CMSSW74X which includes improvements in the candidate-based b-tagging, which is used by the ntuplewriter CMSSW python configuration.
 
-
 Currently included changes are:
  * Introduce a class `Tags` which allows to store arbitrary (int-indexed) float data to allow easier evolution of the dataformat in the future by adding new integer keys (as new enum values).
  * Add the `Tags` mechanism to the classes `Jet`, `TopJet`, `Electron`, `Muon`, `Tau` to add more b-tagging / top-tagging / lepton variables.
@@ -21,4 +20,9 @@ While changing the dataformat, also changes to `NtupleWriter` have beeen made:
 
 ## Further proposals
 Currently not included are these changes:
- * Consider saving triggers and isRealData as metadata, as these change rarely between events (but: requires metadata writing in CMSSW, which is currently not implemented)
+ * Consider saving isRealData as metadata, as these change rarely between events
+
+# Caveats and limitations
+
+Not everything is available in the `next-ntuple-format`; in particular:
+ * the csv mva b-tag discriminator is not filled, since it is not available in current CMSSW versions; the value will always be 0.0 (use CSV instead).
