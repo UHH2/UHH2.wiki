@@ -2,7 +2,7 @@
 
 The UHH2 analysis framework is the successor of the [UHHAnalysis Framework](https://github.com/UHHAnalysis/), meant to be used for 13 TeV data with CMSSW7X. Like UHHAnalysis, it also uses SFrame to process data locally; however, it is not as tightly coupled to SFrame and in fact also allows to run the same code within CMSSW directly.
 
-The current `master` branch of the `UHH2` framework uses the exact same ntuple format as `UHHAnalysis`. In parallel, there is the branch `next-ntuple-format` with changes  documented [[here|NtupleFormat]], which will be used in place of the old dataformat soon (March 2015?).
+The current `master` branch of the `UHH2` framework uses the exact same ntuple format as `UHHAnalysis`. In parallel, there is the branch `next-ntuple-format` with changes  documented on the page [[NtupleFormat]], which will be used in place of the old dataformat soon (March 2015?). The [[NtupleFormat]] page also contains a list of known limitations/issues of the ntuple data contents.
 
 There is a page with instructions for [[Installing and Compiling]].
 
