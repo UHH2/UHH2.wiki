@@ -26,3 +26,4 @@ Currently not included are these changes:
 
 Not everything is available in the `next-ntuple-format`; in particular:
  * the csv mva b-tag discriminator is not filled, since it is not available in current CMSSW versions; the value will always be 0.0 (use CSV instead).
+ * subjet b-tagging is not working for puppi jets (it does work for chs subjets, and for puppi fat-jets). Since puppi is configured the exact same way as chs, this seems to be a problem in CMSSW.
