@@ -19,6 +19,7 @@ Finally, a separate page discusses [[Performance|Performance]] -- both in terms 
 # News
 
 Latest notable changes, in reverse time order:
+ * (2015-02-24, `next-ntuple-format` only): add script which creates dataset `xml` files from the grid-control configuration files. Note that this requires the latest grid-control version.
  * Greatly simplified metadata handling. Metadata is now sample-wide data (as opposed to data being valid for arbitrary event ranges). Also, metadata are now key/value pairs (both strings), not arbitrary (ROOT-serializable) value types as before. See [[Metadata|Metadata]] for details.
  * Added test (in `common/test`) for jet-lepton cleaning logic, which prints out a lot of details for suspicious events (=events in which after jet-lepton cleaning small DR appear although lepton is isolated)
  * Added more electron ids for PHYS14, also without the isolation cut, to study the impact of the isolation requirement.
