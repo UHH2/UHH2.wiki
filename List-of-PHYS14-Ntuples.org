@@ -113,6 +113,7 @@ For the samples above, use the following cross sections; all cross sections are 
    * HT400to600: 7.20 pb
    * HT600toInf: 2.40 pb
  * QCD:
+   * HT250to500: 670500 pb
    * HT500to1000: 26740 pb
    * HT1000toInf: 769.7 pb
  * QCD emenriched: TODO. Note that the cross section given in mcm has to be multiplied with the filter efficiency.
