@@ -58,6 +58,9 @@ Get the `next-ntuple-format` branch and switch to it:
 ```
 # use 'git branch -a' if unsure about the remote branchname
 git checkout -b next-ntuple-format #remotes/origin/next-ntuple-format
+cd UHH2
+git checkout next-ntuple-format
+cd ..
 ```
 
 Compile and test run:
