@@ -8,7 +8,7 @@ Basic environment setup:
 ```
 source /cvmfs/cms.cern.ch/cmsset_default.sh
 export SCRAM_ARCH=slc6_amd64_gcc491
-export CMSSW_GIT_REFERENCE=SEE_BELOW
+export CMSSW_GIT_REFERENCE=SEE_BELOW (not needed if you have less than 90% used of your afs quota at desy)
 ```
 where the variable "CMSSW_GIT_REFERENCE" points to a directory where you have enough space to hold the git objects for CMSSW.
 
@@ -23,9 +23,8 @@ git cms-init
 ## 2. Apply POG Recipes
 
 Now update CMSSW to implement additional recipes from the object groups. Right now, there is only one recipe to include for the electron ids, see [CutBasedElectronIdentificationRun2](https://twiki.cern.ch/twiki/bin/view/CMS/CutBasedElectronIdentificationRun2). Note that the recipe there right now (2015-02-25) boils down to
-```
-git cms-merge-topic ikrav:egm_id_phys14
-```
+"git cms-merge-topic ikrav:egm_id_phys14" (do not type this command!).
+
 
 However, it assumes that you have CMSSW72X. To apply the same change to CMSSW740, some more work is needed. Note that the steps will be similar to other recipes, so it is explained here in some detail:
 
