@@ -14,8 +14,8 @@ where the variable "CMSSW_GIT_REFERENCE" points to a directory where you have en
 
 Checkout CMSSW and init environment:
 ```
-cmsrel CMSSW_7_4_0_pre8
-cd CMSSW_7_4_0_pre8/src
+cmsrel CMSSW_7_4_0_pre6
+cd CMSSW_7_4_0_pre6/src
 cmsenv
 git cms-init
 ```
@@ -34,7 +34,7 @@ git fetch official-cmssw CMSSW_7_2_0
 # fetch the change to merge according to the recipe:
 git fetch -n https://github.com/ikrav/cmssw egm_id_phys14:egm_id_phys14
 # now rebase the change between CMSSW720 and egm_id_phys14 on the current version:
-git rebase -i --onto from-CMSSW_7_4_0_pre8 CMSSW_7_2_0 egm_id_phys14
+git rebase -i --onto from-CMSSW_7_4_0_pre6 CMSSW_7_2_0 egm_id_phys14
 ```
 
 Note that the interactive rebasing will let you pick the commits to use. Only use the two commites for electron id (fc09a2a, 0d9227c), not the ones for photon id (f729f8e, a5841dd), as the photon id changes do not compile in the new release and we do not use it anyway. (To find out which commit to pick, use gitk before the rebase and inspect the changed files).
