@@ -21,6 +21,7 @@ To install `UHH2`, clone it with git into an existing CMSSW installation, e.g.:
 cmsrel CMSSW_7_2_1_patch4
 cd CMSSW_7_2_1_patch4/src
 git clone https://github.com/UHH2/UHH2.git
+cd UHH2; git checkout next-ntuple-format    (needed for latest UHH2 version)
 ```
 
 Note that it is important to do that within the `src` directory of a CMSSW installation; creating a symlink from `CMSSW/src` to `UHH2` is not enough.
