@@ -9,7 +9,7 @@ Basic environment setup:
 source /cvmfs/cms.cern.ch/cmsset_default.sh
 export SCRAM_ARCH=slc6_amd64_gcc491
 export CMSSW_GIT_REFERENCE=<DIRECTORYWITHENOUGHSPACE>/cmssw.git 
-(last line is not needed if you have less than 90% used of your afs quota at desy)
+(last line is not needed if you have <80% used of your afs quota at desy)
 ```
 where the variable "CMSSW_GIT_REFERENCE" points to a directory where you have enough space to hold the git objects for CMSSW.
 
