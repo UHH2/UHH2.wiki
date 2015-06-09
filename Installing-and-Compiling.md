@@ -27,6 +27,7 @@ rm -rf RecoEgamma/ElectronIdentification/data
 git clone https://github.com/cms-data/RecoEgamma-ElectronIdentification.git RecoEgamma/ElectronIdentification/data
 rm -rf RecoEgamma/PhotonIdentification/data
 git clone https://github.com/cms-data/RecoEgamma-PhotonIdentification.git RecoEgamma/PhotonIdentification/data
+scram b -j
 
 git clone https://github.com/UHH2/UHH2.git
 cd UHH2; git checkout master
