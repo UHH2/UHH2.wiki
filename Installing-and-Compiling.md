@@ -22,8 +22,19 @@ cmsrel CMSSW_7_4_2
 cd CMSSW_7_4_2/src
 cmsenv
 
+
 git cms-merge-topic 9003 #this is the version that is in CMSSW_7_4_X
 scram b -j
+
+```
+
+(if this exceeds your quota, do 
+```
+export CMSSW_GIT_REFERENCE=<DIRECTORYWITHENOUGHSPACE>/cmssw.git
+```
+
+```
+
 
 git clone https://github.com/UHH2/UHH2.git
 cd UHH2; git checkout master
