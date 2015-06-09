@@ -18,13 +18,24 @@ Before compiling SFrame, remember to setup CMSSW first (to build SFrame against 
 To install `UHH2`, clone it with git into an existing CMSSW installation, e.g.:
 
 ```
-cmsrel CMSSW_7_2_1_patch4
-cd CMSSW_7_2_1_patch4/src
+cmsrel CMSSW_7_4_2
+cd CMSSW_7_4_2/src
+cmsenv
+
+git cms-merge-topic 9003 #this is the version that is in CMSSW_7_4_X
+rm -rf RecoEgamma/ElectronIdentification/data
+git clone https://github.com/cms-data/RecoEgamma-ElectronIdentification.git RecoEgamma/ElectronIdentification/data
+rm -rf RecoEgamma/PhotonIdentification/data
+git clone https://github.com/cms-data/RecoEgamma-PhotonIdentification.git RecoEgamma/PhotonIdentification/data
+
 git clone https://github.com/UHH2/UHH2.git
-cd UHH2; git checkout next-ntuple-format    (needed for latest UHH2 version)
+cd UHH2; git checkout master
 ```
+Please have a look at the recommendations of the egamma POG: https://twiki.cern.ch/twiki/bin/view/CMS/CutBasedElectronIdentificationRun2
 
 Note that it is important to do that within the `src` directory of a CMSSW installation; creating a symlink from `CMSSW/src` to `UHH2` is not enough.
+
+
 
 ## 3. Compiling
 
