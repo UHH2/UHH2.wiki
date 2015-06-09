@@ -24,7 +24,7 @@ cmsenv
 
 
 git cms-merge-topic 9003 #this is the version that is in CMSSW_7_4_X
-scram b -j
+scram b -j 8
 
 ```
 
