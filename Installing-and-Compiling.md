@@ -32,14 +32,14 @@ If this exceeds your quota, do
 ```
 export CMSSW_GIT_REFERENCE=<DIRECTORYWITHENOUGHSPACE>/cmssw.git
 ```
-and try again.
+and try again. Please also have a look at the recommendations of the egamma POG: https://twiki.cern.ch/twiki/bin/view/CMS/CutBasedElectronIdentificationRun2
 
 ```
 
 git clone https://github.com/UHH2/UHH2.git
 cd UHH2; git checkout master
 ```
-Please have a look at the recommendations of the egamma POG: https://twiki.cern.ch/twiki/bin/view/CMS/CutBasedElectronIdentificationRun2
+
 
 Note that it is important to do that within the `src` directory of a CMSSW installation; creating a symlink from `CMSSW/src` to `UHH2` is not enough.
 
