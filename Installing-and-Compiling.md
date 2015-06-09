@@ -28,13 +28,13 @@ scram b -j
 
 ```
 
-(if this exceeds your quota, do 
+If this exceeds your quota, do 
 ```
 export CMSSW_GIT_REFERENCE=<DIRECTORYWITHENOUGHSPACE>/cmssw.git
 ```
+and try again.
 
 ```
-
 
 git clone https://github.com/UHH2/UHH2.git
 cd UHH2; git checkout master
