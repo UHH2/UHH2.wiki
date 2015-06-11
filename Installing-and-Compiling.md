@@ -18,8 +18,8 @@ Before compiling SFrame, remember to setup CMSSW first (to build SFrame against 
 To install `UHH2`, clone it with git into an existing CMSSW installation, e.g.:
 
 ```
-cmsrel CMSSW_7_4_2
-cd CMSSW_7_4_2/src
+cmsrel CMSSW_7_4_3
+cd CMSSW_7_4_3/src
 cmsenv
 
 git cms-merge-topic 9003 #this is the version that is in CMSSW_7_4_X
