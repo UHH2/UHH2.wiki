@@ -22,6 +22,10 @@ cmsrel CMSSW_7_4_3
 cd CMSSW_7_4_3/src
 cmsenv
 
+git cms-init
+git remote add btv-cmssw https://github.com/cms-btv-pog/cmssw.git
+git fetch btv-cmssw
+git cms-merge-topic -u cms-btv-pog:BoostedDoubleSVTagger-WithWeightFiles-v2_from-CMSSW_7_4_1
 git cms-merge-topic 9003 #this is the version that is in CMSSW_7_4_X
 rm -rf RecoEgamma/ElectronIdentification/data
 git clone https://github.com/cms-data/RecoEgamma-ElectronIdentification.git RecoEgamma/ElectronIdentification/data
