@@ -23,6 +23,7 @@ cd CMSSW_7_4_3/src
 cmsenv
 
 git cms-init
+git cms-merge-topic gkasieczka:htt-v2-74X
 git remote add btv-cmssw https://github.com/cms-btv-pog/cmssw.git
 git fetch btv-cmssw
 git cms-merge-topic -u cms-btv-pog:BoostedDoubleSVTagger-WithWeightFiles-v2_from-CMSSW_7_4_1
