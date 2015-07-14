@@ -44,7 +44,7 @@ and try again. Please also have a look at the recommendations of the egamma POG:
 ```
 
 git clone https://github.com/UHH2/UHH2.git
-cd UHH2
+
 ```
 
 
