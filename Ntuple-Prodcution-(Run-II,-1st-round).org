@@ -9,3 +9,12 @@ Please sign up in the table below if you are processing a Run II sample. Enter t
 |-----------+------+----------|
 |/SingleMuon/Run2015B-PromptReco-v1/MINIAOD|||
  
+** Signal samples
+
+|Sample name|Person|Short name|
+|-----------+------+----------|
+
+** Background samples
+
+|Sample name|Person|Short name|
+|-----------+------+----------|
