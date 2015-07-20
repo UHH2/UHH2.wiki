@@ -18,6 +18,6 @@ Please sign up in the table below if you are processing a Run II sample. Enter t
 
 |Sample name|Person|Short name|
 |-----------+------+----------|
-|/TT_TuneCUETP8M1_13TeV-powheg-pythia8/RunIISpring15DR74-Asympt50ns_MCRUN2_74_V9A-v4/MINIAODSIM|||
+|/TT_TuneCUETP8M1_13TeV-powheg-pythia8/RunIISpring15DR74-Asympt50ns_MCRUN2_74_V9A-v4/MINIAODSIM|Thomas||
 |/TT_Mtt-700to1000_TuneCUETP8M1_13TeV-powheg-pythia8/RunIISpring15DR74-Asympt50ns_MCRUN2_74_V9A_ext1-v1/MINIAODSIM|||
 |/TT_Mtt-1000toInf_TuneCUETP8M1_13TeV-powheg-pythia8/RunIISpring15DR74-Asympt50ns_MCRUN2_74_V9A_ext1-v2/MINIAODSIM|||
