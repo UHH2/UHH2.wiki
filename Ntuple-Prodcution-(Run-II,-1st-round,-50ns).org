@@ -7,7 +7,7 @@ Please sign up in the table below if you are processing a Run II sample. Enter t
 
 |Sample name|Person|Short name|
 |-----------+------+----------|
-|/SingleElectron/Run2015B-PromptReco-v1/MINIAOD|||
+|/SingleElectron/Run2015B-PromptReco-v1/MINIAOD|Thomas||
 |/SingleMuon/Run2015B-PromptReco-v1/MINIAOD|Thomas||
  
 ** Signal samples
