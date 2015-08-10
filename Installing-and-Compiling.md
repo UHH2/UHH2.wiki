@@ -27,6 +27,7 @@ git cms-merge-topic gkasieczka:htt-v2-74X
 git cms-addpkg RecoEgamma/ElectronIdentification/
 rm -rf RecoEgamma/ElectronIdentification/data/
 git clone https://github.com/cms-data/RecoEgamma-ElectronIdentification.git RecoEgamma/ElectronIdentification/data/ 
+git cms-merge-topic -u cms-met:METCorUnc74X
 scram b -j 10
 
 
