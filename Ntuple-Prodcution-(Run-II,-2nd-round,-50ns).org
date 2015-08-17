@@ -9,6 +9,7 @@ Please sign up in the table below if you are processing a Run II sample. Enter t
 ** Data samples
 
 When running on the Jul17 samples, you have to set =metfilterpath= to =PAT=. The Jul17 samples are required to describe data with run<=251562 (see [[https://twiki.cern.ch/twiki/bin/viewauth/CMS/MissingETOptionalFiltersRun2#early_data_issues_for_the_july_5][this link]] for details).
+Events with run<=251562 have to be removed from the PromptReco data sets.
 
 |Sample name|Person|Short name|
 |-----------+------+----------|
