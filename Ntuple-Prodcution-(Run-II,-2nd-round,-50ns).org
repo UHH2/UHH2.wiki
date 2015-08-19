@@ -15,10 +15,10 @@ Events with run<=251562 have to be removed from the PromptReco data sets.
 |-----------+------+----------|
 |/SingleElectron/Run2015B-PromptReco-v1/MINIAOD|Thomas|DATA_SingleEle|
 |/SingleMuon/Run2015B-PromptReco-v1/MINIAOD|Thomas|DATA_SingleMu|
-|/JetHT/Run2015B-PromptReco-v1/MINIAOD|||
+|/JetHT/Run2015B-PromptReco-v1/MINIAOD|Thomas||
 |/SingleElectron/Run2015B-17Jul2015-v1/MINIAOD|Thomas|DATA_SingleEle|
 |/SingleMuon/Run2015B-17Jul2015-v1/MINIAOD|Thomas|DATA_SingleMu|
-|/JetHT/Run2015B-17Jul2015-v1/MINIAOD|||
+|/JetHT/Run2015B-17Jul2015-v1/MINIAOD|Thomas||
  
 ** Signal samples
 
