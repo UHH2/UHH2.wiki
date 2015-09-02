@@ -6,11 +6,11 @@ Please sign up in the table below if you are processing a Run II sample. Enter t
 
 *Important:* If you want to process 50ns MC samples you have to change the following line in ntuplewriter.py: 
 
-=inputLabel = cms.InputTag('HBHENoiseFilterResultProducer','HBHENoiseFilterResultRun2Loose')=, #for 25ns
+=inputLabel = cms.InputTag('HBHENoiseFilterResultProducer','HBHENoiseFilterResultRun2Loose'), #for 25ns=
 
 to
 
-=inputLabel = cms.InputTag('HBHENoiseFilterResultProducer','HBHENoiseFilterResult')=, #for 50ns
+=inputLabel = cms.InputTag('HBHENoiseFilterResultProducer','HBHENoiseFilterResult'), #for 50ns=
 
 
 
