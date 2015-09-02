@@ -5,8 +5,11 @@ Please sign up in the table below if you are processing a Run II sample. Enter t
 **** For MC the nickname has to to start with "MC_" otherwise the ntuplewriter thinks its data and no GenParticles are stored 
 
 If you want to process 50ns MC samples you have to change the following line in ntuplewriter.py: 
+
 inputLabel = cms.InputTag('HBHENoiseFilterResultProducer','HBHENoiseFilterResultRun2Loose'), #for 25ns
+
 to
+
 inputLabel = cms.InputTag('HBHENoiseFilterResultProducer','HBHENoiseFilterResult'), #for 50ns
 
 
