@@ -42,7 +42,7 @@ and try again. Please also have a look at the recommendations of the egamma POG:
 If you want to use Puppi please look at https://twiki.cern.ch/twiki/bin/viewauth/CMS/PUPPI for the latest Puppi tune.
 
 ```
-git clone https://github.com/UHH2/UHH2.git
+git clone -b RunII_50ns https://github.com/UHH2/UHH2.git
 ```
 
 
