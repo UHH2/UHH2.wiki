@@ -4,7 +4,7 @@ Please sign up in the table below if you are processing a Run II sample. Enter t
 
 **** For MC the nickname has to to start with "MC_" otherwise the ntuplewriter thinks its data and no GenParticles are stored 
 
-The production has to be based on the instructions given at [[twiki link][https://github.com/UHH2/UHH2/wiki/Installing-and-Compiling-(Run-II,-25ns)]]
+The production has to be based on the instructions given at [[https://github.com/UHH2/UHH2/wiki/Installing-and-Compiling-(Run-II,-25ns)][twiki link]]
 
 ** Signal samples
 
