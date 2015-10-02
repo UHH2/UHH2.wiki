@@ -1,6 +1,6 @@
 # Note for crab: add the line
 
-config.JobType.inputFiles = ['Summer15_25nsV2_DATA.db']
+config.JobType.inputFiles = ['Summer15_25nsV2_MC.db']
 
 to the configuration file, to ship together with the job the JEC db file located in `UHH2/core/python`, eventually adjusting the paths if needed.
 
