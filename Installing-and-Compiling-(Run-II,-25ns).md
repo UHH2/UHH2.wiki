@@ -28,7 +28,7 @@ git cms-merge-topic ikrav:egm_id_747_v2
 git cms-merge-topic -u cms-met:METCorUnc74X
 scram b -j 10
 
-
+git clone -b RunII_25ns_v1 https://github.com/UHH2/UHH2.git
 ```
 
 If this exceeds your quota, do 
@@ -38,11 +38,6 @@ export CMSSW_GIT_REFERENCE=<DIRECTORYWITHENOUGHSPACE>/cmssw.git
 and try again. Please also have a look at the recommendations of the egamma POG: https://twiki.cern.ch/twiki/bin/view/CMS/CutBasedElectronIdentificationRun2.
 
 If you want to use Puppi please look at https://twiki.cern.ch/twiki/bin/viewauth/CMS/PUPPI for the latest Puppi tune.
-
-```
-git clone https://github.com/UHH2/UHH2.git
-```
-
 
 Note that it is important to do that within the `src` directory of a CMSSW installation; creating a symlink from `CMSSW/src` to `UHH2` is not enough.
 
