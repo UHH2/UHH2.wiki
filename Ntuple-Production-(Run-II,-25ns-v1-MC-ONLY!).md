@@ -13,6 +13,7 @@ to
 =inputLabel = cms.InputTag('HBHENoiseFilterResultProducer','HBHENoiseFilterResult'), #for 50ns=
 
 ** Signal samples
+
 |Sample name|Person|Short name|Cross section [pb]| Lumi weight [pb^{-1}]|
 |-----------+------+----------+-------------+------------|
 |/ZprimeToTT_M-500_W-5_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring15DR74-Asympt50ns_MCRUN2_74_V9A-v1/MINIAODSIM| marino | MC_ZprimeToTT_01w_M0500 | | |
