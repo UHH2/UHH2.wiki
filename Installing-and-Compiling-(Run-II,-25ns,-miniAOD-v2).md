@@ -1,3 +1,9 @@
+# Note for crab: add the line
+
+config.JobType.inputFiles = ['Summer15_25nsV2_MC.db','Summer15_25nsV5_DATA.db']
+
+to the configuration file, to ship together with the job the JEC db file located in `UHH2/core/python`, eventually adjusting the paths if needed.
+
 # Installation
 
 Installing requires two steps: Installing SFrame and installing UHH2. It is assumed that a CMS environment is available on the machine.
