@@ -56,6 +56,18 @@ The production has to be based on the instructions given at [[https://github.com
 | /ZprimeToTT_M-2000_W-600_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring15DR74-Asympt25ns_MCRUN2_74_V9-v2/MINIAODSIM  | marino |  MC_ZprimeToTT_30w_M2000  | | |
 | /ZprimeToTT_M-3000_W-900_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring15DR74-Asympt25ns_MCRUN2_74_V9-v1/MINIAODSIM  | marino |  MC_ZprimeToTT_30w_M3000  | | |
 | /ZprimeToTT_M-4000_W-1200_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring15DR74-Asympt25ns_MCRUN2_74_V9-v1/MINIAODSIM | marino |  MC_ZprimeToTT_30w_M4000  | | |
+| /TprimeBToTH_M-700_RH_TuneCUETP8M1_13TeV-madgraph-pythia8/RunIISpring15DR74-Asympt25ns_MCRUN2_74_V9-v1/MINIAODSIM   | Heiner | MC_TpB_TH_RH_M0700 | | |
+| /TprimeBToTH_M-1300_RH_TuneCUETP8M1_13TeV-madgraph-pythia8/RunIISpring15DR74-Asympt25ns_MCRUN2_74_V9-v1/MINIAODSIM  | Heiner | MC_TpB_TH_RH_M1300 | | |
+| /TprimeBToTH_M-1700_RH_TuneCUETP8M1_13TeV-madgraph-pythia8/RunIISpring15DR74-Asympt25ns_MCRUN2_74_V9-v1/MINIAODSIM  | Heiner | MC_TpB_TH_RH_M1700 | | |
+| /TprimeTToTH_M-700_RH_TuneCUETP8M1_13TeV-madgraph-pythia8/RunIISpring15DR74-Asympt25ns_MCRUN2_74_V9-v1/MINIAODSIM   | Heiner | MC_TpT_TH_RH_M0700 | | |
+| /TprimeTToTH_M-1300_RH_TuneCUETP8M1_13TeV-madgraph-pythia8/RunIISpring15DR74-Asympt25ns_MCRUN2_74_V9-v1/MINIAODSIM  | Heiner | MC_TpT_TH_RH_M1300 | | |
+| /TprimeTToTH_M-1700_RH_TuneCUETP8M1_13TeV-madgraph-pythia8/RunIISpring15DR74-Asympt25ns_MCRUN2_74_V9-v1/MINIAODSIM  | Heiner | MC_TpT_TH_RH_M1700 | | |
+| /TprimeBToTH_M-700_LH_TuneCUETP8M1_13TeV-madgraph-pythia8/RunIISpring15DR74-Asympt25ns_MCRUN2_74_V9-v1/MINIAODSIM   | Heiner | MC_TpB_TH_LH_M0700 | | |
+| /TprimeBToTH_M-1200_LH_TuneCUETP8M1_13TeV-madgraph-pythia8/RunIISpring15DR74-Asympt25ns_MCRUN2_74_V9-v1/MINIAODSIM  | Heiner | MC_TpB_TH_LH_M1200 | | |
+| /TprimeBToTH_M-1700_LH_TuneCUETP8M1_13TeV-madgraph-pythia8/RunIISpring15DR74-Asympt25ns_MCRUN2_74_V9-v1/MINIAODSIM  | Heiner | MC_TpB_TH_LH_M1700 | | |
+| /TprimeTToTH_M-700_LH_TuneCUETP8M1_13TeV-madgraph-pythia8/RunIISpring15DR74-Asympt25ns_MCRUN2_74_V9-v1/MINIAODSIM   | Heiner | MC_TpT_TH_LH_M0700 | | |
+| /TprimeTToTH_M-1200_LH_TuneCUETP8M1_13TeV-madgraph-pythia8/RunIISpring15DR74-Asympt25ns_MCRUN2_74_V9-v1/MINIAODSIM  | Heiner | MC_TpT_TH_LH_M1200 | | |
+| /TprimeTToTH_M-1700_LH_TuneCUETP8M1_13TeV-madgraph-pythia8/RunIISpring15DR74-Asympt25ns_MCRUN2_74_V9-v1/MINIAODSIM  | Heiner | MC_TpT_TH_LH_M1700 | | |
 
 
 
