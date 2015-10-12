@@ -112,11 +112,15 @@ The production has to be based on the instructions given at [[https://github.com
 |/QCD_Pt_80to170_bcToE_TuneCUETP8M1_13TeV_pythia8/RunIISpring15DR74-Asympt25ns_MCRUN2_74_V9-v2/MINIAODSIM|Doug| | | |
 |/QCD_Pt_170to250_bcToE_TuneCUETP8M1_13TeV_pythia8/RunIISpring15DR74-Asympt25ns_MCRUN2_74_V9-v1/MINIAODSIM|Doug| | | |
 |/QCD_Pt_250toInf_bcToE_TuneCUETP8M1_13TeV_pythia8/RunIISpring15DR74-Asympt25ns_MCRUN2_74_V9-v2/MINIAODSIM|Doug| | | |
- | /WJetsToLNu_HT-100To200_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring15DR74-Asympt25ns_MCRUN2_74_V9-v1/MINIAODSIM   | Heiner | MC_WJets_LNu_HT100To200   | | |
- | /WJetsToLNu_HT-200To400_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring15DR74-Asympt25ns_MCRUN2_74_V9-v1/MINIAODSIM   | Heiner | MC_WJets_LNu_HT200To400   | | |
- | /WJetsToLNu_HT-400To600_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring15DR74-Asympt25ns_MCRUN2_74_V9-v3/MINIAODSIM   | Heiner | MC_WJets_LNu_HT400To600   | | |
- | /WJetsToLNu_HT-600To800_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring15DR74-Asympt25ns_MCRUN2_74_V9-v2/MINIAODSIM   | Heiner | MC_WJets_LNu_HT600To800   | | |
- | /WJetsToLNu_HT-800To1200_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring15DR74-Asympt25ns_MCRUN2_74_V9-v1/MINIAODSIM  | Heiner | MC_WJets_LNu_HT800To1200  | | |
- | /WJetsToLNu_HT-1200To2500_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring15DR74-Asympt25ns_MCRUN2_74_V9-v1/MINIAODSIM | Heiner | MC_WJets_LNu_HT1200To2500 | | |
- | /WJetsToLNu_HT-2500ToInf_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring15DR74-Asympt25ns_MCRUN2_74_V9-v2/MINIAODSIM  | Heiner | MC_WJets_LNu_HT2500ToInf  | | |
+| /WJetsToLNu_HT-100To200_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring15DR74-Asympt25ns_MCRUN2_74_V9-v1/MINIAODSIM   | Heiner | MC_WJets_LNu_HT100To200   | 1347    * 1.21 | 6222.697 |
+| /WJetsToLNu_HT-200To400_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring15DR74-Asympt25ns_MCRUN2_74_V9-v1/MINIAODSIM   | Heiner | MC_WJets_LNu_HT200To400   | 360     * 1.21 | 12010.68 |
+| /WJetsToLNu_HT-400To600_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring15DR74-Asympt25ns_MCRUN2_74_V9-v3/MINIAODSIM   | Heiner | MC_WJets_LNu_HT400To600   | 48.98   * 1.21 | 32087.73 |
+| /WJetsToLNu_HT-600To800_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring15DR74-Asympt25ns_MCRUN2_74_V9-v2/MINIAODSIM   | Heiner | MC_WJets_LNu_HT600To800   | 12.8    * 1.21 | 257265.6 |
+| /WJetsToLNu_HT-800To1200_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring15DR74-Asympt25ns_MCRUN2_74_V9-v1/MINIAODSIM  | Heiner | MC_WJets_LNu_HT800To1200  | 5.261   * 1.21 | 247357.8 |
+| /WJetsToLNu_HT-1200To2500_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring15DR74-Asympt25ns_MCRUN2_74_V9-v1/MINIAODSIM | Heiner | MC_WJets_LNu_HT1200To2500 | 1.334   * 1.21 | 158373.4 |
+| /WJetsToLNu_HT-2500ToInf_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring15DR74-Asympt25ns_MCRUN2_74_V9-v2/MINIAODSIM  | Heiner | MC_WJets_LNu_HT2500ToInf  | 0.03089 * 1.21 | 6769850. |
 
+
+[[https://cms-pdmv.cern.ch/mcm/requests?page=0&prepid=SUS-RunIISummer15GS-*&dataset_name=WJetsToLNu_HT-*To*_TuneCUETP8M1_13TeV-madgraphMLM-pythia8&shown=262169][Link to WJets]] samples on MCM (for cross-sections).
+
+[[https://cmsweb.cern.ch/das/request?view=list&limit=50&instance=prod%2Fglobal&input=dataset+dataset%3D%2FWJetsToLNu_HT*%2FRunIISpring15DR74-Asympt25ns_*%2FMINIAODSIM+site%3DT2_DE_DESY][Link to WJets]] samples at DESY on DAS.
