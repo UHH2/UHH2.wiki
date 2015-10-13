@@ -8,6 +8,6 @@ The production has to be based on the instructions given at [[https://github.com
 
 ** Data samples
 
-|Sample name|Person|Short name|
-|-----------+------+----------|
-|SingleMuon|Ivan||
+|Sample name|Person|Short name|Lumi|
+|-----------+------+----------+---------|
+|SingleMuon|Ivan|https://github.com/UHH2/UHH2/blob/RunII_25ns_promptrecoDv3/common/datasets/RunII_25ns_promptrecoDv3/SingleMuon_Run2015D-PromptReco-v3_MINIAOD.xml or https://github.com/UHH2/UHH2/blob/RunII_25ns_v1/common/datasets/RunII_25ns_v1/SingleMuon_Run2015D-PromptReco-v3_MINIAOD.xml | 223.24/pb |
