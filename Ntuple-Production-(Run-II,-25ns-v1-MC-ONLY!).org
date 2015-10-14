@@ -31,7 +31,7 @@ The production has to be based on the instructions given at [[https://github.com
 |/TTbarDMJets_scalar_Mchi-1_Mphi-50_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring15DR74-Asympt25ns_MCRUN2_74_V9-v1/MINIAODSIM | Mareike |TTbarDMJets_scalar_Mchi-1_Mphi-50.xml|3.088| | 
 |/TTbarDMJets_pseudoscalar_Mchi-1_Mphi-10_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring15DR74-Asympt25ns_MCRUN2_74_V9-v1/MINIAODSIM | Mareike |TTbarDMJets_pseudoscalar_Mchi-1_Mphi-10.xml|| | 
 |/TTbarDMJets_scalar_Mchi-10_Mphi-50_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring15DR74-Asympt25ns_MCRUN2_74_V9-v1/MINIAODSIM | Mareike |TTbarDMJets_scalar_Mchi-10_Mphi-50.xml|3.097| | 
-|/TTbarDMJets_pseudoscalar_Mchi-10_Mphi-100_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring15DR74-Asympt25ns_MCRUN2_74_V9-v1/MINIAODSIM | Mareike |TTbarDMJets_pseudoscalar_Mchi-10_Mphi-100.xml|0.1976| | 
+|/TTbarDMJets_pseudoscalar_Mchi-10_Mphi-10_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring15DR74-Asympt25ns_MCRUN2_74_V9-v1/MINIAODSIM | Mareike |TTbarDMJets_pseudoscalar_Mchi-10_Mphi-10.xml|| | 
 |/TTbarDMJets_pseudoscalar_Mchi-150_Mphi-200_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring15DR74-Asympt25ns_MCRUN2_74_V9-v1/MINIAODSIM | Mareike |TTbarDMJets_pseudoscalar_Mchi-150_Mphi-200.xml|| | 	 
 | /ZprimeToTT_M-500_W-5_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring15DR74-Asympt25ns_MCRUN2_74_V9-v3/MINIAODSIM     | marino |  MC_ZprimeToTT_01w_M0500  | | |
 | /ZprimeToTT_M-750_W-7p5_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring15DR74-Asympt25ns_MCRUN2_74_V9-v2/MINIAODSIM   | marino |  MC_ZprimeToTT_01w_M0750 [#213]  | | |
