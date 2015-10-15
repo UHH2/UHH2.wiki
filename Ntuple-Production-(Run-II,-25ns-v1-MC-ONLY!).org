@@ -11,26 +11,26 @@ The production has to be based on the instructions given at [[https://github.com
 |Sample name|Person|Short name|Cross section [pb]| Lumi weight [pb^{-1}]|
 |-----------+------+----------+-------------+------------|
 |/BprimeTToTW_M-*_*H_TuneCUETP8M1_13TeV-madgraph-pythia8/RunIISpring15DR74-Asympt25ns_MCRUN2_74_V9-v*/MINIAODSIM|Daniel | | | |
-|/TTbarDMJets_EFT_M-100_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring15DR74-Asympt25ns_MCRUN2_74_V9-v1/MINIAODSIM | Mareike |TTbarDMJets_EFT_M-100.xml|5.415*10^{-6}|| 
-|/TTbarDMJets_EFT_M-1_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring15DR74-Asympt25ns_MCRUN2_74_V9-v1/MINIAODSIM | Mareike |TTbarDMJets_EFT_M-1.xml|6.821*10^{-6}|| 
-|/TTbarDMJets_EFT_M-200_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring15DR74-Asympt25ns_MCRUN2_74_V9-v1/MINIAODSIM | Mareike |TTbarDMJets_EFT_M-200.xml|3.827*10^{-6}| | 
-|/TTbarDMJets_pseudoscalar_Mchi-10_Mphi-50_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring15DR74-Asympt25ns_MCRUN2_74_V9-v1/MINIAODSIM | Mareike |TTbarDMJets_pseudoscalar_Mchi-10_Mphi-50.xml|3.091*10^{-1}| | 
-|/TTbarDMJets_pseudoscalar_Mchi-10_Mphi-100_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring15DR74-Asympt25ns_MCRUN2_74_V9-v1/MINIAODSIM | Mareike |TTbarDMJets_pseudoscalar_Mchi-10_Mphi-100.xml|0.1976 | | 
-|/TTbarDMJets_pseudoscalar_Mchi-50_Mphi-300_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring15DR74-Asympt25ns_MCRUN2_74_V9-v1/MINIAODSIM | Mareike |TTbarDMJets_pseudoscalar_Mchi-50_Mphi-300.xml|3.845*10^{-2} | | 
-|/TTbarDMJets_pseudoscalar_Mchi-50_Mphi-50_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring15DR74-Asympt25ns_MCRUN2_74_V9-v1/MINIAODSIM | Mareike |TTbarDMJets_pseudoscalar_Mchi-50_Mphi-50.xml|2.928*10^{-3}| | 
-|/TTbarDMJets_scalar_Mchi-10_Mphi-10_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring15DR74-Asympt25ns_MCRUN2_74_V9-v1/MINIAODSIM | Mareike |TTbarDMJets_scalar_Mchi-10_Mphi-10.xml|1.011*10^{-1}| | 
-|/TTbarDMJets_scalar_Mchi-1_Mphi-100_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring15DR74-Asympt25ns_MCRUN2_74_V9-v1/MINIAODSIM | Mareike |TTbarDMJets_scalar_Mchi-1_Mphi-100.xml|7.205*10^{-1}| | 
-|/TTbarDMJets_pseudoscalar_Mchi-500_Mphi-500_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring15DR74-Asympt25ns_MCRUN2_74_V9-v1/MINIAODSIM | Mareike |TTbarDMJets_pseudoscalar_Mchi-500_Mphi-500.xml|2.904*10^{-6}| | 
-|/TTbarDMJets_scalar_Mchi-50_Mphi-50_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring15DR74-Asympt25ns_MCRUN2_74_V9-v1/MINIAODSIM | Mareike |TTbarDMJets_scalar_Mchi-50_Mphi-50.xml|2.567*10^{-3}| |  
-|/TTbarDMJets_scalar_Mchi-50_Mphi-300_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring15DR74-Asympt25ns_MCRUN2_74_V9-v1/MINIAODSIM | Mareike |TTbarDMJets_scalar_Mchi-50_Mphi-300.xml|3.046*10^{-2}| | 
-|/TTbarDMJets_scalar_Mchi-150_Mphi-1000_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring15DR74-Asympt25ns_MCRUN2_74_V9-v3/MINIAODSIM | Mareike |TTbarDMJets_scalar_Mchi-150_Mphi-1000.xml|2.964*10^{-4}| | 
-|/TTbarDMJets_pseudoscalar_Mchi-1_Mphi-100_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring15DR74-Asympt25ns_MCRUN2_74_V9-v1/MINIAODSIM | Mareike |TTbarDMJets_pseudoscalar_Mchi-1_Mphi-100.xml|0.1932| | 
-|/TTbarDMJets_pseudoscalar_Mchi-1_Mphi-300_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring15DR74-Asympt25ns_MCRUN2_74_V9-v1/MINIAODSIM | Mareike |TTbarDMJets_pseudoscalar_Mchi-1_Mphi-300.xml|3.95*10^{-2}| | 
-|/TTbarDMJets_scalar_Mchi-10_Mphi-100_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring15DR74-Asympt25ns_MCRUN2_74_V9-v1/MINIAODSIM | Mareike |TTbarDMJets_scalar_Mchi-10_Mphi-100.xml|7.417*10^{-1}| | 
-|/TTbarDMJets_scalar_Mchi-150_Mphi-500_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring15DR74-Asympt25ns_MCRUN2_74_V9-v3/MINIAODSIM | Mareike |TTbarDMJets_scalar_Mchi-150_Mphi-500.xml|3.55*10^{-3}| | 
-|/TTbarDMJets_scalar_Mchi-1_Mphi-50_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring15DR74-Asympt25ns_MCRUN2_74_V9-v1/MINIAODSIM | Mareike |TTbarDMJets_scalar_Mchi-1_Mphi-50.xml|3.088| | 
+|/TTbarDMJets_EFT_M-100_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring15DR74-Asympt25ns_MCRUN2_74_V9-v1/MINIAODSIM | Mareike |TTbarDMJets_EFT_M-100.xml|5.415*10^{-6}|57301200370| 
+|/TTbarDMJets_EFT_M-1_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring15DR74-Asympt25ns_MCRUN2_74_V9-v1/MINIAODSIM | Mareike |TTbarDMJets_EFT_M-1.xml|6.821*10^{-6}|45901773930| 
+|/TTbarDMJets_EFT_M-200_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring15DR74-Asympt25ns_MCRUN2_74_V9-v1/MINIAODSIM | Mareike |TTbarDMJets_EFT_M-200.xml|3.827*10^{-6}| 77601515550| 
+|/TTbarDMJets_pseudoscalar_Mchi-10_Mphi-50_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring15DR74-Asympt25ns_MCRUN2_74_V9-v1/MINIAODSIM | Mareike |TTbarDMJets_pseudoscalar_Mchi-10_Mphi-50.xml|3.091*10^{-1}|163325.8 | 
+|/TTbarDMJets_pseudoscalar_Mchi-10_Mphi-100_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring15DR74-Asympt25ns_MCRUN2_74_V9-v1/MINIAODSIM | Mareike |TTbarDMJets_pseudoscalar_Mchi-10_Mphi-100.xml|0.1976 | 250344.1| 
+|/TTbarDMJets_pseudoscalar_Mchi-50_Mphi-300_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring15DR74-Asympt25ns_MCRUN2_74_V9-v1/MINIAODSIM | Mareike |TTbarDMJets_pseudoscalar_Mchi-50_Mphi-300.xml|3.845*10^{-2} |1671503.6 | 
+|/TTbarDMJets_pseudoscalar_Mchi-50_Mphi-50_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring15DR74-Asympt25ns_MCRUN2_74_V9-v1/MINIAODSIM | Mareike |TTbarDMJets_pseudoscalar_Mchi-50_Mphi-50.xml|2.928*10^{-3}| 19144916.2| 
+|/TTbarDMJets_scalar_Mchi-10_Mphi-10_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring15DR74-Asympt25ns_MCRUN2_74_V9-v1/MINIAODSIM | Mareike |TTbarDMJets_scalar_Mchi-10_Mphi-10.xml|1.011*10^{-1}|494648.9 | 
+|/TTbarDMJets_scalar_Mchi-1_Mphi-100_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring15DR74-Asympt25ns_MCRUN2_74_V9-v1/MINIAODSIM | Mareike |TTbarDMJets_scalar_Mchi-1_Mphi-100.xml|7.205*10^{-1}|71303.3 | 
+|/TTbarDMJets_pseudoscalar_Mchi-500_Mphi-500_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring15DR74-Asympt25ns_MCRUN2_74_V9-v1/MINIAODSIM | Mareike |TTbarDMJets_pseudoscalar_Mchi-500_Mphi-500.xml|2.904*10^{-6}|17922176310 | 
+|/TTbarDMJets_scalar_Mchi-50_Mphi-50_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring15DR74-Asympt25ns_MCRUN2_74_V9-v1/MINIAODSIM | Mareike |TTbarDMJets_scalar_Mchi-50_Mphi-50.xml|2.567*10^{-3}|19144916.2 |  
+|/TTbarDMJets_scalar_Mchi-50_Mphi-300_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring15DR74-Asympt25ns_MCRUN2_74_V9-v1/MINIAODSIM | Mareike |TTbarDMJets_scalar_Mchi-50_Mphi-300.xml|3.046*10^{-2}|1671503.6 | 
+|/TTbarDMJets_scalar_Mchi-150_Mphi-1000_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring15DR74-Asympt25ns_MCRUN2_74_V9-v3/MINIAODSIM | Mareike |TTbarDMJets_scalar_Mchi-150_Mphi-1000.xml|2.964*10^{-4}|158066801.6 | 
+|/TTbarDMJets_pseudoscalar_Mchi-1_Mphi-100_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring15DR74-Asympt25ns_MCRUN2_74_V9-v1/MINIAODSIM | Mareike |TTbarDMJets_pseudoscalar_Mchi-1_Mphi-100.xml|0.1932| 260709.1| 
+|/TTbarDMJets_pseudoscalar_Mchi-1_Mphi-300_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring15DR74-Asympt25ns_MCRUN2_74_V9-v1/MINIAODSIM | Mareike |TTbarDMJets_pseudoscalar_Mchi-1_Mphi-300.xml|3.95*10^{-2}|1266911.4 | 
+|/TTbarDMJets_scalar_Mchi-10_Mphi-100_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring15DR74-Asympt25ns_MCRUN2_74_V9-v1/MINIAODSIM | Mareike |TTbarDMJets_scalar_Mchi-10_Mphi-100.xml|7.417*10^{-1}|66370.5 | 
+|/TTbarDMJets_scalar_Mchi-150_Mphi-500_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring15DR74-Asympt25ns_MCRUN2_74_V9-v3/MINIAODSIM | Mareike |TTbarDMJets_scalar_Mchi-150_Mphi-500.xml|3.55*10^{-3}|12917746.5 | 
+|/TTbarDMJets_scalar_Mchi-1_Mphi-50_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring15DR74-Asympt25ns_MCRUN2_74_V9-v1/MINIAODSIM | Mareike |TTbarDMJets_scalar_Mchi-1_Mphi-50.xml|3.088| 16457.6| 
 |/TTbarDMJets_pseudoscalar_Mchi-1_Mphi-10_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring15DR74-Asympt25ns_MCRUN2_74_V9-v1/MINIAODSIM | Mareike |TTbarDMJets_pseudoscalar_Mchi-1_Mphi-10.xml|| | 
-|/TTbarDMJets_scalar_Mchi-10_Mphi-50_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring15DR74-Asympt25ns_MCRUN2_74_V9-v1/MINIAODSIM | Mareike |TTbarDMJets_scalar_Mchi-10_Mphi-50.xml|3.097| | 
+|/TTbarDMJets_scalar_Mchi-10_Mphi-50_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring15DR74-Asympt25ns_MCRUN2_74_V9-v1/MINIAODSIM | Mareike |TTbarDMJets_scalar_Mchi-10_Mphi-50.xml|3.097| 16350.3| 
 |/TTbarDMJets_pseudoscalar_Mchi-10_Mphi-10_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring15DR74-Asympt25ns_MCRUN2_74_V9-v1/MINIAODSIM | Mareike |TTbarDMJets_pseudoscalar_Mchi-10_Mphi-10.xml|| | 
 |/TTbarDMJets_pseudoscalar_Mchi-150_Mphi-200_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring15DR74-Asympt25ns_MCRUN2_74_V9-v1/MINIAODSIM | Mareike |TTbarDMJets_pseudoscalar_Mchi-150_Mphi-200.xml|| | 	 
 | /ZprimeToTT_M-500_W-5_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring15DR74-Asympt25ns_MCRUN2_74_V9-v3/MINIAODSIM     | marino |  MC_ZprimeToTT_01w_M0500  | | |
