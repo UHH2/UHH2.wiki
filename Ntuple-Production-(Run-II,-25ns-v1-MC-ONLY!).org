@@ -122,10 +122,10 @@ The production has to be based on the instructions given at [[https://github.com
 | /WJetsToLNu_HT-800To1200_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring15DR74-Asympt25ns_MCRUN2_74_V9-v1/MINIAODSIM  | Heiner | MC_WJets_LNu_HT800To1200  | 5.261   * 1.21 | 247357.8 |
 | /WJetsToLNu_HT-1200To2500_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring15DR74-Asympt25ns_MCRUN2_74_V9-v1/MINIAODSIM | Heiner | MC_WJets_LNu_HT1200To2500 | 1.334   * 1.21 | 158373.4 |
 | /WJetsToLNu_HT-2500ToInf_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring15DR74-Asympt25ns_MCRUN2_74_V9-v2/MINIAODSIM  | Heiner | MC_WJets_LNu_HT2500ToInf  | 0.03089 * 1.21 | 6769850. |
-|/DYJetsToLL_M-50_HT-100to200_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring15DR74-Asympt25ns_MCRUN2_74_V9-v2/MINIAODSIM| | | | |
-|/DYJetsToLL_M-50_HT-200to400_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring15DR74-Asympt25ns_MCRUN2_74_V9-v2/MINIAODSIM| | | | |
-|/DYJetsToLL_M-50_HT-400to600_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring15DR74-Asympt25ns_MCRUN2_74_V9-v2/MINIAODSIM| | | | |
-|/DYJetsToLL_M-50_HT-600toInf_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring15DR74-Asympt25ns_MCRUN2_74_V9-v2/MINIAODSIM| | | | |
+|/DYJetsToLL_M-50_HT-100to200_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring15DR74-Asympt25ns_MCRUN2_74_V9-v2/MINIAODSIM| marino | MC_DYJetsToLL_M50_HT0100to0200 | 171.59 |  15302.42 |
+|/DYJetsToLL_M-50_HT-200to400_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring15DR74-Asympt25ns_MCRUN2_74_V9-v2/MINIAODSIM| marino | MC_DYJetsToLL_M50_HT0200to0400 |  52.62 |  18167.30 |
+|/DYJetsToLL_M-50_HT-400to600_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring15DR74-Asympt25ns_MCRUN2_74_V9-v2/MINIAODSIM| marino | MC_DYJetsToLL_M50_HT0400to0600 |   6.77 | 154894.59 |
+|/DYJetsToLL_M-50_HT-600toInf_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring15DR74-Asympt25ns_MCRUN2_74_V9-v2/MINIAODSIM| marino | MC_DYJetsToLL_M50_HT0600toINFT |   2.72 | 363191.59 |
 
 [[https://cms-pdmv.cern.ch/mcm/requests?page=0&prepid=SUS-RunIISummer15GS-*&dataset_name=WJetsToLNu_HT-*To*_TuneCUETP8M1_13TeV-madgraphMLM-pythia8&shown=262169][Link to WJets]] samples on MCM (for cross-sections).
 
