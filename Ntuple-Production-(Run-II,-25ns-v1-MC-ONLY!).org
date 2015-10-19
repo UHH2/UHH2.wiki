@@ -6,7 +6,7 @@ Please sign up in the table below if you are processing a Run II sample. Enter t
 
 The production has to be based on the instructions given at [[https://github.com/UHH2/UHH2/wiki/Installing-and-Compiling-(Run-II,-25ns)][twiki link]]
 
-**** For many of the samples below the number of events is given instead of the lumi!!! Be aware that this gives bad normalisations. If you find this is the case for a given number pls update it.
+**** For many of the samples below the number of events is given instead of the lumi!!! Be aware that this gives bad normalisations. If you find this is the case for a given sample pls update it.
 
 
 
