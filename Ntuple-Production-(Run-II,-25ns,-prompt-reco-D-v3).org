@@ -10,5 +10,5 @@ The production has to be based on the instructions given at [[https://github.com
 
 |Sample name|Person|Short name|Lumi|
 |-----------+------+----------+---------|
-|SingleMuon|Ivan|https://github.com/UHH2/UHH2/blob/RunII_25ns_v1/common/datasets/RunII_25ns_v1/SingleMuon_Run2015D-PromptReco-v3_MINIAOD_JSONv3.xml | 552.67/pb |
-|SingleElectron|Ivan|https://github.com/UHH2/UHH2/blob/RunII_25ns_v1/common/datasets/RunII_25ns_v1/SingleElectron_Run2015D-PromptReco-v3_MINIAOD_JSONv3.xml|552.67/pb |
+|SingleMuon|Ivan|https://github.com/UHH2/UHH2/blob/RunII_25ns_v1/common/datasets/RunII_25ns_v1/SingleMuon_Run2015D-PromptReco-v3_MINIAOD_JSONv3_withtau.xml | 552.67/pb |
+|SingleElectron|Ivan|https://github.com/UHH2/UHH2/blob/RunII_25ns_v1/common/datasets/RunII_25ns_v1/SingleElectron_Run2015D-PromptReco-v3_MINIAOD_JSONv3_withtau.xml|552.67/pb |
