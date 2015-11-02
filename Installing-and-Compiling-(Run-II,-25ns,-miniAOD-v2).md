@@ -25,8 +25,8 @@ To install `UHH2`, clone it with git into an existing CMSSW installation, e.g.:
 
 ```
 
-cmsrel CMSSW_7_4_12_patch4
-cd CMSSW_7_4_12_patch4/src
+cmsrel CMSSW_7_4_15_patch1
+cd CMSSW_7_4_15_patch1/src
 cmsenv
 
 git cms-init
