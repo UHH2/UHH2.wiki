@@ -3,3 +3,14 @@ Please sign up in the table below if you are processing a Run II sample. Enter t
 **** For MC the nickname has to to start with "MC_" otherwise the ntuplewriter thinks its data and no GenParticles are stored 
 
 The production has to be based on the instructions given at [[https://github.com/UHH2/UHH2/wiki/Installing-and-Compiling-%28Run-II,-25ns,-miniAOD-v2%29][twiki link]]
+
+** Data samples
+
+|Sample name|Person|Short name|Lumi pb^{-1}]|
+|-----------+------+----------+-------------|
+
+
+** Signal samples
+
+|Sample name|Person|Short name|Cross section [pb]| Lumi weight [pb^{-1}]|
+|-----------+------+----------+-------------+------------|
