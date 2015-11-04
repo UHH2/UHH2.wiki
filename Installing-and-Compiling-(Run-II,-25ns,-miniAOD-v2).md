@@ -34,7 +34,7 @@ git cms-merge-topic gkasieczka:htt-v2-74X
 git cms-merge-topic ikrav:egm_id_7.4.12_v1
 scram b -j 10
 
-git clone -b RunII_25ns_promptrecoDv3 https://github.com/UHH2/UHH2.git
+git clone https://github.com/UHH2/UHH2.git
 ```
 
 If this exceeds your quota, do 
