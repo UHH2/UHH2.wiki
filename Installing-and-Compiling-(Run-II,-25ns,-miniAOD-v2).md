@@ -37,7 +37,7 @@ git fetch --tags btv-cmssw
 git cms-merge-topic cms-btv-pog:BoostedDoubleSVTaggerV2-WithWeightFiles-v1_from-CMSSW_7_4_15
 scram b -j 10
 
-git clone https://github.com/UHH2/UHH2.git
+git clone -b RunII_25ns_v2 https://github.com/UHH2/UHH2.git
 ```
 
 If this exceeds your quota, do 
