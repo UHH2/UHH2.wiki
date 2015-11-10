@@ -32,6 +32,9 @@ cmsenv
 git cms-init
 git cms-merge-topic gkasieczka:htt-v2-74X
 git cms-merge-topic ikrav:egm_id_7.4.12_v1
+git remote add btv-cmssw https://github.com/cms-btv-pog/cmssw.git
+git fetch --tags btv-cmssw
+git cms-merge-topic cms-btv-pog:BoostedDoubleSVTaggerV2-WithWeightFiles-v1_from-CMSSW_7_4_15
 scram b -j 10
 
 git clone https://github.com/UHH2/UHH2.git
