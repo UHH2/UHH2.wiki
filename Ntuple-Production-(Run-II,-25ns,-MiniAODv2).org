@@ -12,7 +12,7 @@ The production has to be based on the instructions given at [[https://github.com
 
 ** Signal samples
 
-|Person|Short name|Cross section [pb]| Lumi weight [pb^{-1}]|Sample name|
+|Person|Short name|Cross section [pb]| Lumi weight [pb^{-1}]| Events Weighted|Sample name|
 |-----------+------+----------+-------------+------------|
 
 
