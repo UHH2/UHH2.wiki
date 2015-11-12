@@ -38,7 +38,41 @@ The production has to be based on the instructions given at [[https://github.com
 | marino | MC_ZprimeToTT_30w_M2000 | | | | /ZprimeToTT_M-2000_W-600_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring15MiniAODv2-74X_mcRun2_asymptotic_v2-v1/MINIAODSIM  |
 | marino | MC_ZprimeToTT_30w_M3000 | | | | /ZprimeToTT_M-3000_W-900_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring15MiniAODv2-74X_mcRun2_asymptotic_v2-v1/MINIAODSIM  |
 | marino | MC_ZprimeToTT_30w_M4000 | | | | /ZprimeToTT_M-4000_W-1200_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring15MiniAODv2-74X_mcRun2_asymptotic_v2-v1/MINIAODSIM |
+| emanuele | MC_ZpToTpT_TpToZT_MZp2000Nar_MTp1200Nar_LH | | | | /ZprimeToTprimeT_TprimeToZT_MZp-2000Nar_MTp-1200Nar_LH_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring15MiniAODv2-74X_mcRun2_asymptotic_v2-v1/MINIAODSIM |
+| emanuele | MC_ZpToTpT_TpToZT_MZp1500Nar_MTp1200Nar_LH | | | | /ZprimeToTprimeT_TprimeToZT_MZp-1500Nar_MTp-1200Nar_LH_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring15MiniAODv2-74X_mcRun2_asymptotic_v2-v1/MINIAODSIM |
+| emanuele | MC_ZpToTpT_TpToZT_MZp1500Nar_MTp700Nar_LH | | | | /ZprimeToTprimeT_TprimeToZT_MZp-1500Nar_MTp-700Nar_LH_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring15MiniAODv2-74X_mcRun2_asymptotic_v2-v1/MINIAODSIM |
+| emanuele | MC_ZpToTpT_TpToZT_MZp1500Nar_MTp900Nar_LH | | | | /ZprimeToTprimeT_TprimeToZT_MZp-1500Nar_MTp-900Nar_LH_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring15MiniAODv2-74X_mcRun2_asymptotic_v2-v1/MINIAODSIM |
+| emanuele | MC_ZpToTpT_TpToZT_MZp2500Nar_MTp1200Nar_LH | | | | /ZprimeToTprimeT_TprimeToZT_MZp-2500Nar_MTp-1200Nar_LH_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring15MiniAODv2-74X_mcRun2_asymptotic_v2-v1/MINIAODSIM |
+| emanuele | MC_ZpToTpT_TpToZT_MZp2500Nar_MTp1500Nar_LH | | | | /ZprimeToTprimeT_TprimeToZT_MZp-2500Nar_MTp-1500Nar_LH_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring15MiniAODv2-74X_mcRun2_asymptotic_v2-v2/MINIAODSIM |
+| emanuele | MC_ZpToTpT_TpToZT_MZp2000Nar_MTp1200Nar_RH | | | | /ZprimeToTprimeT_TprimeToZT_MZp-2000Nar_MTp-1200Nar_RH_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring15MiniAODv2-74X_mcRun2_asymptotic_v2-v1/MINIAODSIM |
+| emanuele | MC_ZpToTpT_TpToZT_MZp2000Nar_MTp1200Wid_LH | | | | /ZprimeToTprimeT_TprimeToZT_MZp-2000Nar_MTp-1200Wid_LH_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring15MiniAODv2-74X_mcRun2_asymptotic_v2-v1/MINIAODSIM |
+| emanuele | MC_ZpToTpT_TpToZT_MZp2000Nar_MTp1500Nar_LH | | | | /ZprimeToTprimeT_TprimeToZT_MZp-2000Nar_MTp-1500Nar_LH_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring15MiniAODv2-74X_mcRun2_asymptotic_v2-v1/MINIAODSIM |
+| emanuele | MC_ZpToTpT_TpToZT_MZp2000Nar_MTp900Nar_LH | | | | /ZprimeToTprimeT_TprimeToZT_MZp-2000Nar_MTp-900Nar_LH_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring15MiniAODv2-74X_mcRun2_asymptotic_v2-v1/MINIAODSIM |
+| emanuele | MC_ZpToTpT_TpToZT_MZp2000Wid_MTp1200Nar_LH | | | | /ZprimeToTprimeT_TprimeToZT_MZp-2000Wid_MTp-1200Nar_LH_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring15MiniAODv2-74X_mcRun2_asymptotic_v2-v1/MINIAODSIM |
 
+| emanuele | MC_ZpToTpT_TpToHT_MZp2000Wid_MTp1200Nar_LH | | | | /ZprimeToTprimeT_TprimeToHT_MZp-2000Wid_MTp-1200Nar_LH_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring15MiniAODv2-74X_mcRun2_asymptotic_v2-v1/MINIAODSIM |
+| emanuele | MC_ZpToTpT_TpToHT_MZp2000Nar_MTp1200Nar_LH | | | | /ZprimeToTprimeT_TprimeToHT_MZp-2000Nar_MTp-1200Nar_LH_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring15MiniAODv2-74X_mcRun2_asymptotic_v2-v1/MINIAODSIM |
+| emanuele | MC_ZpToTpT_TpToHT_MZp2000Nar_MTp1200Nar_RH | | | | /ZprimeToTprimeT_TprimeToHT_MZp-2000Nar_MTp-1200Nar_RH_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring15MiniAODv2-74X_mcRun2_asymptotic_v2-v1/MINIAODSIM |
+| emanuele | MC_ZpToTpT_TpToHT_MZp2000Nar_MTp1200Wid_LH | | | | /ZprimeToTprimeT_TprimeToHT_MZp-2000Nar_MTp-1200Wid_LH_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring15MiniAODv2-74X_mcRun2_asymptotic_v2-v1/MINIAODSIM |
+| emanuele | MC_ZpToTpT_TpToHT_MZp2000Nar_MTp1500Nar_LH | | | | /ZprimeToTprimeT_TprimeToHT_MZp-2000Nar_MTp-1500Nar_LH_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring15MiniAODv2-74X_mcRun2_asymptotic_v2-v1/MINIAODSIM |
+| emanuele | MC_ZpToTpT_TpToHT_MZp2000Nar_MTp900Nar_LH | | | | /ZprimeToTprimeT_TprimeToHT_MZp-2000Nar_MTp-900Nar_LH_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring15MiniAODv2-74X_mcRun2_asymptotic_v2-v1/MINIAODSIM |
+| emanuele | MC_ZpToTpT_TpToHT_MZp1500Nar_MTp1200Nar_LH | | | | /ZprimeToTprimeT_TprimeToHT_MZp-1500Nar_MTp-1200Nar_LH_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring15MiniAODv2-74X_mcRun2_asymptotic_v2-v1/MINIAODSIM |
+| emanuele | MC_ZpToTpT_TpToHT_MZp1500Nar_MTp700Nar_LH | | | | /ZprimeToTprimeT_TprimeToHT_MZp-1500Nar_MTp-700Nar_LH_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring15MiniAODv2-74X_mcRun2_asymptotic_v2-v1/MINIAODSIM |
+| emanuele | MC_ZpToTpT_TpToHT_MZp1500Nar_MTp900Nar_LH | | | | /ZprimeToTprimeT_TprimeToHT_MZp-1500Nar_MTp-900Nar_LH_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring15MiniAODv2-74X_mcRun2_asymptotic_v2-v1/MINIAODSIM |
+| emanuele | MC_ZpToTpT_TpToHT_MZp2500Nar_MTp1200Nar_LH | | | | /ZprimeToTprimeT_TprimeToHT_MZp-2500Nar_MTp-1200Nar_LH_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring15MiniAODv2-74X_mcRun2_asymptotic_v2-v1/MINIAODSIM |
+| emanuele | MC_ZpToTpT_TpToHT_MZp2500Nar_MTp1500Nar_LH | | | | /ZprimeToTprimeT_TprimeToHT_MZp-2500Nar_MTp-1500Nar_LH_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring15MiniAODv2-74X_mcRun2_asymptotic_v2-v1/MINIAODSIM |
+
+| emanuele | MC_ZpToTpT_TpToWB_MZp2500Nar_MTp1200Nar_LH | | | | /ZprimeToTprimeT_TprimeToWB_MZp-2500Nar_MTp-1200Nar_LH_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring15MiniAODv2-74X_mcRun2_asymptotic_v2-v1/MINIAODSIM |
+| emanuele | MC_ZpToTpT_TpToWB_MZp2000Nar_MTp1200Nar_LH | | | | /ZprimeToTprimeT_TprimeToWB_MZp-2000Nar_MTp-1200Nar_LH_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring15MiniAODv2-74X_mcRun2_asymptotic_v2-v1/MINIAODSIM |
+| emanuele | MC_ZpToTpT_TpToWB_MZp2000Nar_MTp1200Nar_RH | | | | /ZprimeToTprimeT_TprimeToWB_MZp-2000Nar_MTp-1200Nar_RH_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring15MiniAODv2-74X_mcRun2_asymptotic_v2-v1/MINIAODSIM |
+| emanuele | MC_ZpToTpT_TpToWB_MZp2000Nar_MTp1200Wid_LH | | | | /ZprimeToTprimeT_TprimeToWB_MZp-2000Nar_MTp-1200Wid_LH_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring15MiniAODv2-74X_mcRun2_asymptotic_v2-v1/MINIAODSIM |
+| emanuele | MC_ZpToTpT_TpToWB_MZp2000Nar_MTp1500Nar_LH | | | | /ZprimeToTprimeT_TprimeToWB_MZp-2000Nar_MTp-1500Nar_LH_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring15MiniAODv2-74X_mcRun2_asymptotic_v2-v1/MINIAODSIM |
+| emanuele | MC_ZpToTpT_TpToWB_MZp2000Nar_MTp900Nar_LH | | | | /ZprimeToTprimeT_TprimeToWB_MZp-2000Nar_MTp-900Nar_LH_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring15MiniAODv2-74X_mcRun2_asymptotic_v2-v1/MINIAODSIM |
+| emanuele | MC_ZpToTpT_TpToWB_MZp2000Wid_MTp1200Nar_LH | | | | /ZprimeToTprimeT_TprimeToWB_MZp-2000Wid_MTp-1200Nar_LH_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring15MiniAODv2-74X_mcRun2_asymptotic_v2-v1/MINIAODSIM |
+| emanuele | MC_ZpToTpT_TpToWB_MZp1500Nar_MTp1200Nar_LH | | | | /ZprimeToTprimeT_TprimeToWB_MZp-1500Nar_MTp-1200Nar_LH_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring15MiniAODv2-74X_mcRun2_asymptotic_v2-v1/MINIAODSIM |
+| emanuele | MC_ZpToTpT_TpToWB_MZp1500Nar_MTp700Nar_LH | | | | /ZprimeToTprimeT_TprimeToWB_MZp-1500Nar_MTp-700Nar_LH_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring15MiniAODv2-74X_mcRun2_asymptotic_v2-v1/MINIAODSIM |
+| emanuele | MC_ZpToTpT_TpToWB_MZp1500Nar_MTp900Nar_LH | | | | /ZprimeToTprimeT_TprimeToWB_MZp-1500Nar_MTp-900Nar_LH_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring15MiniAODv2-74X_mcRun2_asymptotic_v2-v2/MINIAODSIM |
+| emanuele | MC_ZpToTpT_TpToWB_MZp2500Nar_MTp1500Nar_LH | | | | /ZprimeToTprimeT_TprimeToWB_MZp-2500Nar_MTp-1500Nar_LH_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring15MiniAODv2-74X_mcRun2_asymptotic_v2-v2/MINIAODSIM |
 
 
 
