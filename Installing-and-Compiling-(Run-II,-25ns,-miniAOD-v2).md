@@ -1,9 +1,5 @@
 # Note for crab: add the line
 
-```
-[marino: this is not needed now, right?]
-```
-
 config.JobType.inputFiles = ['Summer15_25nsV2_MC.db','Summer15_25nsV5_DATA.db']
 
 to the configuration file, to ship together with the job the JEC db file located in `UHH2/core/python`, eventually adjusting the paths if needed.
