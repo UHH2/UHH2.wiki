@@ -10,8 +10,10 @@ The production has to be based on the instructions given at [[https://github.com
 |-----------+------+----------+-------------|
 |SingleMuon_Run2015D-05Oct2015-v1|Ivan|RunII_25ns_v2/SingleMuon_Run2015D-05Oct2015-v1.xml|887.3|
 |SingleElectron_Run2015D-05Oct2015-v1|Ivan||
+|JetHT_Run2015D-05Oct2015-v1|Emanuele||
 |SingleMuon_Run2015D-PromptReco-v4|Ivan|RunII_25ns_v2/SingleMuon_Run2015D-PromptReco-v4|1096.8|
 |SingleElectron_Run2015D-PromptReco-v4|Ivan||
+|JetHT_Run2015D-PromptReco-v4|Emanuele||
 
 ** Signal samples
 
