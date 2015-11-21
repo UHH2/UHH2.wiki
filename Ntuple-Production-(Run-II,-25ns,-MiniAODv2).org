@@ -19,16 +19,16 @@ The production has to be based on the instructions given at [[https://github.com
 
 |Person|Short name|Cross section [pb]| Lumi weight [pb^{-1}]| Events Weighted|Sample name|
 |-----------+------+----------+-------------+------------|
-| marino | MC_RSGlu0500 | | | 99322 | /RSGluonToTT_M-500_TuneCUETP8M1_13TeV-pythia8/RunIISpring15MiniAODv2-74X_mcRun2_asymptotic_v2-v1/MINIAODSIM  |
-| marino | MC_RSGlu0750 | | | 99550 | /RSGluonToTT_M-750_TuneCUETP8M1_13TeV-pythia8/RunIISpring15MiniAODv2-74X_mcRun2_asymptotic_v2-v1/MINIAODSIM  |
-| marino | MC_RSGlu1000 | | | 98560 | /RSGluonToTT_M-1000_TuneCUETP8M1_13TeV-pythia8/RunIISpring15MiniAODv2-74X_mcRun2_asymptotic_v2-v1/MINIAODSIM |
-| marino | MC_RSGlu1250 | | | 95730 | /RSGluonToTT_M-1250_TuneCUETP8M1_13TeV-pythia8/RunIISpring15MiniAODv2-74X_mcRun2_asymptotic_v2-v1/MINIAODSIM |
-| marino | MC_RSGlu1500 | | | 97696 | /RSGluonToTT_M-1500_TuneCUETP8M1_13TeV-pythia8/RunIISpring15MiniAODv2-74X_mcRun2_asymptotic_v2-v1/MINIAODSIM |
-| marino | MC_RSGlu2000 | | | 97600 | /RSGluonToTT_M-2000_TuneCUETP8M1_13TeV-pythia8/RunIISpring15MiniAODv2-74X_mcRun2_asymptotic_v2-v1/MINIAODSIM |
-| marino | MC_RSGlu2500 | | | 99800 | /RSGluonToTT_M-2500_TuneCUETP8M1_13TeV-pythia8/RunIISpring15MiniAODv2-74X_mcRun2_asymptotic_v2-v1/MINIAODSIM |
-| marino | MC_RSGlu3000 | | | 98668 | /RSGluonToTT_M-3000_TuneCUETP8M1_13TeV-pythia8/RunIISpring15MiniAODv2-74X_mcRun2_asymptotic_v2-v1/MINIAODSIM |
-| marino | MC_RSGlu3500 | | | 97104 | /RSGluonToTT_M-3500_TuneCUETP8M1_13TeV-pythia8/RunIISpring15MiniAODv2-74X_mcRun2_asymptotic_v2-v1/MINIAODSIM |
-| marino | MC_RSGlu4000 | | | 99554 | /RSGluonToTT_M-4000_TuneCUETP8M1_13TeV-pythia8/RunIISpring15MiniAODv2-74X_mcRun2_asymptotic_v2-v1/MINIAODSIM |
+| marino | MC_RSGluon_M0500 | | | 99322 | /RSGluonToTT_M-500_TuneCUETP8M1_13TeV-pythia8/RunIISpring15MiniAODv2-74X_mcRun2_asymptotic_v2-v1/MINIAODSIM  |
+| marino | MC_RSGluon_M0750 | | | 99550 | /RSGluonToTT_M-750_TuneCUETP8M1_13TeV-pythia8/RunIISpring15MiniAODv2-74X_mcRun2_asymptotic_v2-v1/MINIAODSIM  |
+| marino | MC_RSGluon_M1000 | | | 98560 | /RSGluonToTT_M-1000_TuneCUETP8M1_13TeV-pythia8/RunIISpring15MiniAODv2-74X_mcRun2_asymptotic_v2-v1/MINIAODSIM |
+| marino | MC_RSGluon_M1250 | | | 95730 | /RSGluonToTT_M-1250_TuneCUETP8M1_13TeV-pythia8/RunIISpring15MiniAODv2-74X_mcRun2_asymptotic_v2-v1/MINIAODSIM |
+| marino | MC_RSGluon_M1500 | | | 97696 | /RSGluonToTT_M-1500_TuneCUETP8M1_13TeV-pythia8/RunIISpring15MiniAODv2-74X_mcRun2_asymptotic_v2-v1/MINIAODSIM |
+| marino | MC_RSGluon_M2000 | | | 97600 | /RSGluonToTT_M-2000_TuneCUETP8M1_13TeV-pythia8/RunIISpring15MiniAODv2-74X_mcRun2_asymptotic_v2-v1/MINIAODSIM |
+| marino | MC_RSGluon_M2500 | | | 99800 | /RSGluonToTT_M-2500_TuneCUETP8M1_13TeV-pythia8/RunIISpring15MiniAODv2-74X_mcRun2_asymptotic_v2-v1/MINIAODSIM |
+| marino | MC_RSGluon_M3000 | | | 98668 | /RSGluonToTT_M-3000_TuneCUETP8M1_13TeV-pythia8/RunIISpring15MiniAODv2-74X_mcRun2_asymptotic_v2-v1/MINIAODSIM |
+| marino | MC_RSGluon_M3500 | | | 97104 | /RSGluonToTT_M-3500_TuneCUETP8M1_13TeV-pythia8/RunIISpring15MiniAODv2-74X_mcRun2_asymptotic_v2-v1/MINIAODSIM |
+| marino | MC_RSGluon_M4000 | | | 99554 | /RSGluonToTT_M-4000_TuneCUETP8M1_13TeV-pythia8/RunIISpring15MiniAODv2-74X_mcRun2_asymptotic_v2-v1/MINIAODSIM |
 | marino | MC_ZprimeToTT_01w_M0500 | | | 151717 | /ZprimeToTT_M-500_W-5_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring15MiniAODv2-74X_mcRun2_asymptotic_v2-v1/MINIAODSIM  |
 | marino | MC_ZprimeToTT_01w_M0750 | | | 133519 | /ZprimeToTT_M-750_W-7p5_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring15MiniAODv2-74X_mcRun2_asymptotic_v2-v1/MINIAODSIM  |
 | marino | MC_ZprimeToTT_01w_M1000 | | | 122204 | /ZprimeToTT_M-1000_W-10_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring15MiniAODv2-74X_mcRun2_asymptotic_v2-v1/MINIAODSIM  |
