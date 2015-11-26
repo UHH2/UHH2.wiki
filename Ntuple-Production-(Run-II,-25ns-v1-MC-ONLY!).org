@@ -85,8 +85,8 @@ The production has to be based on the instructions given at [[https://github.com
 |Doug|MC_ST_tW_top_5f_inclusiveDecays|35.85|27709.4|993383.0| /ST_tW_top_5f_inclusiveDecays_13TeV-powheg-pythia8_TuneCUETP8M1/RunIISpring15DR74-Asympt25ns_MCRUN2_74_V9-v1/MINIAODSIM |
 |Doug|MC_ST_s-channel_4f_leptonDecays|11.36|291457.1|3310953.1| /ST_s-channel_4f_leptonDecays_13TeV-amcatnlo-pythia8_TuneCUETP8M1/RunIISpring15DR74-Asympt25ns_MCRUN2_74_V9-v1/MINIAODSIM |
 |Thomas|MC_TTbar|831.76|113811.0|| /TT_TuneCUETP8M1_13TeV-powheg-pythia8/RunIISpring15DR74-Asympt25ns_MCRUN2_74_V9_ext3-v1/MINIAODSIM |
-|Thomas|MC_TT_Mtt-700to1000|76.605| |3776222| /TT_Mtt-700to1000_TuneCUETP8M1_13TeV-powheg-pythia8/RunIISpring15DR74-Asympt25ns_MCRUN2_74_V9_ext1-v1/MINIAODSIM |
-|Thomas|MC_TT_Mtt-1000toInf|20.578| |2317108| /TT_Mtt-1000toInf_TuneCUETP8M1_13TeV-powheg-pythia8/RunIISpring15DR74-Asympt25ns_MCRUN2_74_V9_ext1-v2/MINIAODSIM |
+|Thomas|MC_TT_Mtt-700to1000|76.605| 49294.72 |3776222| /TT_Mtt-700to1000_TuneCUETP8M1_13TeV-powheg-pythia8/RunIISpring15DR74-Asympt25ns_MCRUN2_74_V9_ext1-v1/MINIAODSIM |
+|Thomas|MC_TT_Mtt-1000toInf|20.578| 112601.2 |2317108| /TT_Mtt-1000toInf_TuneCUETP8M1_13TeV-powheg-pythia8/RunIISpring15DR74-Asympt25ns_MCRUN2_74_V9_ext1-v2/MINIAODSIM |
 |Doug|MC_WJetsToLNu|61526.7|60501928.3|3722483993970| /WJetsToLNu_TuneCUETP8M1_13TeV-amcatnloFXFX-pythia8/RunIISpring15DR74-Asympt25ns_MCRUN2_74_V9-v1/MINIAODSIM |
 |Doug|MC_WW|118.7|8358.5|992154.7| /WW_TuneCUETP8M1_13TeV-pythia8/RunIISpring15DR74-Asympt25ns_MCRUN2_74_V9-v1/MINIAODSIM |
 |Doug|MC_WZ|47.13|20982.7|988915.0| /WZ_TuneCUETP8M1_13TeV-pythia8/RunIISpring15DR74-Asympt25ns_MCRUN2_74_V9-v1/MINIAODSIM |
