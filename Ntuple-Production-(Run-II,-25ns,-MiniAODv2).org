@@ -141,7 +141,7 @@ The production has to be based on the instructions given at [[https://github.com
 | Anastasia | MC_ST_t-channel_4f_leptonDecays |70.69| 18895860 | 1335748098.18 | /ST_t-channel_4f_leptonDecays_13TeV-amcatnlo-pythia8_TuneCUETP8M1/RunIISpring15MiniAODv2-74X_mcRun2_asymptotic_v2-v1/MINIAODSIM |
 | marino | MC_STpos_tW_inc | 35.6 | 27966.3 | 995600 | /ST_tW_top_5f_inclusiveDecays_13TeV-powheg-pythia8_TuneCUETP8M1/RunIISpring15MiniAODv2-74X_mcRun2_asymptotic_v2-v2/MINIAODSIM |
 | marino | MC_STneg_tW_inc | 35.6 | 27766.9 | 988500 | /ST_tW_antitop_5f_inclusiveDecays_13TeV-powheg-pythia8_TuneCUETP8M1/RunIISpring15MiniAODv2-74X_mcRun2_asymptotic_v2-v1/MINIAODSIM |
-| Doug | MC_ST_s-channel_4f_leptonDecays | 11.36 | 291220 | 3308258.6477 | /ST_s-channel_4f_leptonDecays_13TeV-amcatnlo-pythia8_TuneCUETP8M1/RunIISpring15MiniAODv2-74X_mcRun2_asymptotic_v2-v1/MINIAODSIM |
+| Doug | MC_ST_s-channel_4f_leptonDecays | 3.36 | 984601 | 3308258.6477 | /ST_s-channel_4f_leptonDecays_13TeV-amcatnlo-pythia8_TuneCUETP8M1/RunIISpring15MiniAODv2-74X_mcRun2_asymptotic_v2-v1/MINIAODSIM |
 | Thomas | MC_TTbar |831.76|116421|96834559| /TT_TuneCUETP8M1_13TeV-powheg-pythia8/RunIISpring15MiniAODv2-74X_mcRun2_asymptotic_v2_ext3-v1/MINIAODSIM |
 | marino | MC_TT_Mtt0700to1000 | 76.605 | | 3877762 | /TT_Mtt-700to1000_TuneCUETP8M1_13TeV-powheg-pythia8/RunIISpring15MiniAODv2-74X_mcRun2_asymptotic_v2_ext1-v1/MINIAODSIM |
 | marino | MC_TT_Mtt1000toINFT | 20.578 | | 2360497 | /TT_Mtt-1000toInf_TuneCUETP8M1_13TeV-powheg-pythia8/RunIISpring15MiniAODv2-74X_mcRun2_asymptotic_v2_ext1-v1/MINIAODSIM |
