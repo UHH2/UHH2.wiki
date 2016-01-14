@@ -6,9 +6,8 @@ The production has to be based on the instructions given at [[https://github.com
 
 ** Data samples
 
-|Sample name|Person|Short name|Lumi pb^{-1}]|
+|Sample name|Person|Short name|Lumi [pb^{-1}]|
 |-----------+------+----------+-------------|
-
 
 ** Signal samples
 
