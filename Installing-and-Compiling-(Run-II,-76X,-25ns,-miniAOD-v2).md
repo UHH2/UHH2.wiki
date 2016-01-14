@@ -27,7 +27,7 @@ git cms-merge-topic gkasieczka:htt-v2-76X
 git cms-merge-topic -u cms-btv-pog:PuppiProducer-ClonedPackedCands_from-CMSSW_7_6_3
 scram b -j 10
 
-git clone -b master https://github.com/UHH2/UHH2.git
+git clone -b RunII_76X_v1 https://github.com/UHH2/UHH2.git
 ```
 
 If this exceeds your quota, do 
