@@ -79,7 +79,7 @@ The production has to be based on the instructions given at [[https://github.com
 |  | MC_WJets_LNu_HT800To1200 | 5.501 * 1.21 |  |  | /WJetsToLNu_HT-800To1200_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIIFall15MiniAODv2-PU25nsData2015v1_76X_mcRun2_asymptotic_v12*/MINIAODSIM |
 |  | MC_WJets_LNu_HT1200To2500 | 1.329 * 1.21 |  |  | /WJetsToLNu_HT-1200To2500_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIIFall15MiniAODv2-PU25nsData2015v1_76X_mcRun2_asymptotic_v12*/MINIAODSIM |
 |  | MC_WJets_LNu_HT2500ToInf | 0.03216 * 1.21 |  |  | /WJetsToLNu_HT-2500ToInf_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIIFall15MiniAODv2-PU25nsData2015v1_76X_mcRun2_asymptotic_v12*/MINIAODSIM |
-|  | MC_DYJetsToLL_M50_HT0100to0200 | 139.4   |  |  | /DYJetsToLL_M-50_HT-100to200_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIIFall15MiniAODv2-PU25nsData2015v1_76X_mcRun2_asymptotic_v12*/MINIAODSIM |
-|  | MC_DYJetsToLL_M50_HT0200to0400 |  42.75  |  |  | /DYJetsToLL_M-50_HT-200to400_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIIFall15MiniAODv2-PU25nsData2015v1_76X_mcRun2_asymptotic_v12*/MINIAODSIM |
-|  | MC_DYJetsToLL_M50_HT0400to0600 |   5.497 |  |  | /DYJetsToLL_M-50_HT-400to600_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIIFall15MiniAODv2-PU25nsData2015v1_76X_mcRun2_asymptotic_v12*/MINIAODSIM |
-|  | MC_DYJetsToLL_M50_HT0600toINFT |   2.21  |  |  | /DYJetsToLL_M-50_HT-600toInf_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIIFall15MiniAODv2-PU25nsData2015v1_76X_mcRun2_asymptotic_v12*/MINIAODSIM |
+|  | MC_DYJetsToLL_M50_HT0100to0200 | 147.4 * 1.23 |  |  | /DYJetsToLL_M-50_HT-100to200_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIIFall15MiniAODv2-PU25nsData2015v1_76X_mcRun2_asymptotic_v12*/MINIAODSIM |
+|  | MC_DYJetsToLL_M50_HT0200to0400 | 40.99 * 1.23 |  |  | /DYJetsToLL_M-50_HT-200to400_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIIFall15MiniAODv2-PU25nsData2015v1_76X_mcRun2_asymptotic_v12*/MINIAODSIM |
+|  | MC_DYJetsToLL_M50_HT0400to0600 | 5.678 * 1.23 |  |  | /DYJetsToLL_M-50_HT-400to600_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIIFall15MiniAODv2-PU25nsData2015v1_76X_mcRun2_asymptotic_v12*/MINIAODSIM |
+|  | MC_DYJetsToLL_M50_HT0600toINFT | 2.198 * 1.23 |  |  | /DYJetsToLL_M-50_HT-600toInf_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIIFall15MiniAODv2-PU25nsData2015v1_76X_mcRun2_asymptotic_v12*/MINIAODSIM |
