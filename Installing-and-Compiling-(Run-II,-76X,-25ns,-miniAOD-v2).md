@@ -27,6 +27,7 @@ git remote add btv-cmssw https://github.com/cms-btv-pog/cmssw.git
 git fetch --tags btv-cmssw
 git cms-merge-topic gkasieczka:htt-v2-76X
 git cms-merge-topic -u cms-btv-pog:PuppiProducer-ClonedPackedCands_from-CMSSW_7_6_3
+git cms-merge-topic cms-btv-pog:fixTMVAEvaluatorMemoryProblem-from-CMSSW_7_6_3
 scram b -j 10
 
 git clone -b RunII_76X_v1 https://github.com/UHH2/UHH2.git
