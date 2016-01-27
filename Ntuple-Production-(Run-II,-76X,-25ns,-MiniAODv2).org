@@ -61,7 +61,7 @@ The production has to be based on the instructions given at [[https://github.com
 
 
 |Person|Short name|Cross section [pb]| Lumi weight [pb^{-1}]| Events Weighted|Sample name|
-|-----------+------+----------+-------------+------------|
+|-----------+------+----------+-------------:+------------|
 |  | MC_ST_t-channel_4f_leptonDecays |70.69| |  | /ST_t-channel_4f_leptonDecays_13TeV-amcatnlo-pythia8_TuneCUETP8M1/RunIIFall15MiniAODv2-PU25nsData2015v1_76X_mcRun2_asymptotic_v12*/MINIAODSIM |
 | marino | MC_STpos_tW_inc | 35.6 |  | 1000000 | /ST_tW_top_5f_inclusiveDecays_13TeV-powheg-pythia8_TuneCUETP8M1/RunIIFall15MiniAODv2-PU25nsData2015v1_76X_mcRun2_asymptotic_v12*/MINIAODSIM |
 | marino | MC_STneg_tW_inc | 35.6 |  |  999400 | /ST_tW_antitop_5f_inclusiveDecays_13TeV-powheg-pythia8_TuneCUETP8M1/RunIIFall15MiniAODv2-PU25nsData2015v1_76X_mcRun2_asymptotic_v12*/MINIAODSIM |
