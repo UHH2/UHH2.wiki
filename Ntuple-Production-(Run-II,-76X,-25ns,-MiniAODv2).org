@@ -121,5 +121,5 @@ The production has to be based on the instructions given at [[https://github.com
 | Anastasia | | 20790 | | | /GJets_HT-40To100_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIIFall15MiniAODv2-PU25nsData2015v1_76X_mcRun2_asymptotic_v12-v*/MINIAODSIM |
 | Anastasia | MC_GJets_HT-100To200 | 9238 | | 5116711 | /GJets_HT-100To200_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIIFall15MiniAODv2-PU25nsData2015v1_76X_mcRun2_asymptotic_v12-v*/MINIAODSIM |
 | Anastasia | | 2305 | |  | /GJets_HT-200To400_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIIFall15MiniAODv2-PU25nsData2015v1_76X_mcRun2_asymptotic_v12-v*/MINIAODSIM |
-| Anastasia | | 274.4 | | | /GJets_HT-400To600_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIIFall15MiniAODv2-PU25nsData2015v1_76X_mcRun2_asymptotic_v12-v*/MINIAODSIM |
+| Anastasia | MC_GJets_HT-400To600 | 274.4 | | 2406285 | /GJets_HT-400To600_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIIFall15MiniAODv2-PU25nsData2015v1_76X_mcRun2_asymptotic_v12-v*/MINIAODSIM |
 | Anastasia |  | 93.46 | | | /GJets_HT-600ToInf_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIIFall15MiniAODv2-PU25nsData2015v1_76X_mcRun2_asymptotic_v12-v*/MINIAODSIM |
