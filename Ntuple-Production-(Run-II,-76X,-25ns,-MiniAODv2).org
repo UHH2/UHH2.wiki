@@ -56,40 +56,40 @@ The production has to be based on the instructions given at [[https://github.com
 |Mareike | | | | | /TTbarDMJets_pseudoscalar_Mchi-1_Mphi-500_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIIFall15MiniAODv2-PU25nsData2015v1_76X_mcRun2_asymptotic_v12-v1/MINIAODSIM|
 |Mareike | | | | | /TTbarDMJets_pseudoscalar_Mchi-1_Mphi-50_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIIFall15MiniAODv2-PU25nsData2015v1_76X_mcRun2_asymptotic_v12-v1/MINIAODSIM|
 |Mareike | | | | | /TTbarDMJets_scalar_Mchi-50_Mphi-50_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIIFall15MiniAODv2-PU25nsData2015v1_76X_mcRun2_asymptotic_v12-v1/MINIAODSIM|
-|  | MC_RSGluon_M0500 | | |  | /RSGluonToTT_M-500_TuneCUETP8M1_13TeV-pythia8/RunIISpring15MiniAODv2-74X_mcRun2_asymptotic_v2-v1/MINIAODSIM  |
-|  | MC_RSGluon_M0750 | | |  | /RSGluonToTT_M-750_TuneCUETP8M1_13TeV-pythia8/RunIISpring15MiniAODv2-74X_mcRun2_asymptotic_v2-v1/MINIAODSIM  |
-| marino | MC_RSGluon_M1000 | | |  | /RSGluonToTT_M-1000_TuneCUETP8M1_13TeV-pythia8/RunIISpring15MiniAODv2-74X_mcRun2_asymptotic_v2-v1/MINIAODSIM |
-|  | MC_RSGluon_M1250 | | |  | /RSGluonToTT_M-1250_TuneCUETP8M1_13TeV-pythia8/RunIISpring15MiniAODv2-74X_mcRun2_asymptotic_v2-v1/MINIAODSIM |
-|  | MC_RSGluon_M1500 | | |  | /RSGluonToTT_M-1500_TuneCUETP8M1_13TeV-pythia8/RunIISpring15MiniAODv2-74X_mcRun2_asymptotic_v2-v1/MINIAODSIM |
-|  | MC_RSGluon_M2000 | | |  | /RSGluonToTT_M-2000_TuneCUETP8M1_13TeV-pythia8/RunIISpring15MiniAODv2-74X_mcRun2_asymptotic_v2-v1/MINIAODSIM |
-|  | MC_RSGluon_M2500 | | |  | /RSGluonToTT_M-2500_TuneCUETP8M1_13TeV-pythia8/RunIISpring15MiniAODv2-74X_mcRun2_asymptotic_v2-v1/MINIAODSIM |
-|  | MC_RSGluon_M3000 | | |  | /RSGluonToTT_M-3000_TuneCUETP8M1_13TeV-pythia8/RunIISpring15MiniAODv2-74X_mcRun2_asymptotic_v2-v1/MINIAODSIM |
-|  | MC_RSGluon_M3500 | | |  | /RSGluonToTT_M-3500_TuneCUETP8M1_13TeV-pythia8/RunIISpring15MiniAODv2-74X_mcRun2_asymptotic_v2-v1/MINIAODSIM |
-|  | MC_RSGluon_M4000 | | |  | /RSGluonToTT_M-4000_TuneCUETP8M1_13TeV-pythia8/RunIISpring15MiniAODv2-74X_mcRun2_asymptotic_v2-v1/MINIAODSIM |
-|  | MC_ZprimeToTT_01w_M0500 | | |  | /ZprimeToTT_M-500_W-5_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring15MiniAODv2-74X_mcRun2_asymptotic_v2-v1/MINIAODSIM  |
-|  | MC_ZprimeToTT_01w_M0750 | | |  | /ZprimeToTT_M-750_W-7p5_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring15MiniAODv2-74X_mcRun2_asymptotic_v2-v1/MINIAODSIM  |
-|  | MC_ZprimeToTT_01w_M1000 | | |  | /ZprimeToTT_M-1000_W-10_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring15MiniAODv2-74X_mcRun2_asymptotic_v2-v1/MINIAODSIM  |
-|  | MC_ZprimeToTT_01w_M1250 | | |  | /ZprimeToTT_M-1250_W-12p5_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring15MiniAODv2-74X_mcRun2_asymptotic_v2-v2/MINIAODSIM |
-|  | MC_ZprimeToTT_01w_M1500 | | |  | /ZprimeToTT_M-1500_W-15_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring15MiniAODv2-74X_mcRun2_asymptotic_v2-v1/MINIAODSIM  |
-|  | MC_ZprimeToTT_01w_M2000 | | |  | /ZprimeToTT_M-2000_W-20_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring15MiniAODv2-74X_mcRun2_asymptotic_v2-v1/MINIAODSIM  |
-|  | MC_ZprimeToTT_01w_M2500 | | |  | /ZprimeToTT_M-2500_W-25_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring15MiniAODv2-74X_mcRun2_asymptotic_v2-v1/MINIAODSIM  |
-|  | MC_ZprimeToTT_01w_M3000 | | |  | /ZprimeToTT_M-3000_W-30_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring15MiniAODv2-74X_mcRun2_asymptotic_v2-v1/MINIAODSIM  |
-|  | MC_ZprimeToTT_01w_M3500 | | |  | /ZprimeToTT_M-3500_W-35_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring15MiniAODv2-74X_mcRun2_asymptotic_v2-v1/MINIAODSIM  |
-|  | MC_ZprimeToTT_01w_M4000 | | |  | /ZprimeToTT_M-4000_W-40_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring15MiniAODv2-74X_mcRun2_asymptotic_v2-v1/MINIAODSIM  |
-|  | MC_ZprimeToTT_10w_M0500 | | |  | /ZprimeToTT_M-500_W-50_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring15MiniAODv2-74X_mcRun2_asymptotic_v2-v1/MINIAODSIM  |
-|  | MC_ZprimeToTT_10w_M0750 | | |  | /ZprimeToTT_M-750_W-75_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring15MiniAODv2-74X_mcRun2_asymptotic_v2-v2/MINIAODSIM  |
-|  | MC_ZprimeToTT_10w_M1000 | | |  | /ZprimeToTT_M-1000_W-100_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring15MiniAODv2-74X_mcRun2_asymptotic_v2-v1/MINIAODSIM  |
-|  | MC_ZprimeToTT_10w_M1250 | | |  | /ZprimeToTT_M-1250_W-125_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring15MiniAODv2-74X_mcRun2_asymptotic_v2-v1/MINIAODSIM |
-|  | MC_ZprimeToTT_10w_M1500 | | |  | /ZprimeToTT_M-1500_W-150_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring15MiniAODv2-74X_mcRun2_asymptotic_v2-v1/MINIAODSIM |
-|  | MC_ZprimeToTT_10w_M2000 | | |  | /ZprimeToTT_M-2000_W-200_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring15MiniAODv2-74X_mcRun2_asymptotic_v2-v1/MINIAODSIM |
-|  | MC_ZprimeToTT_10w_M2500 | | |  | /ZprimeToTT_M-2500_W-250_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring15MiniAODv2-74X_mcRun2_asymptotic_v2-v1/MINIAODSIM |
-|  | MC_ZprimeToTT_10w_M3000 | | |  | /ZprimeToTT_M-3000_W-300_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring15MiniAODv2-74X_mcRun2_asymptotic_v2-v1/MINIAODSIM |
-|  | MC_ZprimeToTT_10w_M3500 | | | | /ZprimeToTT_M-3500_W-350_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring15MiniAODv2-74X_mcRun2_asymptotic_v2-v1/MINIAODSIM |
-|  | MC_ZprimeToTT_10w_M4000 | | |  | /ZprimeToTT_M-4000_W-400_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring15MiniAODv2-74X_mcRun2_asymptotic_v2-v1/MINIAODSIM |
-|  | MC_ZprimeToTT_30w_M1000 | | |  | /ZprimeToTT_M-1000_W-300_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring15MiniAODv2-74X_mcRun2_asymptotic_v2-v1/MINIAODSIM |
-|  | MC_ZprimeToTT_30w_M2000 | | |  | /ZprimeToTT_M-2000_W-600_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring15MiniAODv2-74X_mcRun2_asymptotic_v2-v1/MINIAODSIM |
-|  | MC_ZprimeToTT_30w_M3000 | | |  | /ZprimeToTT_M-3000_W-900_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring15MiniAODv2-74X_mcRun2_asymptotic_v2-v1/MINIAODSIM |
-|  | MC_ZprimeToTT_30w_M4000 | | |  | /ZprimeToTT_M-4000_W-1200_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring15MiniAODv2-74X_mcRun2_asymptotic_v2-v1/MINIAODSIM |
+|  | MC_RSGluon_M0500 | | |  |  /RSGluonToTT_M-500_TuneCUETP8M1_13TeV-pythia8/RunIIFall15MiniAODv2-PU25nsData2015v1_76X_mcRun2_asymptotic_v12-v1/MINIAODSIM  |
+|  | MC_RSGluon_M0750 | | |  |  /RSGluonToTT_M-750_TuneCUETP8M1_13TeV-pythia8/RunIIFall15MiniAODv2-PU25nsData2015v1_76X_mcRun2_asymptotic_v12-v1/MINIAODSIM |
+|  | MC_RSGluon_M1000 | | |  | /RSGluonToTT_M-1000_TuneCUETP8M1_13TeV-pythia8/RunIIFall15MiniAODv2-PU25nsData2015v1_76X_mcRun2_asymptotic_v12-v1/MINIAODSIM |
+|  | MC_RSGluon_M1250 | | |  | /RSGluonToTT_M-1250_TuneCUETP8M1_13TeV-pythia8/RunIIFall15MiniAODv2-PU25nsData2015v1_76X_mcRun2_asymptotic_v12-v1/MINIAODSIM |
+|  | MC_RSGluon_M1500 | | |  | /RSGluonToTT_M-1500_TuneCUETP8M1_13TeV-pythia8/RunIIFall15MiniAODv2-PU25nsData2015v1_76X_mcRun2_asymptotic_v12-v1/MINIAODSIM |
+|  | MC_RSGluon_M2000 | | |  | /RSGluonToTT_M-2000_TuneCUETP8M1_13TeV-pythia8/RunIIFall15MiniAODv2-PU25nsData2015v1_76X_mcRun2_asymptotic_v12-v1/MINIAODSIM |
+|  | MC_RSGluon_M2500 | | |  | /RSGluonToTT_M-2500_TuneCUETP8M1_13TeV-pythia8/RunIIFall15MiniAODv2-PU25nsData2015v1_76X_mcRun2_asymptotic_v12-v1/MINIAODSIM |
+|  | MC_RSGluon_M3000 | | |  | /RSGluonToTT_M-3000_TuneCUETP8M1_13TeV-pythia8/RunIIFall15MiniAODv2-PU25nsData2015v1_76X_mcRun2_asymptotic_v12-v1/MINIAODSIM |
+|  | MC_RSGluon_M3500 | | |  | /RSGluonToTT_M-3500_TuneCUETP8M1_13TeV-pythia8/RunIIFall15MiniAODv2-PU25nsData2015v1_76X_mcRun2_asymptotic_v12-v1/MINIAODSIM |
+|  | MC_RSGluon_M4000 | | |  | /RSGluonToTT_M-4000_TuneCUETP8M1_13TeV-pythia8/RunIIFall15MiniAODv2-PU25nsData2015v1_76X_mcRun2_asymptotic_v12-v1/MINIAODSIM |
+|  | MC_ZprimeToTT_01w_M0500 | | |  | /ZprimeToTT_M-500_W-5_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIIFall15MiniAODv2-PU25nsData2015v1_76X_mcRun2_asymptotic_v12-v1/MINIAODSIM  |
+|  | MC_ZprimeToTT_01w_M0750 | | |  |  |
+|  | MC_ZprimeToTT_01w_M1000 | | |  |   |
+|  | MC_ZprimeToTT_01w_M1250 | | |  |  |
+|  | MC_ZprimeToTT_01w_M1500 | | |  |   |
+|  | MC_ZprimeToTT_01w_M2000 | | |  |  |
+|  | MC_ZprimeToTT_01w_M2500 | | |  |   |
+|  | MC_ZprimeToTT_01w_M3000 | | |  |   |
+|  | MC_ZprimeToTT_01w_M3500 | | |  |   |
+|  | MC_ZprimeToTT_01w_M4000 | | |  |   |
+|  | MC_ZprimeToTT_10w_M0500 | | |  |   |
+|  | MC_ZprimeToTT_10w_M0750 | | |  |   |
+|  | MC_ZprimeToTT_10w_M1000 | | |  |   |
+|  | MC_ZprimeToTT_10w_M1250 | | |  |   |
+|  | MC_ZprimeToTT_10w_M1500 | | |  |   |
+|  | MC_ZprimeToTT_10w_M2000 | | |  |   |
+|  | MC_ZprimeToTT_10w_M2500 | | |  |   |
+|  | MC_ZprimeToTT_10w_M3000 | | |  |   |
+|  | MC_ZprimeToTT_10w_M3500 | | | |   |
+|  | MC_ZprimeToTT_10w_M4000 | | |  |  |
+|  | MC_ZprimeToTT_30w_M1000 | | |  |  |
+|  | MC_ZprimeToTT_30w_M2000 | | |  |  |
+|  | MC_ZprimeToTT_30w_M3000 | | |  |  |
+|  | MC_ZprimeToTT_30w_M4000 | | |  |  |
 
 ** Background samples
 
