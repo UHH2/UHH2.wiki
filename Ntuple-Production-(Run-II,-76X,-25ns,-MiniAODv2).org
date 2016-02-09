@@ -157,4 +157,4 @@ The production has to be based on the instructions given at [[https://github.com
 | Anastasia | MC_GJets_HT-200To400 | 2305 | | 10467654 | /GJets_HT-200To400_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIIFall15MiniAODv2-PU25nsData2015v1_76X_mcRun2_asymptotic_v12-v*/MINIAODSIM |
 | Anastasia | MC_GJets_HT-400To600 | 274.4 | | 2406285 | /GJets_HT-400To600_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIIFall15MiniAODv2-PU25nsData2015v1_76X_mcRun2_asymptotic_v12-v*/MINIAODSIM |
 | Anastasia | MC_GJets_HT-600ToInf | 93.46 | | 2456253 | /GJets_HT-600ToInf_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIIFall15MiniAODv2-PU25nsData2015v1_76X_mcRun2_asymptotic_v12-v*/MINIAODSIM |
-| Anastasia | MC_QCD_Pt15to7000_Flat |  | | | /QCD_Pt-15to7000_TuneCUETP8M1_Flat_13TeV_pythia8/RunIIFall15MiniAODv2-PU25nsData2015v1_magnetOn_76X_mcRun2_asymptotic_v12-v1/MINIAODSIM |
+| Anastasia | MC_QCD_Pt15to7000_Flat |  | | 9890560 | /QCD_Pt-15to7000_TuneCUETP8M1_Flat_13TeV_pythia8/RunIIFall15MiniAODv2-PU25nsData2015v1_magnetOn_76X_mcRun2_asymptotic_v12-v1/MINIAODSIM |
