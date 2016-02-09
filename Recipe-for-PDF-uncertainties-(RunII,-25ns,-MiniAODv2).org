@@ -1,0 +1,52 @@
+** Applying PDF uncertainties
+
+For applying PDF systematic uncertainies to your analysis, you should follow the recipe below. In general, there are 103 systematic weights adressing this untertainty stored for some, not all, samples in the genInfo tree. 
+Each histogram that is used for your final limit calculation needs to be filled an additional 103 times, once for each systematic weight. This needs to be implemented in your code by yourself since every analysis uses different histograms for limit calculation.
+
+*1. Read the systematic weights*: The systematic weight itself can be read by =event.get->systweights().at(X)=. 
+Please refer to the table below to know which values must be used for X. This might be different for each sample you are using.
+
+*2. Apply the right weight*: This systematic weight has to be normalized to the central event weight at LHE level, so you need to multiply the weight you typically use for filling with =event.genInfo->systweights().at(X) / event.genInfo->originalXWGTUP()=, e.g. 
+
+=fillweight_PDF = event.weight * event.genInfo->systweights().at(X) / event.genInfo->originalXWGTUP()=
+
+*3. Fill your histograms*: As described above, you need to fill each histogram used for limit calculation 103 times, once for each systematic PDF-weight stored in =event.get->systweights()=. Please keep in mind that also other weights are stored here, so please use the table below to get the right weights.
+
+*4. Calculate the RMS in each bin*: To obtain the final uncertainty arising from these PDF variations, you have to calculate the *RMS* of these 103 histograms *for each bin* separately. For a conservative estimate, the first idea is to take the nominal PDF set as the mean value for RMS calculation. The variation of the nominal PDF set to be used in the limit calculation then is /nominal+RMS/ and /nominal-RMS/ for each bin, respectively.
+
+** Finding the systematic PDF weights 
+
+To access the header, in which a list of systematic weights is stored, one has to first uncomment lines [[https://github.com/UHH2/UHH2/blob/RunII_25ns_v2/core/plugins/NtupleWriter.cc#L1016-L1030][1016-1030]] in [[https://github.com/UHH2/UHH2/blob/RunII_25ns_v2/core/plugins/NtupleWriter.cc][core/plugins/NtupleWriter.cc]] and secondly process one event locally. Besides other things, a list of which systematic weights are stored in which entry of =event.get->systweights()= for the processed sample is displayed. Keep in mind that not all generators are giving these systweights, so for some samples this vector might even be empty. Please use the table below to find the first and the last entry in the systweights vector corresponding to PDF uncertainties (*C++ numbering*) and/or enter them for samples that have not yet been checked.
+
+
+
+|Short sample name| First entry| Last entry| 
+|------+------+----------+-------------+------------|
+| MC_DYJetsToLL inclusive| 9| 111|
+| MC_STpos_tW_inc | not filled||
+| MC_STneg_tW_inc | not filled||
+| MC_ST_t-channel_4f_leptonDecays | 9| 111|
+| MC_ST_s-channel_4f_leptonDecays | 9| 111|
+| MC_TTbar | 9| 111|
+| MC_TT_Mtt0700to1000 |
+| MC_TT_Mtt1000toINFT |
+| MC_TTbarScaleUp |
+| MC_TTbarScaleDown |
+| MC_WJetsToLNu | 9| 111|
+| WW,WZ,ZZ | not filled||
+|MC_QCD_MuEnriched   | not filled||
+|MC_QCD_EMEnriched      |
+|MC_QCD_bcToE           |
+| MC_QCD_HT |
+| MC_WJets_LNu_HT |
+| MC_DYJetsToLL_M50_HT |
+
+*** Example use: 
+You want to fill 103 histograms using only the inclusive TTbar sample. You would then somewhere in your code do:
+
+=myHisto->Fill(myVar, event.weight*event.genInfo->systweights().at(9)/event.genInfo->originalXWGTUP())=
+
+...
+
+=myHisto->Fill(myVar, event.weight*event.genInfo->systweights().at(111)/event.genInfo->originalXWGTUP())=
+.
