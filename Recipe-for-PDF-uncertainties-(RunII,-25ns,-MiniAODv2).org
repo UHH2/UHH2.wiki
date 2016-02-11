@@ -6,9 +6,9 @@ Each histogram that is used for your final limit calculation needs to be filled 
 *1. Read the systematic weights*: The systematic weight itself can be read by =event.get->systweights().at(X)=. 
 Please refer to the table below to know which values must be used for X. This might be different for each sample you are using.
 
-*2. Apply the right weight*: This systematic weight has to be normalized to the central event weight at LHE level, so you need to multiply the weight you typically use for filling with =event.genInfo->systweights().at(X) / event.genInfo->originalXWGTUP()=, e.g. 
+*2. Apply the right weight*: This systematic weight has to be normalized to the central event weight at LHE level, so you need to multiply the weight you typically use for filling with =event.genInfo->systweights().at(X) / event.genInfo->pdf_scalePDF()=, e.g. 
 
-=fillweight_PDF = event.weight * event.genInfo->systweights().at(X) / event.genInfo->originalXWGTUP()=
+=fillweight_PDF = event.weight * event.genInfo->systweights().at(X) / event.genInfo->pdf_scalePDF()=
 
 *3. Fill your histograms*: As described above, you need to fill each histogram used for limit calculation 103 times, once for each systematic PDF-weight stored in =event.get->systweights()=. Please keep in mind that also other weights are stored here, so please use the table below to get the right weights.
 
@@ -47,11 +47,12 @@ More info is given in this presentation by Josh Bendavid (Slides 10 to 16): http
 | MC_TpB_TH_LH_M1000 | 112 | 212 |
 
 *** Example use: 
-You want to fill 103 histograms using only the inclusive TTbar sample. You would then somewhere in your code do:
 
-=myHisto->Fill(myVar, event.weight*event.genInfo->systweights().at(9)/event.genInfo->originalXWGTUP())=
-
-...
-
-=myHisto->Fill(myVar, event.weight*event.genInfo->systweights().at(110)/event.genInfo->originalXWGTUP())=
-.
+#+BEGIN_EXAMPLE
+const auto & sys_weights = event.genInfo->systweights();
+float orig_weight = event.genInfo->pdf_scalePDF();
+int MY_FIRST_INDEX = 9;
+for (unsigned i=0; i < 100; ++i) {
+    my_hist.Fill(my_value, sys_weights[i+MY_FIRST_INDEX]/orig_weight);
+}
+#+END_EXAMPLE
