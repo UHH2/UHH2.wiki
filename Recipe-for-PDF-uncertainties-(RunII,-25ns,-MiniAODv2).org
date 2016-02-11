@@ -1,7 +1,7 @@
 ** Applying PDF uncertainties
 
-For applying PDF systematic uncertainies to your analysis, you should follow the recipe below. In general, there are 103 systematic weights adressing this untertainty stored for some, not all, samples in the genInfo tree. 
-Each histogram that is used for your final limit calculation needs to be filled an additional 103 times, once for each systematic weight. This needs to be implemented in your code by yourself since every analysis uses different histograms for limit calculation.
+For applying PDF systematic uncertainies to your analysis, you should follow the recipe below. In general, there are around 100 (102 often occurs) systematic weights adressing this untertainty stored for some, not all, samples in the genInfo tree. 
+Each histogram that is used for your final limit calculation needs to be filled an additional 102 times, once for each systematic weight. This needs to be implemented in your code by yourself since every analysis uses different histograms for limit calculation.
 
 *1. Read the systematic weights*: The systematic weight itself can be read by =event.get->systweights().at(X)=. 
 Please refer to the table below to know which values must be used for X. This might be different for each sample you are using.
@@ -12,7 +12,7 @@ Please refer to the table below to know which values must be used for X. This mi
 
 *3. Fill your histograms*: As described above, you need to fill each histogram used for limit calculation 103 times, once for each systematic PDF-weight stored in =event.get->systweights()=. Please keep in mind that also other weights are stored here, so please use the table below to get the right weights.
 
-*4. Calculate the RMS in each bin*: To obtain the final uncertainty arising from these PDF variations, you have to calculate the *RMS* of these 103 histograms *for each bin* separately. For a conservative estimate, the first idea is to take the nominal PDF set as the mean value for RMS calculation. The variation of the nominal PDF set to be used in the limit calculation then is /nominal+RMS/ and /nominal-RMS/ for each bin, respectively.
+*4. Calculate the RMS in each bin*: To obtain the final uncertainty arising from these PDF variations, you have to calculate the *RMS* of these 102 histograms *for each bin* separately. For a conservative estimate, the first idea is to take the nominal PDF set as the mean value for RMS calculation. The variation of the nominal PDF set to be used in the limit calculation then is /nominal+RMS/ and /nominal-RMS/ for each bin, respectively.
 
 ** Finding the systematic PDF weights 
 
@@ -48,5 +48,5 @@ You want to fill 103 histograms using only the inclusive TTbar sample. You would
 
 ...
 
-=myHisto->Fill(myVar, event.weight*event.genInfo->systweights().at(111)/event.genInfo->originalXWGTUP())=
+=myHisto->Fill(myVar, event.weight*event.genInfo->systweights().at(110)/event.genInfo->originalXWGTUP())=
 .
