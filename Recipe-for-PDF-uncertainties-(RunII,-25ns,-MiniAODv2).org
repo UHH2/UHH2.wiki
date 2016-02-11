@@ -38,7 +38,7 @@ To access the header, in which a list of systematic weights is stored, one has t
 |MC_QCD_EMEnriched      |
 |MC_QCD_bcToE           |
 | MC_QCD_HT |
-| MC_WJets_LNu_HT |
+| MC_WJets_LNu_HT | 9| 110|
 | MC_DYJetsToLL_M50_HT |
 
 *** Example use: 
