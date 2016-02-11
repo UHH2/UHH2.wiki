@@ -76,7 +76,7 @@ The production has to be based on the instructions given at [[https://github.com
 |  | MC_ZprimeToTT_01w_M3000 | | |  |   |
 |  | MC_ZprimeToTT_01w_M3500 | | |  |   |
 | Anastasia | MC_ZprimeToTT_01w_M4000 | | |  | /ZprimeToTT_M-4000_W-40_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIIFall15MiniAODv2-PU25nsData2015v1_76X_mcRun2_asymptotic_v12-v1/MINIAODSIM  |
-| Anastasia | MC_ZprimeToTT_10w_M0500 | | |  |  /ZprimeToTT_M-500_W-50_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIIFall15MiniAODv2-PU25nsData2015v1_76X_mcRun2_asymptotic_v12-v1/MINIAODSIM |
+| Anastasia | MC_ZprimeToTT_10w_M0500 | | | 101189 |  /ZprimeToTT_M-500_W-50_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIIFall15MiniAODv2-PU25nsData2015v1_76X_mcRun2_asymptotic_v12-v1/MINIAODSIM |
 |  | MC_ZprimeToTT_10w_M0750 | | |  |  /ZprimeToTT_M-750_W-75_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIIFall15MiniAODv2-PU25nsData2015v1_76X_mcRun2_asymptotic_v12-v1/MINIAODSIM |
 |  | MC_ZprimeToTT_10w_M1000 | | |  | /ZprimeToTT_M-1000_W-100_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIIFall15MiniAODv2-PU25nsData2015v1_76X_mcRun2_asymptotic_v12-v1/MINIAODSIM  |
 |  | MC_ZprimeToTT_10w_M1250 | | |  | /ZprimeToTT_M-1250_W-125_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIIFall15MiniAODv2-PU25nsData2015v1_76X_mcRun2_asymptotic_v12-v1/MINIAODSIM  |
