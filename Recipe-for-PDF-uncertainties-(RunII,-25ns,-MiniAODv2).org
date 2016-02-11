@@ -18,6 +18,10 @@ Please refer to the table below to know which values must be used for X. This mi
 
 To access the header, in which a list of systematic weights is stored, one has to first uncomment lines [[https://github.com/UHH2/UHH2/blob/RunII_25ns_v2/core/plugins/NtupleWriter.cc#L1016-L1030][1016-1030]] in [[https://github.com/UHH2/UHH2/blob/RunII_25ns_v2/core/plugins/NtupleWriter.cc][core/plugins/NtupleWriter.cc]] and secondly process one event locally. Besides other things, a list of which systematic weights are stored in which entry of =event.get->systweights()= for the processed sample is displayed. Keep in mind that not all generators are giving these systweights, so for some samples this vector might even be empty. Please use the table below to find the first and the last entry in the systweights vector corresponding to PDF uncertainties (*C++ numbering*) and/or enter them for samples that have not yet been checked.
 
+** More information
+
+More info is given in this presentation by Josh Bendavid (Slides 10 to 16): https://indico.cern.ch/event/459797/contribution/2/attachments/1181555/1710844/mcaod-Nov4-2015.pdf
+
 
 
 |Short sample name| First entry| Last entry| 
