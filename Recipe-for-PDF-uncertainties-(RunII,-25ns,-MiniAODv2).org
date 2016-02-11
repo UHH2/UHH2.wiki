@@ -32,7 +32,7 @@ To access the header, in which a list of systematic weights is stored, one has t
 | MC_TT_Mtt1000toINFT |
 | MC_TTbarScaleUp |
 | MC_TTbarScaleDown |
-| MC_WJetsToLNu | 9| 111|
+| MC_WJetsToLNu | 9| 110|
 | WW,WZ,ZZ | not filled||
 |MC_QCD_MuEnriched   | not filled||
 |MC_QCD_EMEnriched      |
