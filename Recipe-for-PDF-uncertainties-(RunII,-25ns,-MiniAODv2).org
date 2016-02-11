@@ -53,6 +53,6 @@ const auto & sys_weights = event.genInfo->systweights();
 float orig_weight = event.genInfo->pdf_scalePDF();
 int MY_FIRST_INDEX = 9;
 for (unsigned i=0; i < 100; ++i) {
-    my_hist.Fill(my_value, sys_weights[i+MY_FIRST_INDEX]/orig_weight);
+    my_hist.Fill(my_value, event.weight * sys_weights[i+MY_FIRST_INDEX]/orig_weight);
 }
 #+END_EXAMPLE
