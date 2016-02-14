@@ -56,15 +56,15 @@ The production has to be based on the instructions given at [[https://github.com
 |Mareike |MC_TTbarDMJets_pseudoscalar_Mchi-1_Mphi-500 | | | | /TTbarDMJets_pseudoscalar_Mchi-1_Mphi-500_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIIFall15MiniAODv2-PU25nsData2015v1_76X_mcRun2_asymptotic_v12-v1/MINIAODSIM|
 |Mareike |MC_TTbarDMJets_pseudoscalar_Mchi-1_Mphi-50 | | | | /TTbarDMJets_pseudoscalar_Mchi-1_Mphi-50_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIIFall15MiniAODv2-PU25nsData2015v1_76X_mcRun2_asymptotic_v12-v1/MINIAODSIM|
 |Mareike |MC_TTbarDMJets_scalar_Mchi-50_Mphi-50| | | | /TTbarDMJets_scalar_Mchi-50_Mphi-50_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIIFall15MiniAODv2-PU25nsData2015v1_76X_mcRun2_asymptotic_v12-v1/MINIAODSIM|
-|  | MC_RSGluon_M0500 | | |  |  /RSGluonToTT_M-500_TuneCUETP8M1_13TeV-pythia8/RunIIFall15MiniAODv2-PU25nsData2015v1_76X_mcRun2_asymptotic_v12-v1/MINIAODSIM  |
-|  | MC_RSGluon_M0750 | | |  |  /RSGluonToTT_M-750_TuneCUETP8M1_13TeV-pythia8/RunIIFall15MiniAODv2-PU25nsData2015v1_76X_mcRun2_asymptotic_v12-v1/MINIAODSIM |
-|  | MC_RSGluon_M1000 | | |  | /RSGluonToTT_M-1000_TuneCUETP8M1_13TeV-pythia8/RunIIFall15MiniAODv2-PU25nsData2015v1_76X_mcRun2_asymptotic_v12-v1/MINIAODSIM |
-|  | MC_RSGluon_M1250 | | |  | /RSGluonToTT_M-1250_TuneCUETP8M1_13TeV-pythia8/RunIIFall15MiniAODv2-PU25nsData2015v1_76X_mcRun2_asymptotic_v12-v1/MINIAODSIM |
-|  | MC_RSGluon_M1500 | | |  | /RSGluonToTT_M-1500_TuneCUETP8M1_13TeV-pythia8/RunIIFall15MiniAODv2-PU25nsData2015v1_76X_mcRun2_asymptotic_v12-v1/MINIAODSIM |
-|  | MC_RSGluon_M2000 | | |  | /RSGluonToTT_M-2000_TuneCUETP8M1_13TeV-pythia8/RunIIFall15MiniAODv2-PU25nsData2015v1_76X_mcRun2_asymptotic_v12-v1/MINIAODSIM |
-|  | MC_RSGluon_M2500 | | |  | /RSGluonToTT_M-2500_TuneCUETP8M1_13TeV-pythia8/RunIIFall15MiniAODv2-PU25nsData2015v1_76X_mcRun2_asymptotic_v12-v1/MINIAODSIM |
-|  | MC_RSGluon_M3000 | | |  | /RSGluonToTT_M-3000_TuneCUETP8M1_13TeV-pythia8/RunIIFall15MiniAODv2-PU25nsData2015v1_76X_mcRun2_asymptotic_v12-v1/MINIAODSIM |
-|  | MC_RSGluon_M3500 | | |  | /RSGluonToTT_M-3500_TuneCUETP8M1_13TeV-pythia8/RunIIFall15MiniAODv2-PU25nsData2015v1_76X_mcRun2_asymptotic_v12-v1/MINIAODSIM |
+| Anastasia | MC_RSGluon_M0500 | | |  |  /RSGluonToTT_M-500_TuneCUETP8M1_13TeV-pythia8/RunIIFall15MiniAODv2-PU25nsData2015v1_76X_mcRun2_asymptotic_v12-v1/MINIAODSIM  |
+| Anastasia | MC_RSGluon_M0750 | | |  |  /RSGluonToTT_M-750_TuneCUETP8M1_13TeV-pythia8/RunIIFall15MiniAODv2-PU25nsData2015v1_76X_mcRun2_asymptotic_v12-v1/MINIAODSIM |
+| Anastasia | MC_RSGluon_M1000 | | |  | /RSGluonToTT_M-1000_TuneCUETP8M1_13TeV-pythia8/RunIIFall15MiniAODv2-PU25nsData2015v1_76X_mcRun2_asymptotic_v12-v1/MINIAODSIM |
+| Anastasia | MC_RSGluon_M1250 | | |  | /RSGluonToTT_M-1250_TuneCUETP8M1_13TeV-pythia8/RunIIFall15MiniAODv2-PU25nsData2015v1_76X_mcRun2_asymptotic_v12-v1/MINIAODSIM |
+| Anastasia | MC_RSGluon_M1500 | | |  | /RSGluonToTT_M-1500_TuneCUETP8M1_13TeV-pythia8/RunIIFall15MiniAODv2-PU25nsData2015v1_76X_mcRun2_asymptotic_v12-v1/MINIAODSIM |
+| Anastasia | MC_RSGluon_M2000 | | |  | /RSGluonToTT_M-2000_TuneCUETP8M1_13TeV-pythia8/RunIIFall15MiniAODv2-PU25nsData2015v1_76X_mcRun2_asymptotic_v12-v1/MINIAODSIM |
+| Anastasia | MC_RSGluon_M2500 | | |  | /RSGluonToTT_M-2500_TuneCUETP8M1_13TeV-pythia8/RunIIFall15MiniAODv2-PU25nsData2015v1_76X_mcRun2_asymptotic_v12-v1/MINIAODSIM |
+| Anastasia | MC_RSGluon_M3000 | | |  | /RSGluonToTT_M-3000_TuneCUETP8M1_13TeV-pythia8/RunIIFall15MiniAODv2-PU25nsData2015v1_76X_mcRun2_asymptotic_v12-v1/MINIAODSIM |
+| Anastasia | MC_RSGluon_M3500 | | |  | /RSGluonToTT_M-3500_TuneCUETP8M1_13TeV-pythia8/RunIIFall15MiniAODv2-PU25nsData2015v1_76X_mcRun2_asymptotic_v12-v1/MINIAODSIM |
 |  | MC_RSGluon_M4000 | | |  | /RSGluonToTT_M-4000_TuneCUETP8M1_13TeV-pythia8/RunIIFall15MiniAODv2-PU25nsData2015v1_76X_mcRun2_asymptotic_v12-v1/MINIAODSIM |
 | Anastasia | MC_ZprimeToTT_01w_M0500 | | | 102461 | /ZprimeToTT_M-500_W-5_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIIFall15MiniAODv2-PU25nsData2015v1_76X_mcRun2_asymptotic_v12-v1/MINIAODSIM  |
 |  | MC_ZprimeToTT_01w_M0750 | | |  |  |
