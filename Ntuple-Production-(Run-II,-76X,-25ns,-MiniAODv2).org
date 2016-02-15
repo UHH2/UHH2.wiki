@@ -131,7 +131,7 @@ The production has to be based on the instructions given at [[https://github.com
 |  Anastasia |MC_QCD_Pt250toInf_bcToE         |21094.1   *0.03375| | | /QCD_Pt_250toInf_bcToE_TuneCUETP8M1_13TeV_pythia8/RunIIFall15MiniAODv2-PU25nsData2015v1_76X_mcRun2_asymptotic_v12*/MINIAODSIM         |
 | Anastasia | MC_QCD_HT500to700 | 32100 | 612.6385 | 19665695 | /QCD_HT500to700_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIIFall15MiniAODv2-PU25nsData2015v1_76X_mcRun2_asymptotic_v12-v1/MINIAODSIM |
 |  | MC_QCD_HT700to1000 | 6831 |  |  | /QCD_HT700to1000_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIIFall15MiniAODv2-PU25nsData2015v1_76X_mcRun2_asymptotic_v12*/MINIAODSIM |
-| Anastasia | MC_QCD_HT1000to1500 | 1207 |  |  | /QCD_HT1000to1500_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIIFall15MiniAODv2-PU25nsData2015v1_76X_mcRun2_asymptotic_v12*/MINIAODSIM |
+| Anastasia | MC_QCD_HT1000to1500 | 1207 | 4183.32 | 5049267 | /QCD_HT1000to1500_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIIFall15MiniAODv2-PU25nsData2015v1_76X_mcRun2_asymptotic_v12*/MINIAODSIM |
 | Anastasia | MC_QCD_HT1500to2000 | 119.9 | 32853.02 | 3939077 | /QCD_HT1500to2000_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIIFall15MiniAODv2-PU25nsData2015v1_76X_mcRun2_asymptotic_v12-v1/MINIAODSIM |
 | Anastasia | MC_QCD_HT2000toInf | 25.24 |  |  | /QCD_HT2000toInf_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIIFall15MiniAODv2-PU25nsData2015v1_76X_mcRun2_asymptotic_v12-v1/MINIAODSIM |
 |Mareike| MC_WJets_LNu_HT100To200 | 1345 * 1.21 |  |  | /WJetsToLNu_HT-100To200_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIIFall15MiniAODv2-PU25nsData2015v1_76X_mcRun2_asymptotic_v12*/MINIAODSIM |
