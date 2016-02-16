@@ -168,7 +168,7 @@ The production has to be based on the instructions given at [[https://github.com
 |Mareike| MC_WJets_LNu_HT200To400 | 359.7 * 1.21 | 10958.6 | 4769568 | /WJetsToLNu_HT-200To400_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIIFall15MiniAODv2-PU25nsData2015v1_76X_mcRun2_asymptotic_v12*/MINIAODSIM |
 |Mareike| MC_WJets_LNu_HT400To600 | 48.91 * 1.21 | 32842.6 | 1943664 | /WJetsToLNu_HT-400To600_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIIFall15MiniAODv2-PU25nsData2015v1_76X_mcRun2_asymptotic_v12*/MINIAODSIM |
 |Mareike| MC_WJets_LNu_HT600To800 | 12.05 * 1.21 | 258411.3 | 3767766  | /WJetsToLNu_HT-600To800_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIIFall15MiniAODv2-PU25nsData2015v1_76X_mcRun2_asymptotic_v12*/MINIAODSIM |
-| Anastasia | MC_WJets_LNu_HT800To1200 | 5.501 * 1.21 |  |  | /WJetsToLNu_HT-800To1200_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIIFall15MiniAODv2-PU25nsData2015v1_76X_mcRun2_asymptotic_v12*/MINIAODSIM |
+| Anastasia | MC_WJets_LNu_HT800To1200 | 5.501 * 1.21 | 235611.1 | 1568277 | /WJetsToLNu_HT-800To1200_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIIFall15MiniAODv2-PU25nsData2015v1_76X_mcRun2_asymptotic_v12*/MINIAODSIM |
 | Anastasia | MC_WJets_LNu_HT1200To2500 | 1.329 * 1.21 |  |  | /WJetsToLNu_HT-1200To2500_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIIFall15MiniAODv2-PU25nsData2015v1_76X_mcRun2_asymptotic_v12*/MINIAODSIM |
 |Mareike| MC_WJets_LNu_HT2500ToInf | 0.03216 * 1.21 | 96823886.8 | 3767766  | /WJetsToLNu_HT-2500ToInf_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIIFall15MiniAODv2-PU25nsData2015v1_76X_mcRun2_asymptotic_v12*/MINIAODSIM |
 |  | MC_DYJetsToLL_NLO_M10to50 |18610| | | /DYJetsToLL_M-10to50_TuneCUETP8M1_13TeV-amcatnloFXFX-pythia8/RunIIFall15MiniAODv2-PU25nsData2015v1_76X_mcRun2_asymptotic_v12*/MINIAODSIM |
