@@ -13,7 +13,7 @@ The production has to be based on the instructions given at [[https://github.com
 |/SingleElectron/Run2015C_25ns-16Dec2015-v1/MINIAOD | marino | SingleELE_Run2015C_16Dec2015 |   17.23 (silver) |
 |/SingleElectron/Run2015D-16Dec2015-v1/MINIAOD      | marino | SingleELE_Run2015D_16Dec2015 | 2611.62 (silver) |
 |/SingleMuon/Run2015C_25ns-16Dec2015-v1/MINIAOD | Mareike| DATA_SingleMuon_RunC2015.xml | |
-|/SingleMuon/Run2015D-16Dec2015-v1/MINIAOD | | | |
+|/SingleMuon/Run2015D-16Dec2015-v1/MINIAOD | Ivan | SingleMuon_Run2015D-16Dec2015-v1.xml| |
 
 ** Signal samples
 
