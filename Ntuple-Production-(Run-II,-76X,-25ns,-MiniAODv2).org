@@ -184,7 +184,7 @@ The production has to be based on the instructions given at [[https://github.com
 | marino | MC_DYJetsToLL_LO_M50_HT0200to0400 | 40.99 * 1.23 |  19084.47 |  962195 | /DYJetsToLL_M-50_HT-200to400_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIIFall15MiniAODv2-PU25nsData2015v1_76X_mcRun2_asymptotic_v12*/MINIAODSIM |
 | marino | MC_DYJetsToLL_LO_M50_HT0400to0600 | 5.678 * 1.23 | 153065.9 | 1069003 | /DYJetsToLL_M-50_HT-400to600_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIIFall15MiniAODv2-PU25nsData2015v1_76X_mcRun2_asymptotic_v12*/MINIAODSIM |
 | marino | MC_DYJetsToLL_LO_M50_HT0600toINFT | 2.198 * 1.23 |  381390.0 | 1031103 | /DYJetsToLL_M-50_HT-600toInf_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIIFall15MiniAODv2-PU25nsData2015v1_76X_mcRun2_asymptotic_v12*/MINIAODSIM |
-| | | 20790 | | | /GJets_HT-40To100_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIIFall15MiniAODv2-PU25nsData2015v1_76X_mcRun2_asymptotic_v12-v*/MINIAODSIM |
+| Anastasia | MC_GJets_HT-040To100 | 20790 | | | /GJets_HT-40To100_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIIFall15MiniAODv2-PU25nsData2015v1_76X_mcRun2_asymptotic_v12-v3/MINIAODSIM |
 | Anastasia | MC_GJets_HT-100To200 | 9238 | 553.8765 | 5116711 | /GJets_HT-100To200_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIIFall15MiniAODv2-PU25nsData2015v1_76X_mcRun2_asymptotic_v12-v*/MINIAODSIM |
 | Anastasia | MC_GJets_HT-200To400 | 2305 | 4541.282 | 10467654 | /GJets_HT-200To400_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIIFall15MiniAODv2-PU25nsData2015v1_76X_mcRun2_asymptotic_v12-v*/MINIAODSIM |
 | Anastasia | MC_GJets_HT-400To600 | 274.4 | 8769.260 | 2406285 | /GJets_HT-400To600_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIIFall15MiniAODv2-PU25nsData2015v1_76X_mcRun2_asymptotic_v12-v*/MINIAODSIM |
