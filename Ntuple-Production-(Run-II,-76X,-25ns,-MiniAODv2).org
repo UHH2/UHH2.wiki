@@ -88,7 +88,7 @@ The production has to be based on the instructions given at [[https://github.com
 | Anastasia | MC_ZprimeToTT_10w_M4000 | | | 101404 | /ZprimeToTT_M-4000_W-400_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIIFall15MiniAODv2-PU25nsData2015v1_76X_mcRun2_asymptotic_v12-v1/MINIAODSIM |
 | Anastasia | MC_ZprimeToTT_30w_M1000 | | |  | /ZprimeToTT_M-1000_W-300_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIIFall15MiniAODv2-PU25nsData2015v1_76X_mcRun2_asymptotic_v12-v1/MINIAODSIM |
 | Anastasia | MC_ZprimeToTT_30w_M2000 | | |  | /ZprimeToTT_M-2000_W-600_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIIFall15MiniAODv2-PU25nsData2015v1_76X_mcRun2_asymptotic_v12-v1/MINIAODSIM |
-|           | MC_ZprimeToTT_30w_M3000 | | |  |  |
+|           | MC_ZprimeToTT_30w_M3000 | | |  | /ZprimeToTT_M-3000_W-900_13TeV-madgraph/RunIIFall15MiniAODv2-PU25nsData2015v1_76X_mcRun2_asymptotic_v12-v1/MINIAODSIM |
 | Anastasia | MC_ZprimeToTT_30w_M4000 | | |  | /ZprimeToTT_M-4000_W-1200_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIIFall15MiniAODv2-PU25nsData2015v1_76X_mcRun2_asymptotic_v12-v1/MINIAODSIM |
 |Mareike | MC_TTbarDMJets_pseudoscalar_Mchi-1_Mphi-1000_ext1.xml| | | |/TTbarDMJets_pseudoscalar_Mchi-1_Mphi-1000_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIIFall15MiniAODv2-PU25nsData2015v1_76X_mcRun2_asymptotic_v12_ext1-v1/MINIAODSIM|
 |Mareike |MC_TTbarDMJets_scalar_Mchi-10_Mphi-10_ext1.xml | | | |/TTbarDMJets_scalar_Mchi-10_Mphi-10_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIIFall15MiniAODv2-PU25nsData2015v1_76X_mcRun2_asymptotic_v12_ext1-v1/MINIAODSIM|
