@@ -25,5 +25,4 @@ Currently not included are these changes:
 # Caveats and limitations
 
 Not everything is available in the `next-ntuple-format`; in particular:
- * the csv mva b-tag discriminator is not filled, since it is not available in current CMSSW versions; the value will always be 0.0 (use CSV instead).
- * subjet b-tagging is not working for puppi jets (it does work for chs subjets, and for puppi fat-jets). From the `ntuplewriter`, the configuration is there, but the explicit jet-track association in CMSSW does not work (all puppi particles have bestTrack()==0, which breaks the CandIPProducer).
+ * subjet b-tagging is not working for puppi jets (it does work for chs subjets, and for puppi fat-jets). From the `ntuplewriter`, the configuration is there, but the explicit jet-track association in CMSSW does not work (all puppi particles have bestTrack()==0, which breaks the CandIPProducer). To be fixed in CMSSW-80X.
