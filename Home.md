@@ -6,6 +6,8 @@ The current `master` branch of the `UHH2` framework includes the latest developm
 
 In the menu on the right you can find wiki pages for installation/compiling and ntuple production summaries for various tags. Currently available tags are:
 
+`next-ntuple-format`: based on Phys14 MiniAOD
+
 `RunII_25ns_v1`: based on MiniAODv1 in CMSSW_74X
 
 `RunII_25ns_v2`: based on MiniAODv2 in CMSSW_74X
@@ -13,11 +15,11 @@ In the menu on the right you can find wiki pages for installation/compiling and 
 `RunII_50ns`: based on MiniAODv1 in CMSSW_74X (only for 50ns bunch crossing runs)
 
 `RunII_76X_v1`: based on MiniAODv2 in CMSSW_76X
-
+next-ntuple-format
 
 To get a first overview of the structure of `UHH2`, read [[Code Overview|Code Overview]]. This page also explains how to start a new analysis. Some more specific documentation is on the [[Event Class|Event Class]] and the [[Metadata|Metadata]] pages.
 
-See the [[Running|Running]] page for a step-by-step introduction how to actually run over data; it will use the example code. Here is a [[List of PHYS14 Ntuples]].
+See the [[Running|Running]] page for a step-by-step introduction how to actually run over data; it will use the example code.
 
 One of the goals of `UHH2` was to be able to run the same code on standalone ntuples and within CMSSW. While this goal was achieved, some limitations and differences exist, see [[CMSSW vs. SFrame]].
 
