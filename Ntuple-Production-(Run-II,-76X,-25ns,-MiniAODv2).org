@@ -56,19 +56,19 @@ The production has to be based on the instructions given at [[https://github.com
 |Mareike |MC_TTbarDMJets_pseudoscalar_Mchi-1_Mphi-500 | | | | /TTbarDMJets_pseudoscalar_Mchi-1_Mphi-500_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIIFall15MiniAODv2-PU25nsData2015v1_76X_mcRun2_asymptotic_v12-v1/MINIAODSIM|
 |Mareike |MC_TTbarDMJets_pseudoscalar_Mchi-1_Mphi-50 | | | | /TTbarDMJets_pseudoscalar_Mchi-1_Mphi-50_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIIFall15MiniAODv2-PU25nsData2015v1_76X_mcRun2_asymptotic_v12-v1/MINIAODSIM|
 |Mareike |MC_TTbarDMJets_scalar_Mchi-50_Mphi-50| | | | /TTbarDMJets_scalar_Mchi-50_Mphi-50_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIIFall15MiniAODv2-PU25nsData2015v1_76X_mcRun2_asymptotic_v12-v1/MINIAODSIM|
-| Anastasia | MC_RSGluon_M0500 | 275.9 | | 100000 |  /RSGluonToTT_M-500_TuneCUETP8M1_13TeV-pythia8/RunIIFall15MiniAODv2-PU25nsData2015v1_76X_mcRun2_asymptotic_v12-v1/MINIAODSIM  |
-| Anastasia | MC_RSGluon_M0750 | 62.41 | | 96550 |  /RSGluonToTT_M-750_TuneCUETP8M1_13TeV-pythia8/RunIIFall15MiniAODv2-PU25nsData2015v1_76X_mcRun2_asymptotic_v12-v1/MINIAODSIM |
-| Anastasia | MC_RSGluon_M1000 | 20.05 | | 100000 | /RSGluonToTT_M-1000_TuneCUETP8M1_13TeV-pythia8/RunIIFall15MiniAODv2-PU25nsData2015v1_76X_mcRun2_asymptotic_v12-v1/MINIAODSIM |
+| Anastasia | MC_RSGluon_M0500 | 275.9 | 362.4502 | 100000 |  /RSGluonToTT_M-500_TuneCUETP8M1_13TeV-pythia8/RunIIFall15MiniAODv2-PU25nsData2015v1_76X_mcRun2_asymptotic_v12-v1/MINIAODSIM  |
+| Anastasia | MC_RSGluon_M0750 | 62.41 | 1547.028 | 96550 |  /RSGluonToTT_M-750_TuneCUETP8M1_13TeV-pythia8/RunIIFall15MiniAODv2-PU25nsData2015v1_76X_mcRun2_asymptotic_v12-v1/MINIAODSIM |
+| Anastasia | MC_RSGluon_M1000 | 20.05 | 4987.531 | 100000 | /RSGluonToTT_M-1000_TuneCUETP8M1_13TeV-pythia8/RunIIFall15MiniAODv2-PU25nsData2015v1_76X_mcRun2_asymptotic_v12-v1/MINIAODSIM |
 | Anastasia | MC_RSGluon_M1250 |  | | 99324 | /RSGluonToTT_M-1250_TuneCUETP8M1_13TeV-pythia8/RunIIFall15MiniAODv2-PU25nsData2015v1_76X_mcRun2_asymptotic_v12-v1/MINIAODSIM |
-| Anastasia | MC_RSGluon_M1500 | 3.519 | | 100000 | /RSGluonToTT_M-1500_TuneCUETP8M1_13TeV-pythia8/RunIIFall15MiniAODv2-PU25nsData2015v1_76X_mcRun2_asymptotic_v12-v1/MINIAODSIM |
-| Anastasia | MC_RSGluon_M2000 | 0.95 | | 100000 | /RSGluonToTT_M-2000_TuneCUETP8M1_13TeV-pythia8/RunIIFall15MiniAODv2-PU25nsData2015v1_76X_mcRun2_asymptotic_v12-v1/MINIAODSIM |
-| Anastasia | MC_RSGluon_M2500 | 0.313 | | 99184 | /RSGluonToTT_M-2500_TuneCUETP8M1_13TeV-pythia8/RunIIFall15MiniAODv2-PU25nsData2015v1_76X_mcRun2_asymptotic_v12-v1/MINIAODSIM |
-| Anastasia | MC_RSGluon_M3000 | 0.1289 | | 97060 | /RSGluonToTT_M-3000_TuneCUETP8M1_13TeV-pythia8/RunIIFall15MiniAODv2-PU25nsData2015v1_76X_mcRun2_asymptotic_v12-v2/MINIAODSIM |
-| Anastasia | MC_RSGluon_M3500 | 0.0545 | | 99139 | /RSGluonToTT_M-3500_TuneCUETP8M1_13TeV-pythia8/RunIIFall15MiniAODv2-PU25nsData2015v1_76X_mcRun2_asymptotic_v12-v1/MINIAODSIM |
+| Anastasia | MC_RSGluon_M1500 | 3.519 | 28417.16 | 100000 | /RSGluonToTT_M-1500_TuneCUETP8M1_13TeV-pythia8/RunIIFall15MiniAODv2-PU25nsData2015v1_76X_mcRun2_asymptotic_v12-v1/MINIAODSIM |
+| Anastasia | MC_RSGluon_M2000 | 0.95 | 105263.2 | 100000 | /RSGluonToTT_M-2000_TuneCUETP8M1_13TeV-pythia8/RunIIFall15MiniAODv2-PU25nsData2015v1_76X_mcRun2_asymptotic_v12-v1/MINIAODSIM |
+| Anastasia | MC_RSGluon_M2500 | 0.313 | 316881.8 | 99184 | /RSGluonToTT_M-2500_TuneCUETP8M1_13TeV-pythia8/RunIIFall15MiniAODv2-PU25nsData2015v1_76X_mcRun2_asymptotic_v12-v1/MINIAODSIM |
+| Anastasia | MC_RSGluon_M3000 | 0.1289 | 752986.8 | 97060 | /RSGluonToTT_M-3000_TuneCUETP8M1_13TeV-pythia8/RunIIFall15MiniAODv2-PU25nsData2015v1_76X_mcRun2_asymptotic_v12-v2/MINIAODSIM |
+| Anastasia | MC_RSGluon_M3500 | 0.0545 | 1819064 | 99139 | /RSGluonToTT_M-3500_TuneCUETP8M1_13TeV-pythia8/RunIIFall15MiniAODv2-PU25nsData2015v1_76X_mcRun2_asymptotic_v12-v1/MINIAODSIM |
 | Anastasia | MC_RSGluon_M4000 | | | 99136 | /RSGluonToTT_M-4000_TuneCUETP8M1_13TeV-pythia8/RunIIFall15MiniAODv2-PU25nsData2015v1_76X_mcRun2_asymptotic_v12-v1/MINIAODSIM |
-| Anastasia | MC_ZprimeToTT_01w_M0500 | 56.27 | | 102461 | /ZprimeToTT_M-500_W-5_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIIFall15MiniAODv2-PU25nsData2015v1_76X_mcRun2_asymptotic_v12-v1/MINIAODSIM  |
-| Anastasia | MC_ZprimeToTT_01w_M0750 | 12.99 | | 93217  | /ZprimeToTT_M-750_W-7p5_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIIFall15MiniAODv2-PU25nsData2015v1_76X_mcRun2_asymptotic_v12-v1/MINIAODSIM |
-| Anastasia | MC_ZprimeToTT_01w_M1000 | 4.25 | | 103785 | /ZprimeToTT_M-1000_W-10_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIIFall15MiniAODv2-PU25nsData2015v1_76X_mcRun2_asymptotic_v12-v1/MINIAODSIM  |
+| Anastasia | MC_ZprimeToTT_01w_M0500 | 56.27 | 1820.881 | 102461 | /ZprimeToTT_M-500_W-5_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIIFall15MiniAODv2-PU25nsData2015v1_76X_mcRun2_asymptotic_v12-v1/MINIAODSIM  |
+| Anastasia | MC_ZprimeToTT_01w_M0750 | 12.99 | 7176.059 | 93217  | /ZprimeToTT_M-750_W-7p5_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIIFall15MiniAODv2-PU25nsData2015v1_76X_mcRun2_asymptotic_v12-v1/MINIAODSIM |
+| Anastasia | MC_ZprimeToTT_01w_M1000 | 4.25 | 24420.00 | 103785 | /ZprimeToTT_M-1000_W-10_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIIFall15MiniAODv2-PU25nsData2015v1_76X_mcRun2_asymptotic_v12-v1/MINIAODSIM  |
 | Anastasia | MC_ZprimeToTT_01w_M1250 | 1.67 | | 102620 |  /ZprimeToTT_M-1250_W-12p5_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIIFall15MiniAODv2-PU25nsData2015v1_76X_mcRun2_asymptotic_v12-v1/MINIAODSIM |
 | Anastasia | MC_ZprimeToTT_01w_M1500 | 0.74 | |  99690 |  /ZprimeToTT_M-1500_W-15_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIIFall15MiniAODv2-PU25nsData2015v1_76X_mcRun2_asymptotic_v12-v1/MINIAODSIM  |
 | Anastasia | MC_ZprimeToTT_01w_M2000 | 0.18 | | 200683 |  /ZprimeToTT_M-2000_W-20_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIIFall15MiniAODv2-PU25nsData2015v1_76X_mcRun2_asymptotic_v12-v1/MINIAODSIM  |
