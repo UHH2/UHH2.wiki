@@ -2,9 +2,14 @@
 
 The UHH2 analysis framework is the successor of the [UHHAnalysis Framework](https://github.com/UHHAnalysis/), meant to be used for 13 TeV data with CMSSW7X. Like UHHAnalysis, it also uses SFrame to process data locally; however, it is not as tightly coupled to SFrame and in fact also allows to run the same code within CMSSW directly.
 
-The current `master` branch of the `UHH2` framework uses the exact same ntuple format as `UHHAnalysis`. In parallel, there is the branch `next-ntuple-format` with changes  documented on the page [[NtupleFormat]], which will be used in place of the old dataformat soon (March 2015?). The [[NtupleFormat]] page also contains a list of known limitations/issues of the ntuple data contents.
+The current `master` branch of the `UHH2` framework includes the latest developments. Stable branches exist for the production of ntuples from various versions of `MiniAOD` samples. The ntuple format is documented on the page [[NtupleFormat]]. The [[NtupleFormat]] page also contains a list of known limitations/issues of the ntuple data contents. 
 
-There is a page with instructions for [[Installing and Compiling]].
+In the menu on the right you can find wiki pages for installation/compiling and ntuple production summaries for various tags. Currently available tags are:
+
+`RunII_25ns_v1`: based on MiniAODv1 in CMSSW_74X
+`RunII_25ns_v2`: based on MiniAODv2 in CMSSW_74X
+`RunII_50ns`: based on MiniAODv1 in CMSSW_74X (only for 50ns bunch crossing runs)
+`RunII_76X_v1`: based on MiniAODv2 in CMSSW_76X
 
 To get a first overview of the structure of `UHH2`, read [[Code Overview|Code Overview]]. This page also explains how to start a new analysis. Some more specific documentation is on the [[Event Class|Event Class]] and the [[Metadata|Metadata]] pages.
 
