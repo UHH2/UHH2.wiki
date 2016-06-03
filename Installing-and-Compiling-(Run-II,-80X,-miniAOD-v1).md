@@ -25,7 +25,7 @@ cmsenv
 git cms-init
 git cms-merge-topic gkasieczka:htt-v2-76X
 scram b -j 10
-
+scram b -j 10
 git clone -b RunII_80X_v1 https://github.com/UHH2/UHH2.git
 ```
 
