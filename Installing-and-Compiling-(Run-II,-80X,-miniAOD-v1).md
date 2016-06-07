@@ -19,6 +19,7 @@ To install `UHH2`, clone it with git into an existing CMSSW installation, e.g.:
 
 ```
 
+export SCRAM_ARCH=slc6_amd64_gcc530
 cmsrel CMSSW_8_0_8
 cd CMSSW_8_0_8/src
 cmsenv
