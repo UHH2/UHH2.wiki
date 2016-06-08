@@ -10,7 +10,7 @@ The production has to be based on the instructions given at [[https://github.com
 |-----------+------+----------+-------------|
 |/JetHT/Run2016B-PromptReco-v2/MINIAOD | | | |
 |/SingleElectron/Run2016B-PromptReco-v2/MINIAOD |  |  |  |
-|/SingleMuon/Run2016B-PromptReco-v2/MINIAOD |  | | |
+|/SingleMuon/Run2016B-PromptReco-v2/MINIAOD | Thomas | | |
 
 ** Signal samples
 
