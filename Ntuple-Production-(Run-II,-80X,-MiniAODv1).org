@@ -16,138 +16,102 @@ The production has to be based on the instructions given at [[https://github.com
 
 |Person|Short name|Cross section [pb]| Lumi weight [pb^{-1}]| Events Weighted|Sample name|
 |-----------+------+----------+-------------+------------|
-| |MC_TTbarDMJets_scalar_Mchi-1_Mphi-500| | | | /TTbarDMJets_scalar_Mchi-1_Mphi-500_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring16MiniAODv1-PUSpring16_80X_mcRun2_asymptotic_2016_v3-v*/MINIAODSIM|
-| |MC_TTbarDMJets_scalar_Mchi-1_Mphi-50 | | | | /TTbarDMJets_scalar_Mchi-1_Mphi-50_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring16MiniAODv1-PUSpring16_80X_mcRun2_asymptotic_2016_v3-v*/MINIAODSIM|
-| |MC_TTbarDMJets_scalar_Mchi-500_Mphi-500 | | | | /TTbarDMJets_scalar_Mchi-500_Mphi-500_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring16MiniAODv1-PUSpring16_80X_mcRun2_asymptotic_2016_v3-v*/MINIAODSIM|
-| |MC_TTbarDMJets_scalar_Mchi-50_Mphi-200 | | | | /TTbarDMJets_scalar_Mchi-50_Mphi-200_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring16MiniAODv1-PUSpring16_80X_mcRun2_asymptotic_2016_v3-v*/MINIAODSIM|
-| |MC_TTbarDMJets_scalar_Mchi-50_Mphi-300 | | | | /TTbarDMJets_scalar_Mchi-50_Mphi-300_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring16MiniAODv1-PUSpring16_80X_mcRun2_asymptotic_2016_v3-v*/MINIAODSIM|
-| |MC_TTbarDMJets_scalar_Mchi-1_Mphi-1000 | | | | /TTbarDMJets_scalar_Mchi-1_Mphi-1000_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring16MiniAODv1-PUSpring16_80X_mcRun2_asymptotic_2016_v3-v*/MINIAODSIM|
-| |MC_TTbarDMJets_scalar_Mchi-1_Mphi-100 | | | | /TTbarDMJets_scalar_Mchi-1_Mphi-100_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring16MiniAODv1-PUSpring16_80X_mcRun2_asymptotic_2016_v3-v*/MINIAODSIM|
-| |MC_TTbarDMJets_scalar_Mchi-1_Mphi-10 | | | | /TTbarDMJets_scalar_Mchi-1_Mphi-10_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring16MiniAODv1-PUSpring16_80X_mcRun2_asymptotic_2016_v3-v*/MINIAODSIM|
-| |MC_TTbarDMJets_scalar_Mchi-1_Mphi-200 | | | | /TTbarDMJets_scalar_Mchi-1_Mphi-200_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring16MiniAODv1-PUSpring16_80X_mcRun2_asymptotic_2016_v3-v*/MINIAODSIM|
-| |MC_TTbarDMJets_scalar_Mchi-1_Mphi-20 | | | | /TTbarDMJets_scalar_Mchi-1_Mphi-20_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring16MiniAODv1-PUSpring16_80X_mcRun2_asymptotic_2016_v3_ext1-v*/MINIAODSIM|
-| |MC_TTbarDMJets_scalar_Mchi-1_Mphi-300 | | | | /TTbarDMJets_scalar_Mchi-1_Mphi-300_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring16MiniAODv1-PUSpring16_80X_mcRun2_asymptotic_2016_v3-v*/MINIAODSIM|
-| |MC_TTbarDMJets_scalar_Mchi-10_Mphi-100 | | | | /TTbarDMJets_scalar_Mchi-10_Mphi-100_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring16MiniAODv1-PUSpring16_80X_mcRun2_asymptotic_2016_v3-v*/MINIAODSIM|
-| |MC_TTbarDMJets_scalar_Mchi-10_Mphi-10 | | | | /TTbarDMJets_scalar_Mchi-10_Mphi-10_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring16MiniAODv1-PUSpring16_80X_mcRun2_asymptotic_2016_v3-v*/MINIAODSIM|
-| |MC_TTbarDMJets_scalar_Mchi-10_Mphi-50 | | | | /TTbarDMJets_scalar_Mchi-10_Mphi-50_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring16MiniAODv1-PUSpring16_80X_mcRun2_asymptotic_2016_v3-v*/MINIAODSIM|
-| |MC_TTbarDMJets_scalar_Mchi-150_Mphi-200 | | | | /TTbarDMJets_scalar_Mchi-150_Mphi-200_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring16MiniAODv1-PUSpring16_80X_mcRun2_asymptotic_2016_v3-v*/MINIAODSIM|
-| |MC_TTbarDMJets_pseudoscalar_Mchi-500_Mphi-500 | | | | /TTbarDMJets_pseudoscalar_Mchi-500_Mphi-500_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring16MiniAODv1-PUSpring16_80X_mcRun2_asymptotic_2016_v3-v*/MINIAODSIM|
-| |MC_TTbarDMJets_pseudoscalar_Mchi-50_Mphi-200 | | | | /TTbarDMJets_pseudoscalar_Mchi-50_Mphi-200_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring16MiniAODv1-PUSpring16_80X_mcRun2_asymptotic_2016_v3-v*/MINIAODSIM|
-| |MC_TTbarDMJets_pseudoscalar_Mchi-50_Mphi-50 | | | | /TTbarDMJets_pseudoscalar_Mchi-50_Mphi-50_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring16MiniAODv1-PUSpring16_80X_mcRun2_asymptotic_2016_v3-v*/MINIAODSIM|
-| |MC_TTbarDMJets_EFT_M-1000 | | | | /TTbarDMJets_EFT_M-1000_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring16MiniAODv1-PUSpring16_80X_mcRun2_asymptotic_2016_v3-v*/MINIAODSIM|
-| |MC_TTbarDMJets_EFT_M-10 | | | | /TTbarDMJets_EFT_M-10_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring16MiniAODv1-PUSpring16_80X_mcRun2_asymptotic_2016_v3-v*/MINIAODSIM|
-| |MC_TTbarDMJets_EFT_M-1 | | | | /TTbarDMJets_EFT_M-1_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring16MiniAODv1-PUSpring16_80X_mcRun2_asymptotic_2016_v3-v*/MINIAODSIM|
-| |MC_TTbarDMJets_EFT_M-200 | | | | /TTbarDMJets_EFT_M-200_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring16MiniAODv1-PUSpring16_80X_mcRun2_asymptotic_2016_v3-v*/MINIAODSIM|
-| |MC_TTbarDMJets_EFT_M-50 | | | | /TTbarDMJets_EFT_M-50_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring16MiniAODv1-PUSpring16_80X_mcRun2_asymptotic_2016_v3-v*/MINIAODSIM|
-| |MC_TTbarDMJets_pseudoscalar_Mchi-10_Mphi-100 | | | | /TTbarDMJets_pseudoscalar_Mchi-10_Mphi-100_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring16MiniAODv1-PUSpring16_80X_mcRun2_asymptotic_2016_v3-v*/MINIAODSIM|
-| |MC_TTbarDMJets_pseudoscalar_Mchi-10_Mphi-10 | | | | /TTbarDMJets_pseudoscalar_Mchi-10_Mphi-10_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring16MiniAODv1-PUSpring16_80X_mcRun2_asymptotic_2016_v3-v*/MINIAODSIM|
-| |MC_TTbarDMJets_pseudoscalar_Mchi-10_Mphi-50 | | | | /TTbarDMJets_pseudoscalar_Mchi-10_Mphi-50_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring16MiniAODv1-PUSpring16_80X_mcRun2_asymptotic_2016_v3-v*/MINIAODSIM|
-| |MC_TTbarDMJets_pseudoscalar_Mchi-150_Mphi-1000 | | | | /TTbarDMJets_pseudoscalar_Mchi-150_Mphi-1000_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring16MiniAODv1-PUSpring16_80X_mcRun2_asymptotic_2016_v3-v*/MINIAODSIM|
-| |MC_TTbarDMJets_pseudoscalar_Mchi-150_Mphi-200 | | | | /TTbarDMJets_pseudoscalar_Mchi-150_Mphi-200_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring16MiniAODv1-PUSpring16_80X_mcRun2_asymptotic_2016_v3-v*/MINIAODSIM|
-| |MC_TTbarDMJets_pseudoscalar_Mchi-150_Mphi-500 | | | | /TTbarDMJets_pseudoscalar_Mchi-150_Mphi-500_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring16MiniAODv1-PUSpring16_80X_mcRun2_asymptotic_2016_v3-v*/MINIAODSIM|
-| |MC_TTbarDMJets_pseudoscalar_Mchi-1_Mphi-100 | | | | /TTbarDMJets_pseudoscalar_Mchi-1_Mphi-100_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring16MiniAODv1-PUSpring16_80X_mcRun2_asymptotic_2016_v3-v*/MINIAODSIM|
-| |MC_TTbarDMJets_pseudoscalar_Mchi-1_Mphi-10 | | | | /TTbarDMJets_pseudoscalar_Mchi-1_Mphi-10_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring16MiniAODv1-PUSpring16_80X_mcRun2_asymptotic_2016_v3-v*/MINIAODSIM|
-| |MC_TTbarDMJets_pseudoscalar_Mchi-1_Mphi-200 | | | | /TTbarDMJets_pseudoscalar_Mchi-1_Mphi-200_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring16MiniAODv1-PUSpring16_80X_mcRun2_asymptotic_2016_v3-v*/MINIAODSIM|
-| |MC_TTbarDMJets_pseudoscalar_Mchi-1_Mphi-20 | | | | /TTbarDMJets_pseudoscalar_Mchi-1_Mphi-20_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring16MiniAODv1-PUSpring16_80X_mcRun2_asymptotic_2016_v3-v*/MINIAODSIM|
-| |MC_TTbarDMJets_pseudoscalar_Mchi-1_Mphi-300 | | | | /TTbarDMJets_pseudoscalar_Mchi-1_Mphi-300_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring16MiniAODv1-PUSpring16_80X_mcRun2_asymptotic_2016_v3-v*/MINIAODSIM|
-| |MC_TTbarDMJets_pseudoscalar_Mchi-1_Mphi-500 | | | | /TTbarDMJets_pseudoscalar_Mchi-1_Mphi-500_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring16MiniAODv1-PUSpring16_80X_mcRun2_asymptotic_2016_v3-v*/MINIAODSIM|
-| |MC_TTbarDMJets_pseudoscalar_Mchi-1_Mphi-50 | | | | /TTbarDMJets_pseudoscalar_Mchi-1_Mphi-50_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring16MiniAODv1-PUSpring16_80X_mcRun2_asymptotic_2016_v3-v*/MINIAODSIM|
-| |MC_TTbarDMJets_scalar_Mchi-50_Mphi-50| | | | /TTbarDMJets_scalar_Mchi-50_Mphi-50_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring16MiniAODv1-PUSpring16_80X_mcRun2_asymptotic_2016_v3-v*/MINIAODSIM|
-|  | MC_RSGluon_M0500 |  | |  |  /RSGluonToTT_M-500_TuneCUETP8M1_13TeV-pythia8/RunIISpring16MiniAODv1-PUSpring16_80X_mcRun2_asymptotic_2016_v3-v*/MINIAODSIM  |
-|  | MC_RSGluon_M0750 |  |  |  |  /RSGluonToTT_M-750_TuneCUETP8M1_13TeV-pythia8/RunIISpring16MiniAODv1-PUSpring16_80X_mcRun2_asymptotic_2016_v3-v*/MINIAODSIM |
-|  | MC_RSGluon_M1000 |  |  |  | /RSGluonToTT_M-1000_TuneCUETP8M1_13TeV-pythia8/RunIISpring16MiniAODv1-PUSpring16_80X_mcRun2_asymptotic_2016_v3-v*/MINIAODSIM |
-|  | MC_RSGluon_M1250 |  | |  | /RSGluonToTT_M-1250_TuneCUETP8M1_13TeV-pythia8/RunIISpring16MiniAODv1-PUSpring16_80X_mcRun2_asymptotic_2016_v3-v*/MINIAODSIM |
-|  | MC_RSGluon_M1500 |  |  |  | /RSGluonToTT_M-1500_TuneCUETP8M1_13TeV-pythia8/RunIISpring16MiniAODv1-PUSpring16_80X_mcRun2_asymptotic_2016_v3-v*/MINIAODSIM |
-|  | MC_RSGluon_M2000 |  |  |  | /RSGluonToTT_M-2000_TuneCUETP8M1_13TeV-pythia8/RunIISpring16MiniAODv1-PUSpring16_80X_mcRun2_asymptotic_2016_v3-v*/MINIAODSIM |
-|  | MC_RSGluon_M2500 |  |  |  | /RSGluonToTT_M-2500_TuneCUETP8M1_13TeV-pythia8/RunIISpring16MiniAODv1-PUSpring16_80X_mcRun2_asymptotic_2016_v3-v*/MINIAODSIM |
-|  | MC_RSGluon_M3000 |  |  |  | /RSGluonToTT_M-3000_TuneCUETP8M1_13TeV-pythia8/RunIISpring16MiniAODv1-PUSpring16_80X_mcRun2_asymptotic_2016_v3-v*/MINIAODSIM |
-|  | MC_RSGluon_M3500 |  |  |  | /RSGluonToTT_M-3500_TuneCUETP8M1_13TeV-pythia8/RunIISpring16MiniAODv1-PUSpring16_80X_mcRun2_asymptotic_2016_v3-v*/MINIAODSIM |
-|  | MC_RSGluon_M4000 | | |  | /RSGluonToTT_M-4000_TuneCUETP8M1_13TeV-pythia8/RunIISpring16MiniAODv1-PUSpring16_80X_mcRun2_asymptotic_2016_v3-v*/MINIAODSIM |
-|  | MC_ZprimeToTT_01w_M0500 |  |  |  | /ZprimeToTT_M-500_W-5_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring16MiniAODv1-PUSpring16_80X_mcRun2_asymptotic_2016_v3-v*/MINIAODSIM  |
-|  | MC_ZprimeToTT_01w_M0750 |  |  |   | /ZprimeToTT_M-750_W-7p5_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring16MiniAODv1-PUSpring16_80X_mcRun2_asymptotic_2016_v3-v*/MINIAODSIM |
-|  | MC_ZprimeToTT_01w_M1000 |  |  |  | /ZprimeToTT_M-1000_W-10_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring16MiniAODv1-PUSpring16_80X_mcRun2_asymptotic_2016_v3-v*/MINIAODSIM  |
-|  | MC_ZprimeToTT_01w_M1250 |  |  |  |  /ZprimeToTT_M-1250_W-12p5_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring16MiniAODv1-PUSpring16_80X_mcRun2_asymptotic_2016_v3-v*/MINIAODSIM |
-|  | MC_ZprimeToTT_01w_M1500 |  |  |   |  /ZprimeToTT_M-1500_W-15_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring16MiniAODv1-PUSpring16_80X_mcRun2_asymptotic_2016_v3-v*/MINIAODSIM  |
-|  | MC_ZprimeToTT_01w_M2000 |  |  |  |  /ZprimeToTT_M-2000_W-20_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring16MiniAODv1-PUSpring16_80X_mcRun2_asymptotic_2016_v3-v*/MINIAODSIM  |
-|  | MC_ZprimeToTT_01w_M2500 |  |  |  |  /ZprimeToTT_M-2500_W-25_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring16MiniAODv1-PUSpring16_80X_mcRun2_asymptotic_2016_v3-v*/MINIAODSIM  |
-|  | MC_ZprimeToTT_01w_M3000 |  |  |  |  /ZprimeToTT_M-3000_W-30_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring16MiniAODv1-PUSpring16_80X_mcRun2_asymptotic_2016_v3-v*/MINIAODSIM |
-|  | MC_ZprimeToTT_01w_M3500 |  |  |  | /ZprimeToTT_M-3500_W-35_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring16MiniAODv1-PUSpring16_80X_mcRun2_asymptotic_2016_v3-v*/MINIAODSIM  |
-|  | MC_ZprimeToTT_01w_M4000 |  |  |  | /ZprimeToTT_M-4000_W-40_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring16MiniAODv1-PUSpring16_80X_mcRun2_asymptotic_2016_v3-v*/MINIAODSIM  |
-|  | MC_ZprimeToTT_10w_M0500 |  |  |  |  /ZprimeToTT_M-500_W-50_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring16MiniAODv1-PUSpring16_80X_mcRun2_asymptotic_2016_v3-v*/MINIAODSIM |
-|  | MC_ZprimeToTT_10w_M0750 |  |  |  |  /ZprimeToTT_M-750_W-75_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring16MiniAODv1-PUSpring16_80X_mcRun2_asymptotic_2016_v3-v*/MINIAODSIM |
-|  | MC_ZprimeToTT_10w_M1000 |  |  |  | /ZprimeToTT_M-1000_W-100_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring16MiniAODv1-PUSpring16_80X_mcRun2_asymptotic_2016_v3-v*/MINIAODSIM  |
-|  | MC_ZprimeToTT_10w_M1250 |  |  |  | /ZprimeToTT_M-1250_W-125_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring16MiniAODv1-PUSpring16_80X_mcRun2_asymptotic_2016_v3-v*/MINIAODSIM  |
-|  | MC_ZprimeToTT_10w_M1500 |  |  |  | /ZprimeToTT_M-1500_W-150_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring16MiniAODv1-PUSpring16_80X_mcRun2_asymptotic_2016_v3-v*/MINIAODSIM  |
-|  | MC_ZprimeToTT_10w_M2000 |  |  |  | /ZprimeToTT_M-2000_W-200_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring16MiniAODv1-PUSpring16_80X_mcRun2_asymptotic_2016_v3-v*/MINIAODSIM  |
-|  | MC_ZprimeToTT_10w_M2500 |  |  |  | /ZprimeToTT_M-2500_W-250_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring16MiniAODv1-PUSpring16_80X_mcRun2_asymptotic_2016_v3-v*/MINIAODSIM |
-|  | MC_ZprimeToTT_10w_M3000 |  |  |  | /ZprimeToTT_M-3000_W-300_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring16MiniAODv1-PUSpring16_80X_mcRun2_asymptotic_2016_v3-v*/MINIAODSIM |
-|  | MC_ZprimeToTT_10w_M3500 |  |  |  |  /ZprimeToTT_M-3500_W-350_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring16MiniAODv1-PUSpring16_80X_mcRun2_asymptotic_2016_v3-v*/MINIAODSIM |
-|  | MC_ZprimeToTT_10w_M4000 | |  |  | /ZprimeToTT_M-4000_W-400_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring16MiniAODv1-PUSpring16_80X_mcRun2_asymptotic_2016_v3-v*/MINIAODSIM |
-|  | MC_ZprimeToTT_30w_M1000 | | |  | /ZprimeToTT_M-1000_W-300_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring16MiniAODv1-PUSpring16_80X_mcRun2_asymptotic_2016_v3-v*/MINIAODSIM |
-|  | MC_ZprimeToTT_30w_M2000 | | |  | /ZprimeToTT_M-2000_W-600_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring16MiniAODv1-PUSpring16_80X_mcRun2_asymptotic_2016_v3-v*/MINIAODSIM |
-|  | MC_ZprimeToTT_30w_M3000 | | |  | /ZprimeToTT_M-3000_W-900_13TeV-madgraph/RunIISpring16MiniAODv1-PUSpring16_80X_mcRun2_asymptotic_2016_v3-v*/MINIAODSIM |
-|  | MC_ZprimeToTT_30w_M4000 | | |  | /ZprimeToTT_M-4000_W-1200_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring16MiniAODv1-PUSpring16_80X_mcRun2_asymptotic_2016_v3-v*/MINIAODSIM |
-| | MC_TTbarDMJets_pseudoscalar_Mchi-1_Mphi-1000_ext1.xml| | | |/TTbarDMJets_pseudoscalar_Mchi-1_Mphi-1000_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring16MiniAODv1-PUSpring16_80X_mcRun2_asymptotic_2016_v3_ext1-v*/MINIAODSIM|
-| |MC_TTbarDMJets_scalar_Mchi-10_Mphi-10_ext1.xml | | | |/TTbarDMJets_scalar_Mchi-10_Mphi-10_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring16MiniAODv1-PUSpring16_80X_mcRun2_asymptotic_2016_v3_ext1-v*/MINIAODSIM|
-| |MC_TTbarDMJets_scalar_Mchi-10_Mphi-15_ext1.xml | | | |/TTbarDMJets_scalar_Mchi-10_Mphi-15_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring16MiniAODv1-PUSpring16_80X_mcRun2_asymptotic_2016_v3_ext1-v*/MINIAODSIM|
-| | MC_TTbarDMJets_scalar_Mchi-1000_Mphi-10000_ext1.xml| | | |/TTbarDMJets_scalar_Mchi-1000_Mphi-10000_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring16MiniAODv1-PUSpring16_80X_mcRun2_asymptotic_2016_v3_ext1-v*/MINIAODSIM |
-| |MC_TTbarDMJets_scalar_Mchi-1000_Mphi-1000_ext1.xml | | | |/TTbarDMJets_scalar_Mchi-1000_Mphi-1000_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring16MiniAODv1-PUSpring16_80X_mcRun2_asymptotic_2016_v3_ext1-v*/MINIAODSIM |
-| | MC_TTbarDMJets_scalar_Mchi-10_Mphi-100_ext1.xml| | | |/TTbarDMJets_scalar_Mchi-10_Mphi-100_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring16MiniAODv1-PUSpring16_80X_mcRun2_asymptotic_2016_v3_ext1-v*/MINIAODSIM|
-| |MC_TTbarDMJets_scalar_Mchi-10_Mphi-50_ext1.xml | | | |/TTbarDMJets_scalar_Mchi-10_Mphi-50_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring16MiniAODv1-PUSpring16_80X_mcRun2_asymptotic_2016_v3_ext1-v*/MINIAODSIM |
-| |MC_TTbarDMJets_scalar_Mchi-150_Mphi-10ext1.xml | | | |/TTbarDMJets_scalar_Mchi-150_Mphi-10_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring16MiniAODv1-PUSpring16_80X_mcRun2_asymptotic_2016_v3_ext1-v*/MINIAODSIM |
-| |MC_TTbarDMJets_scalar_Mchi-1_Mphi-200_ext1.xml | | |254295 |/TTbarDMJets_scalar_Mchi-1_Mphi-200_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring16MiniAODv1-PUSpring16_80X_mcRun2_asymptotic_2016_v3_ext1-v*/MINIAODSIM |
-| |MC_TTbarDMJets_scalar_Mchi-1_Mphi-20_ext1.xml | | |251225 |/TTbarDMJets_scalar_Mchi-1_Mphi-20_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring16MiniAODv1-PUSpring16_80X_mcRun2_asymptotic_2016_v3_ext1-v*/MINIAODSIM |
-| |MC_TTbarDMJets_scalar_Mchi-1_Mphi-300_ext1.xml | | | 254030|/TTbarDMJets_scalar_Mchi-1_Mphi-300_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring16MiniAODv1-PUSpring16_80X_mcRun2_asymptotic_2016_v3_ext1-v*/MINIAODSIM|
-| |MC_TTbarDMJets_scalar_Mchi-1_Mphi-500_ext1.xml | | |250524 |/TTbarDMJets_scalar_Mchi-1_Mphi-500_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring16MiniAODv1-PUSpring16_80X_mcRun2_asymptotic_2016_v3_ext1-v*/MINIAODSIM |
-| |MC_TTbarDMJets_scalar_Mchi-1_Mphi-50_Text1.xml | | |253308 |/TTbarDMJets_scalar_Mchi-1_Mphi-50_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring16MiniAODv1-PUSpring16_80X_mcRun2_asymptotic_2016_v3_ext1-v*/MINIAODSIM |
-| |MC_TTbarDMJets_scalar_Mchi-1000_Mphi-10_ext1.xml | | | 435870|/TTbarDMJets_scalar_Mchi-1000_Mphi-10_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring16MiniAODv1-PUSpring16_80X_mcRun2_asymptotic_2016_v3_ext1-v*/MINIAODSIM |
-| |MC_TTbarDMJets_scalar_Mchi-10_Mphi-10000_ext1.xml | | | 442394|/TTbarDMJets_scalar_Mchi-10_Mphi-10000_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring16MiniAODv1-PUSpring16_80X_mcRun2_asymptotic_2016_v3_ext1-v*/MINIAODSIM |
-| |MC_TTbarDMJets_scalar_Mchi-150_Mphi-10000_ext1.xml | | |366184 |/TTbarDMJets_scalar_Mchi-150_Mphi-10000_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring16MiniAODv1-PUSpring16_80X_mcRun2_asymptotic_2016_v3_ext1-v*/MINIAODSIM |
-| |MC_TTbarDMJets_scalar_Mchi-150_Mphi-200_ext1.xml | | | 237784|/TTbarDMJets_scalar_Mchi-150_Mphi-200_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring16MiniAODv1-PUSpring16_80X_mcRun2_asymptotic_2016_v3_ext1-v*/MINIAODSIM |
-| |MC_TTbarDMJets_scalar_Mchi-150_Mphi-295_ext1.xml | | |383362 |/TTbarDMJets_scalar_Mchi-150_Mphi-295_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring16MiniAODv1-PUSpring16_80X_mcRun2_asymptotic_2016_v3_ext1-v*/MINIAODSIM |
-| |MC_TTbarDMJets_scalar_Mchi-1_Mphi-10000_ext1.xml | | |249959 |/TTbarDMJets_scalar_Mchi-1_Mphi-10000_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring16MiniAODv1-PUSpring16_80X_mcRun2_asymptotic_2016_v3_ext1-v*/MINIAODSIM |
-| |MC_TTbarDMJets_scalar_Mchi-1_Mphi-100_ext1.xml | | |257761 |/TTbarDMJets_scalar_Mchi-1_Mphi-100_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring16MiniAODv1-PUSpring16_80X_mcRun2_asymptotic_2016_v3_ext1-v*/MINIAODSIM |
-| |MC_TTbarDMJets_scalar_Mchi-1_Mphi-10_ext1.xml | | | 240379|/TTbarDMJets_scalar_Mchi-1_Mphi-10_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring16MiniAODv1-PUSpring16_80X_mcRun2_asymptotic_2016_v3_ext1-v*/MINIAODSIM |
-| |MC_TTbarDMJets_scalar_Mchi-500_Mphi-10000_ext1.xml | | |382104 |/TTbarDMJets_scalar_Mchi-500_Mphi-10000_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring16MiniAODv1-PUSpring16_80X_mcRun2_asymptotic_2016_v3_ext1-v*/MINIAODSIM |
-| |MC_TTbarDMJets_scalar_Mchi-500_Mphi-10_ext1.xml | | |242850 |/TTbarDMJets_scalar_Mchi-500_Mphi-10_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring16MiniAODv1-PUSpring16_80X_mcRun2_asymptotic_2016_v3_ext1-v*/MINIAODSIM |
-| |MC_TTbarDMJets_scalar_Mchi-500_Mphi-500_ext1.xml | | |253947 |/TTbarDMJets_scalar_Mchi-500_Mphi-500_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring16MiniAODv1-PUSpring16_80X_mcRun2_asymptotic_2016_v3_ext1-v*/MINIAODSIM|
-| |MC_TTbarDMJets_scalar_Mchi-50_Mphi-10000_ext1.xml | | | 495036|/TTbarDMJets_scalar_Mchi-50_Mphi-10000_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring16MiniAODv1-PUSpring16_80X_mcRun2_asymptotic_2016_v3_ext1-v*/MINIAODSIM|
-| |MC_TTbarDMJets_scalar_Mchi-50_Mphi-10_ext1.xml | | | 333199|/TTbarDMJets_scalar_Mchi-50_Mphi-10_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring16MiniAODv1-PUSpring16_80X_mcRun2_asymptotic_2016_v3_ext1-v*/MINIAODSIM |
-| | MC_TTbarDMJets_scalar_Mchi-50_Mphi-200_ext1.xml| | |251025 |/TTbarDMJets_scalar_Mchi-50_Mphi-200_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring16MiniAODv1-PUSpring16_80X_mcRun2_asymptotic_2016_v3_ext1-v*/MINIAODSIM|
-| | MC_TTbarDMJets_scalar_Mchi-50_Mphi-95_ext1.xml| | |242838 |/TTbarDMJets_scalar_Mchi-50_Mphi-95_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring16MiniAODv1-PUSpring16_80X_mcRun2_asymptotic_2016_v3_ext1-v*/MINIAODSIM |
-| |MC_TTbarDMJets_scalar_Mchi-50_Mphi-300_ext1.xml | | |252187 |/TTbarDMJets_scalar_Mchi-50_Mphi-300_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring16MiniAODv1-PUSpring16_80X_mcRun2_asymptotic_2016_v3_ext1-v*/MINIAODSIM |
-| |MC_TTbarDMJets_scalar_Mchi-50_Mphi-50_ext1.xml | | |245362 |/TTbarDMJets_scalar_Mchi-50_Mphi-50_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring16MiniAODv1-PUSpring16_80X_mcRun2_asymptotic_2016_v3_ext1-v*/MINIAODSIM |
-| |MC_TTbarDMJets_scalar_Mchi-500_Mphi-995_ext1.xml | | | 257082|/TTbarDMJets_scalar_Mchi-500_Mphi-995_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring16MiniAODv1-PUSpring16_80X_mcRun2_asymptotic_2016_v3_ext1-v*/MINIAODSIM|
-|| | | | |/TTbarDMJets_pseudoscalar_Mchi-10_Mphi-10000_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring16MiniAODv1-PUSpring16_80X_mcRun2_asymptotic_2016_v3_ext1-v*/MINIAODSIM|
-|| | | | |/TTbarDMJets_pseudoscalar_Mchi-10_Mphi-100_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring16MiniAODv1-PUSpring16_80X_mcRun2_asymptotic_2016_v3_ext1-v*/MINIAODSIM|
-|| | | | |/TTbarDMJets_pseudoscalar_Mchi-10_Mphi-10_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring16MiniAODv1-PUSpring16_80X_mcRun2_asymptotic_2016_v3_ext1-v*/MINIAODSIM|
-|| | | | |/TTbarDMJets_pseudoscalar_Mchi-10_Mphi-15_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring16MiniAODv1-PUSpring16_80X_mcRun2_asymptotic_2016_v3_ext1-v*/MINIAODSIM|
-|| | | | |/TTbarDMJets_pseudoscalar_Mchi-10_Mphi-50_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring16MiniAODv1-PUSpring16_80X_mcRun2_asymptotic_2016_v3_ext1-v*/MINIAODSIM|
-|| | | | |/TTbarDMJets_pseudoscalar_Mchi-150_Mphi-10000_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring16MiniAODv1-PUSpring16_80X_mcRun2_asymptotic_2016_v3_ext1-v*/MINIAODSIM|
-|| | | | |/TTbarDMJets_pseudoscalar_Mchi-150_Mphi-1000_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring16MiniAODv1-PUSpring16_80X_mcRun2_asymptotic_2016_v3_ext1-v*/MINIAODSIM|
-|| | | | |/TTbarDMJets_pseudoscalar_Mchi-150_Mphi-10_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring16MiniAODv1-PUSpring16_80X_mcRun2_asymptotic_2016_v3_ext1-v*/MINIAODSIM|
-|| | | | |/TTbarDMJets_pseudoscalar_Mchi-150_Mphi-200_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring16MiniAODv1-PUSpring16_80X_mcRun2_asymptotic_2016_v3_ext1-v*/MINIAODSIM|
-|| | | | |/TTbarDMJets_pseudoscalar_Mchi-150_Mphi-295_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring16MiniAODv1-PUSpring16_80X_mcRun2_asymptotic_2016_v3_ext1-v*/MINIAODSIM|
-|| | | | |/TTbarDMJets_pseudoscalar_Mchi-150_Mphi-500_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring16MiniAODv1-PUSpring16_80X_mcRun2_asymptotic_2016_v3_ext1-v*/MINIAODSIM|
-|| | | | |/TTbarDMJets_pseudoscalar_Mchi-1_Mphi-10000_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring16MiniAODv1-PUSpring16_80X_mcRun2_asymptotic_2016_v3_ext1-v*/MINIAODSIM|
-|| | | | |/TTbarDMJets_pseudoscalar_Mchi-1_Mphi-100_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring16MiniAODv1-PUSpring16_80X_mcRun2_asymptotic_2016_v3_ext1-v*/MINIAODSIM|
-|| | | | |/TTbarDMJets_pseudoscalar_Mchi-1_Mphi-10_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring16MiniAODv1-PUSpring16_80X_mcRun2_asymptotic_2016_v3_ext1-v*/MINIAODSIM|
-|| | | | |/TTbarDMJets_pseudoscalar_Mchi-1_Mphi-200_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring16MiniAODv1-PUSpring16_80X_mcRun2_asymptotic_2016_v3_ext1-v*/MINIAODSIM|
-|| | | | |/TTbarDMJets_pseudoscalar_Mchi-1_Mphi-300_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring16MiniAODv1-PUSpring16_80X_mcRun2_asymptotic_2016_v3_ext1-v*/MINIAODSIM|
-|| | | | |/TTbarDMJets_pseudoscalar_Mchi-1_Mphi-50_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring16MiniAODv1-PUSpring16_80X_mcRun2_asymptotic_2016_v3_ext1-v*/MINIAODSIM|
-|| | | | |/TTbarDMJets_pseudoscalar_Mchi-500_Mphi-10000_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring16MiniAODv1-PUSpring16_80X_mcRun2_asymptotic_2016_v3_ext1-v*/MINIAODSIM|
-|| | | | |/TTbarDMJets_pseudoscalar_Mchi-500_Mphi-10_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring16MiniAODv1-PUSpring16_80X_mcRun2_asymptotic_2016_v3_ext1-v*/MINIAODSIM|
-|| | | | |/TTbarDMJets_pseudoscalar_Mchi-1000_Mphi-10000_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring16MiniAODv1-PUSpring16_80X_mcRun2_asymptotic_2016_v3_ext1-v*/MINIAODSIM|
-|| | | | |/TTbarDMJets_pseudoscalar_Mchi-1000_Mphi-1000_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring16MiniAODv1-PUSpring16_80X_mcRun2_asymptotic_2016_v3_ext1-v*/MINIAODSIM|
-|| | | | |/TTbarDMJets_pseudoscalar_Mchi-1000_Mphi-10_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring16MiniAODv1-PUSpring16_80X_mcRun2_asymptotic_2016_v3_ext1-v*/MINIAODSIM|
-|| | | | |/TTbarDMJets_pseudoscalar_Mchi-500_Mphi-500_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring16MiniAODv1-PUSpring16_80X_mcRun2_asymptotic_2016_v3_ext1-v*/MINIAODSIM|
-|| | | | |/TTbarDMJets_pseudoscalar_Mchi-500_Mphi-995_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring16MiniAODv1-PUSpring16_80X_mcRun2_asymptotic_2016_v3_ext1-v*/MINIAODSIM|
-|| | | | |/TTbarDMJets_pseudoscalar_Mchi-50_Mphi-10000_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring16MiniAODv1-PUSpring16_80X_mcRun2_asymptotic_2016_v3_ext1-v*/MINIAODSIM|
-|| | | | |/TTbarDMJets_pseudoscalar_Mchi-50_Mphi-10_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring16MiniAODv1-PUSpring16_80X_mcRun2_asymptotic_2016_v3_ext1-v*/MINIAODSIM|
-|| | | | |/TTbarDMJets_pseudoscalar_Mchi-50_Mphi-200_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring16MiniAODv1-PUSpring16_80X_mcRun2_asymptotic_2016_v3_ext1-v*/MINIAODSIM|
-|| | | | |/TTbarDMJets_pseudoscalar_Mchi-50_Mphi-300_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring16MiniAODv1-PUSpring16_80X_mcRun2_asymptotic_2016_v3_ext1-v*/MINIAODSIM|
-|| | | | |/TTbarDMJets_pseudoscalar_Mchi-50_Mphi-50_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring16MiniAODv1-PUSpring16_80X_mcRun2_asymptotic_2016_v3_ext1-v*/MINIAODSIM|
-|| | | | |/TTbarDMJets_pseudoscalar_Mchi-50_Mphi-95_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring16MiniAODv1-PUSpring16_80X_mcRun2_asymptotic_2016_v3_ext1-v*/MINIAODSIM|
+|  | MC_RSGluon_M0500 |  | |  |  /RSGluonToTT_M-500_TuneCUETP8M1_13TeV-pythia8/RunIISpring16MiniAODv1-PUSpring16RAWAODSIM_80X_mcRun2_asymptotic_2016_v3*/MINIAODSIM  |
+|  | MC_RSGluon_M0750 |  |  |  |  /RSGluonToTT_M-750_TuneCUETP8M1_13TeV-pythia8/RunIISpring16MiniAODv1-PUSpring16RAWAODSIM_80X_mcRun2_asymptotic_2016_v3*/MINIAODSIM |
+|  | MC_RSGluon_M1000 |  |  |  | /RSGluonToTT_M-1000_TuneCUETP8M1_13TeV-pythia8/RunIISpring16MiniAODv1-PUSpring16RAWAODSIM_80X_mcRun2_asymptotic_2016_v3*/MINIAODSIM |
+|  | MC_RSGluon_M1250 |  | |  | /RSGluonToTT_M-1250_TuneCUETP8M1_13TeV-pythia8/RunIISpring16MiniAODv1-PUSpring16RAWAODSIM_80X_mcRun2_asymptotic_2016_v3*/MINIAODSIM |
+|  | MC_RSGluon_M1500 |  |  |  | /RSGluonToTT_M-1500_TuneCUETP8M1_13TeV-pythia8/RunIISpring16MiniAODv1-PUSpring16RAWAODSIM_80X_mcRun2_asymptotic_2016_v3*/MINIAODSIM |
+|  | MC_RSGluon_M2000 |  |  |  | /RSGluonToTT_M-2000_TuneCUETP8M1_13TeV-pythia8/RunIISpring16MiniAODv1-PUSpring16RAWAODSIM_80X_mcRun2_asymptotic_2016_v3*/MINIAODSIM |
+|  | MC_RSGluon_M2500 |  |  |  | /RSGluonToTT_M-2500_TuneCUETP8M1_13TeV-pythia8/RunIISpring16MiniAODv1-PUSpring16RAWAODSIM_80X_mcRun2_asymptotic_2016_v3*/MINIAODSIM |
+|  | MC_RSGluon_M3000 |  |  |  | /RSGluonToTT_M-3000_TuneCUETP8M1_13TeV-pythia8/RunIISpring16MiniAODv1-PUSpring16RAWAODSIM_80X_mcRun2_asymptotic_2016_v3*/MINIAODSIM |
+|  | MC_RSGluon_M3500 |  |  |  | /RSGluonToTT_M-3500_TuneCUETP8M1_13TeV-pythia8/RunIISpring16MiniAODv1-PUSpring16RAWAODSIM_80X_mcRun2_asymptotic_2016_v3*/MINIAODSIM |
+|  | MC_RSGluon_M4000 | | |  | /RSGluonToTT_M-4000_TuneCUETP8M1_13TeV-pythia8/RunIISpring16MiniAODv1-PUSpring16RAWAODSIM_80X_mcRun2_asymptotic_2016_v3*/MINIAODSIM |
+|  | MC_ZprimeToTT_01w_M0500 |  |  |  | /ZprimeToTT_M-500_W-5_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring16MiniAODv1-PUSpring16RAWAODSIM_80X_mcRun2_asymptotic_2016_v3*/MINIAODSIM  |
+|  | MC_ZprimeToTT_01w_M0750 |  |  |   | /ZprimeToTT_M-750_W-7p5_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring16MiniAODv1-PUSpring16RAWAODSIM_80X_mcRun2_asymptotic_2016_v3*/MINIAODSIM |
+|  | MC_ZprimeToTT_01w_M1000 |  |  |  | /ZprimeToTT_M-1000_W-10_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring16MiniAODv1-PUSpring16RAWAODSIM_80X_mcRun2_asymptotic_2016_v3*/MINIAODSIM  |
+|  | MC_ZprimeToTT_01w_M1250 |  |  |  |  /ZprimeToTT_M-1250_W-12p5_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring16MiniAODv1-PUSpring16RAWAODSIM_80X_mcRun2_asymptotic_2016_v3*/MINIAODSIM |
+|  | MC_ZprimeToTT_01w_M1500 |  |  |   |  /ZprimeToTT_M-1500_W-15_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring16MiniAODv1-PUSpring16RAWAODSIM_80X_mcRun2_asymptotic_2016_v3*/MINIAODSIM  |
+|  | MC_ZprimeToTT_01w_M2000 |  |  |  |  /ZprimeToTT_M-2000_W-20_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring16MiniAODv1-PUSpring16RAWAODSIM_80X_mcRun2_asymptotic_2016_v3*/MINIAODSIM  |
+|  | MC_ZprimeToTT_01w_M2500 |  |  |  |  /ZprimeToTT_M-2500_W-25_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring16MiniAODv1-PUSpring16RAWAODSIM_80X_mcRun2_asymptotic_2016_v3*/MINIAODSIM  |
+|  | MC_ZprimeToTT_01w_M3000 |  |  |  |  /ZprimeToTT_M-3000_W-30_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring16MiniAODv1-PUSpring16RAWAODSIM_80X_mcRun2_asymptotic_2016_v3*/MINIAODSIM |
+|  | MC_ZprimeToTT_01w_M3500 |  |  |  | /ZprimeToTT_M-3500_W-35_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring16MiniAODv1-PUSpring16RAWAODSIM_80X_mcRun2_asymptotic_2016_v3*/MINIAODSIM  |
+|  | MC_ZprimeToTT_01w_M4000 |  |  |  | /ZprimeToTT_M-4000_W-40_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring16MiniAODv1-PUSpring16RAWAODSIM_80X_mcRun2_asymptotic_2016_v3*/MINIAODSIM  |
+|  | MC_ZprimeToTT_10w_M0500 |  |  |  |  /ZprimeToTT_M-500_W-50_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring16MiniAODv1-PUSpring16RAWAODSIM_80X_mcRun2_asymptotic_2016_v3*/MINIAODSIM |
+|  | MC_ZprimeToTT_10w_M0750 |  |  |  |  /ZprimeToTT_M-750_W-75_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring16MiniAODv1-PUSpring16RAWAODSIM_80X_mcRun2_asymptotic_2016_v3*/MINIAODSIM |
+|  | MC_ZprimeToTT_10w_M1000 |  |  |  | /ZprimeToTT_M-1000_W-100_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring16MiniAODv1-PUSpring16RAWAODSIM_80X_mcRun2_asymptotic_2016_v3*/MINIAODSIM  |
+|  | MC_ZprimeToTT_10w_M1250 |  |  |  | /ZprimeToTT_M-1250_W-125_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring16MiniAODv1-PUSpring16RAWAODSIM_80X_mcRun2_asymptotic_2016_v3*/MINIAODSIM  |
+|  | MC_ZprimeToTT_10w_M1500 |  |  |  | /ZprimeToTT_M-1500_W-150_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring16MiniAODv1-PUSpring16RAWAODSIM_80X_mcRun2_asymptotic_2016_v3*/MINIAODSIM  |
+|  | MC_ZprimeToTT_10w_M2000 |  |  |  | /ZprimeToTT_M-2000_W-200_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring16MiniAODv1-PUSpring16RAWAODSIM_80X_mcRun2_asymptotic_2016_v3*/MINIAODSIM  |
+|  | MC_ZprimeToTT_10w_M2500 |  |  |  | /ZprimeToTT_M-2500_W-250_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring16MiniAODv1-PUSpring16RAWAODSIM_80X_mcRun2_asymptotic_2016_v3*/MINIAODSIM |
+|  | MC_ZprimeToTT_10w_M3000 |  |  |  | /ZprimeToTT_M-3000_W-300_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring16MiniAODv1-PUSpring16RAWAODSIM_80X_mcRun2_asymptotic_2016_v3*/MINIAODSIM |
+|  | MC_ZprimeToTT_10w_M3500 |  |  |  |  /ZprimeToTT_M-3500_W-350_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring16MiniAODv1-PUSpring16RAWAODSIM_80X_mcRun2_asymptotic_2016_v3*/MINIAODSIM |
+|  | MC_ZprimeToTT_10w_M4000 | |  |  | /ZprimeToTT_M-4000_W-400_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring16MiniAODv1-PUSpring16RAWAODSIM_80X_mcRun2_asymptotic_2016_v3*/MINIAODSIM |
+|  | MC_ZprimeToTT_30w_M1000 | | |  | /ZprimeToTT_M-1000_W-300_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring16MiniAODv1-PUSpring16RAWAODSIM_80X_mcRun2_asymptotic_2016_v3*/MINIAODSIM |
+|  | MC_ZprimeToTT_30w_M2000 | | |  | /ZprimeToTT_M-2000_W-600_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring16MiniAODv1-PUSpring16RAWAODSIM_80X_mcRun2_asymptotic_2016_v3*/MINIAODSIM |
+|  | MC_ZprimeToTT_30w_M3000 | | |  | /ZprimeToTT_M-3000_W-900_13TeV-madgraph/RunIISpring16MiniAODv1-PUSpring16RAWAODSIM_80X_mcRun2_asymptotic_2016_v3*/MINIAODSIM |
+|  | MC_ZprimeToTT_30w_M4000 | | |  | /ZprimeToTT_M-4000_W-1200_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring16MiniAODv1-PUSpring16RAWAODSIM_80X_mcRun2_asymptotic_2016_v3*/MINIAODSIM |
+| | MC_TTbarDMJets_pseudoscalar_Mchi-1_Mphi-1000| | | |/TTbarDMJets_pseudoscalar_Mchi-1_Mphi-1000_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring16MiniAODv1-PUSpring16RAWAODSIM_80X_mcRun2_asymptotic_2016_v3*/MINIAODSIM|
+| |MC_TTbarDMJets_scalar_Mchi-10_Mphi-10 | | | |/TTbarDMJets_scalar_Mchi-10_Mphi-10_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring16MiniAODv1-PUSpring16RAWAODSIM_80X_mcRun2_asymptotic_2016_v3*/MINIAODSIM|
+| |MC_TTbarDMJets_scalar_Mchi-10_Mphi-15 | | | |/TTbarDMJets_scalar_Mchi-10_Mphi-15_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring16MiniAODv1-PUSpring16RAWAODSIM_80X_mcRun2_asymptotic_2016_v3*/MINIAODSIM|
+| | MC_TTbarDMJets_scalar_Mchi-1000_Mphi-10000| | | |/TTbarDMJets_scalar_Mchi-1000_Mphi-10000_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring16MiniAODv1-PUSpring16RAWAODSIM_80X_mcRun2_asymptotic_2016_v3*/MINIAODSIM |
+| |MC_TTbarDMJets_scalar_Mchi-1000_Mphi-1000 | | | |/TTbarDMJets_scalar_Mchi-1000_Mphi-1000_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring16MiniAODv1-PUSpring16RAWAODSIM_80X_mcRun2_asymptotic_2016_v3*/MINIAODSIM |
+| | MC_TTbarDMJets_scalar_Mchi-10_Mphi-100| | | |/TTbarDMJets_scalar_Mchi-10_Mphi-100_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring16MiniAODv1-PUSpring16RAWAODSIM_80X_mcRun2_asymptotic_2016_v3*/MINIAODSIM|
+| |MC_TTbarDMJets_scalar_Mchi-10_Mphi-50 | | | |/TTbarDMJets_scalar_Mchi-10_Mphi-50_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring16MiniAODv1-PUSpring16RAWAODSIM_80X_mcRun2_asymptotic_2016_v3*/MINIAODSIM |
+| |MC_TTbarDMJets_scalar_Mchi-150_Mphi-10ext1.xml | | | |/TTbarDMJets_scalar_Mchi-150_Mphi-10_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring16MiniAODv1-PUSpring16RAWAODSIM_80X_mcRun2_asymptotic_2016_v3*/MINIAODSIM |
+| |MC_TTbarDMJets_scalar_Mchi-1_Mphi-200 | | |254295 |/TTbarDMJets_scalar_Mchi-1_Mphi-200_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring16MiniAODv1-PUSpring16RAWAODSIM_80X_mcRun2_asymptotic_2016_v3*/MINIAODSIM |
+| |MC_TTbarDMJets_scalar_Mchi-1_Mphi-20 | | |251225 |/TTbarDMJets_scalar_Mchi-1_Mphi-20_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring16MiniAODv1-PUSpring16RAWAODSIM_80X_mcRun2_asymptotic_2016_v3*/MINIAODSIM |
+| |MC_TTbarDMJets_scalar_Mchi-1_Mphi-300 | | | 254030|/TTbarDMJets_scalar_Mchi-1_Mphi-300_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring16MiniAODv1-PUSpring16RAWAODSIM_80X_mcRun2_asymptotic_2016_v3*/MINIAODSIM|
+| |MC_TTbarDMJets_scalar_Mchi-1_Mphi-500 | | |250524 |/TTbarDMJets_scalar_Mchi-1_Mphi-500_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring16MiniAODv1-PUSpring16RAWAODSIM_80X_mcRun2_asymptotic_2016_v3*/MINIAODSIM |
+| |MC_TTbarDMJets_scalar_Mchi-1_Mphi-50_Text1.xml | | |253308 |/TTbarDMJets_scalar_Mchi-1_Mphi-50_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring16MiniAODv1-PUSpring16RAWAODSIM_80X_mcRun2_asymptotic_2016_v3*/MINIAODSIM |
+| |MC_TTbarDMJets_scalar_Mchi-1000_Mphi-10 | | | 435870|/TTbarDMJets_scalar_Mchi-1000_Mphi-10_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring16MiniAODv1-PUSpring16RAWAODSIM_80X_mcRun2_asymptotic_2016_v3*/MINIAODSIM |
+| |MC_TTbarDMJets_scalar_Mchi-10_Mphi-10000 | | | 442394|/TTbarDMJets_scalar_Mchi-10_Mphi-10000_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring16MiniAODv1-PUSpring16RAWAODSIM_80X_mcRun2_asymptotic_2016_v3*/MINIAODSIM |
+| |MC_TTbarDMJets_scalar_Mchi-150_Mphi-10000 | | |366184 |/TTbarDMJets_scalar_Mchi-150_Mphi-10000_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring16MiniAODv1-PUSpring16RAWAODSIM_80X_mcRun2_asymptotic_2016_v3*/MINIAODSIM |
+| |MC_TTbarDMJets_scalar_Mchi-150_Mphi-200 | | | 237784|/TTbarDMJets_scalar_Mchi-150_Mphi-200_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring16MiniAODv1-PUSpring16RAWAODSIM_80X_mcRun2_asymptotic_2016_v3*/MINIAODSIM |
+| |MC_TTbarDMJets_scalar_Mchi-150_Mphi-295 | | |383362 |/TTbarDMJets_scalar_Mchi-150_Mphi-295_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring16MiniAODv1-PUSpring16RAWAODSIM_80X_mcRun2_asymptotic_2016_v3*/MINIAODSIM |
+| |MC_TTbarDMJets_scalar_Mchi-1_Mphi-10000 | | |249959 |/TTbarDMJets_scalar_Mchi-1_Mphi-10000_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring16MiniAODv1-PUSpring16RAWAODSIM_80X_mcRun2_asymptotic_2016_v3*/MINIAODSIM |
+| |MC_TTbarDMJets_scalar_Mchi-1_Mphi-100 | | |257761 |/TTbarDMJets_scalar_Mchi-1_Mphi-100_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring16MiniAODv1-PUSpring16RAWAODSIM_80X_mcRun2_asymptotic_2016_v3*/MINIAODSIM |
+| |MC_TTbarDMJets_scalar_Mchi-1_Mphi-10 | | | 240379|/TTbarDMJets_scalar_Mchi-1_Mphi-10_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring16MiniAODv1-PUSpring16RAWAODSIM_80X_mcRun2_asymptotic_2016_v3*/MINIAODSIM |
+| |MC_TTbarDMJets_scalar_Mchi-500_Mphi-10000 | | |382104 |/TTbarDMJets_scalar_Mchi-500_Mphi-10000_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring16MiniAODv1-PUSpring16RAWAODSIM_80X_mcRun2_asymptotic_2016_v3*/MINIAODSIM |
+| |MC_TTbarDMJets_scalar_Mchi-500_Mphi-10 | | |242850 |/TTbarDMJets_scalar_Mchi-500_Mphi-10_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring16MiniAODv1-PUSpring16RAWAODSIM_80X_mcRun2_asymptotic_2016_v3*/MINIAODSIM |
+| |MC_TTbarDMJets_scalar_Mchi-500_Mphi-500 | | |253947 |/TTbarDMJets_scalar_Mchi-500_Mphi-500_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring16MiniAODv1-PUSpring16RAWAODSIM_80X_mcRun2_asymptotic_2016_v3*/MINIAODSIM|
+| |MC_TTbarDMJets_scalar_Mchi-50_Mphi-10000 | | | 495036|/TTbarDMJets_scalar_Mchi-50_Mphi-10000_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring16MiniAODv1-PUSpring16RAWAODSIM_80X_mcRun2_asymptotic_2016_v3*/MINIAODSIM|
+| |MC_TTbarDMJets_scalar_Mchi-50_Mphi-10 | | | 333199|/TTbarDMJets_scalar_Mchi-50_Mphi-10_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring16MiniAODv1-PUSpring16RAWAODSIM_80X_mcRun2_asymptotic_2016_v3*/MINIAODSIM |
+| | MC_TTbarDMJets_scalar_Mchi-50_Mphi-200| | |251025 |/TTbarDMJets_scalar_Mchi-50_Mphi-200_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring16MiniAODv1-PUSpring16RAWAODSIM_80X_mcRun2_asymptotic_2016_v3*/MINIAODSIM|
+| | MC_TTbarDMJets_scalar_Mchi-50_Mphi-95| | |242838 |/TTbarDMJets_scalar_Mchi-50_Mphi-95_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring16MiniAODv1-PUSpring16RAWAODSIM_80X_mcRun2_asymptotic_2016_v3*/MINIAODSIM |
+| |MC_TTbarDMJets_scalar_Mchi-50_Mphi-300 | | |252187 |/TTbarDMJets_scalar_Mchi-50_Mphi-300_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring16MiniAODv1-PUSpring16RAWAODSIM_80X_mcRun2_asymptotic_2016_v3*/MINIAODSIM |
+| |MC_TTbarDMJets_scalar_Mchi-50_Mphi-50 | | |245362 |/TTbarDMJets_scalar_Mchi-50_Mphi-50_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring16MiniAODv1-PUSpring16RAWAODSIM_80X_mcRun2_asymptotic_2016_v3*/MINIAODSIM |
+| |MC_TTbarDMJets_scalar_Mchi-500_Mphi-995 | | | 257082|/TTbarDMJets_scalar_Mchi-500_Mphi-995_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring16MiniAODv1-PUSpring16RAWAODSIM_80X_mcRun2_asymptotic_2016_v3*/MINIAODSIM|
+|| | | | |/TTbarDMJets_pseudoscalar_Mchi-10_Mphi-10000_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring16MiniAODv1-PUSpring16RAWAODSIM_80X_mcRun2_asymptotic_2016_v3*/MINIAODSIM|
+|| | | | |/TTbarDMJets_pseudoscalar_Mchi-10_Mphi-100_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring16MiniAODv1-PUSpring16RAWAODSIM_80X_mcRun2_asymptotic_2016_v3*/MINIAODSIM|
+|| | | | |/TTbarDMJets_pseudoscalar_Mchi-10_Mphi-10_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring16MiniAODv1-PUSpring16RAWAODSIM_80X_mcRun2_asymptotic_2016_v3*/MINIAODSIM|
+|| | | | |/TTbarDMJets_pseudoscalar_Mchi-10_Mphi-15_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring16MiniAODv1-PUSpring16RAWAODSIM_80X_mcRun2_asymptotic_2016_v3*/MINIAODSIM|
+|| | | | |/TTbarDMJets_pseudoscalar_Mchi-10_Mphi-50_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring16MiniAODv1-PUSpring16RAWAODSIM_80X_mcRun2_asymptotic_2016_v3*/MINIAODSIM|
+|| | | | |/TTbarDMJets_pseudoscalar_Mchi-150_Mphi-10000_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring16MiniAODv1-PUSpring16RAWAODSIM_80X_mcRun2_asymptotic_2016_v3*/MINIAODSIM|
+|| | | | |/TTbarDMJets_pseudoscalar_Mchi-150_Mphi-1000_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring16MiniAODv1-PUSpring16RAWAODSIM_80X_mcRun2_asymptotic_2016_v3*/MINIAODSIM|
+|| | | | |/TTbarDMJets_pseudoscalar_Mchi-150_Mphi-10_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring16MiniAODv1-PUSpring16RAWAODSIM_80X_mcRun2_asymptotic_2016_v3*/MINIAODSIM|
+|| | | | |/TTbarDMJets_pseudoscalar_Mchi-150_Mphi-200_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring16MiniAODv1-PUSpring16RAWAODSIM_80X_mcRun2_asymptotic_2016_v3*/MINIAODSIM|
+|| | | | |/TTbarDMJets_pseudoscalar_Mchi-150_Mphi-295_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring16MiniAODv1-PUSpring16RAWAODSIM_80X_mcRun2_asymptotic_2016_v3*/MINIAODSIM|
+|| | | | |/TTbarDMJets_pseudoscalar_Mchi-150_Mphi-500_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring16MiniAODv1-PUSpring16RAWAODSIM_80X_mcRun2_asymptotic_2016_v3*/MINIAODSIM|
+|| | | | |/TTbarDMJets_pseudoscalar_Mchi-1_Mphi-10000_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring16MiniAODv1-PUSpring16RAWAODSIM_80X_mcRun2_asymptotic_2016_v3*/MINIAODSIM|
+|| | | | |/TTbarDMJets_pseudoscalar_Mchi-1_Mphi-100_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring16MiniAODv1-PUSpring16RAWAODSIM_80X_mcRun2_asymptotic_2016_v3*/MINIAODSIM|
+|| | | | |/TTbarDMJets_pseudoscalar_Mchi-1_Mphi-10_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring16MiniAODv1-PUSpring16RAWAODSIM_80X_mcRun2_asymptotic_2016_v3*/MINIAODSIM|
+|| | | | |/TTbarDMJets_pseudoscalar_Mchi-1_Mphi-200_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring16MiniAODv1-PUSpring16RAWAODSIM_80X_mcRun2_asymptotic_2016_v3*/MINIAODSIM|
+|| | | | |/TTbarDMJets_pseudoscalar_Mchi-1_Mphi-300_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring16MiniAODv1-PUSpring16RAWAODSIM_80X_mcRun2_asymptotic_2016_v3*/MINIAODSIM|
+|| | | | |/TTbarDMJets_pseudoscalar_Mchi-1_Mphi-50_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring16MiniAODv1-PUSpring16RAWAODSIM_80X_mcRun2_asymptotic_2016_v3*/MINIAODSIM|
+|| | | | |/TTbarDMJets_pseudoscalar_Mchi-500_Mphi-10000_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring16MiniAODv1-PUSpring16RAWAODSIM_80X_mcRun2_asymptotic_2016_v3*/MINIAODSIM|
+|| | | | |/TTbarDMJets_pseudoscalar_Mchi-500_Mphi-10_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring16MiniAODv1-PUSpring16RAWAODSIM_80X_mcRun2_asymptotic_2016_v3*/MINIAODSIM|
+|| | | | |/TTbarDMJets_pseudoscalar_Mchi-1000_Mphi-10000_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring16MiniAODv1-PUSpring16RAWAODSIM_80X_mcRun2_asymptotic_2016_v3*/MINIAODSIM|
+|| | | | |/TTbarDMJets_pseudoscalar_Mchi-1000_Mphi-1000_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring16MiniAODv1-PUSpring16RAWAODSIM_80X_mcRun2_asymptotic_2016_v3*/MINIAODSIM|
+|| | | | |/TTbarDMJets_pseudoscalar_Mchi-1000_Mphi-10_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring16MiniAODv1-PUSpring16RAWAODSIM_80X_mcRun2_asymptotic_2016_v3*/MINIAODSIM|
+|| | | | |/TTbarDMJets_pseudoscalar_Mchi-500_Mphi-500_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring16MiniAODv1-PUSpring16RAWAODSIM_80X_mcRun2_asymptotic_2016_v3*/MINIAODSIM|
+|| | | | |/TTbarDMJets_pseudoscalar_Mchi-500_Mphi-995_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring16MiniAODv1-PUSpring16RAWAODSIM_80X_mcRun2_asymptotic_2016_v3*/MINIAODSIM|
+|| | | | |/TTbarDMJets_pseudoscalar_Mchi-50_Mphi-10000_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring16MiniAODv1-PUSpring16RAWAODSIM_80X_mcRun2_asymptotic_2016_v3*/MINIAODSIM|
+|| | | | |/TTbarDMJets_pseudoscalar_Mchi-50_Mphi-10_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring16MiniAODv1-PUSpring16RAWAODSIM_80X_mcRun2_asymptotic_2016_v3*/MINIAODSIM|
+|| | | | |/TTbarDMJets_pseudoscalar_Mchi-50_Mphi-200_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring16MiniAODv1-PUSpring16RAWAODSIM_80X_mcRun2_asymptotic_2016_v3*/MINIAODSIM|
+|| | | | |/TTbarDMJets_pseudoscalar_Mchi-50_Mphi-300_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring16MiniAODv1-PUSpring16RAWAODSIM_80X_mcRun2_asymptotic_2016_v3*/MINIAODSIM|
+|| | | | |/TTbarDMJets_pseudoscalar_Mchi-50_Mphi-50_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring16MiniAODv1-PUSpring16RAWAODSIM_80X_mcRun2_asymptotic_2016_v3*/MINIAODSIM|
+|| | | | |/TTbarDMJets_pseudoscalar_Mchi-50_Mphi-95_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring16MiniAODv1-PUSpring16RAWAODSIM_80X_mcRun2_asymptotic_2016_v3*/MINIAODSIM|
+
 
 ** Background samples
 
