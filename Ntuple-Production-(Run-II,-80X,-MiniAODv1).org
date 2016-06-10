@@ -159,8 +159,8 @@ The production has to be based on the instructions given at [[https://github.com
 |  | MC_QCD_HT500to700 | 32100 |  |  | /QCD_HT500to700_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring16MiniAODv1-PUSpring16_80X_mcRun2_asymptotic_2016_v3-v*/MINIAODSIM |
 |  | MC_QCD_HT700to1000 | 6831 |  |   | /QCD_HT700to1000_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring16MiniAODv1-PUSpring16_80X_mcRun2_asymptotic_2016_v3-v*/MINIAODSIM |
 |  | MC_QCD_HT1000to1500 | 1207 |  |  | /QCD_HT1000to1500_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring16MiniAODv1-PUSpring16_80X_mcRun2_asymptotic_2016_v3*/MINIAODSIM |
-|  | MC_QCD_HT1500to2000 | 119.9 |  |  | /QCD_HT1500to2000_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring16MiniAODv1-PUSpring16_80X_mcRun2_asymptotic_2016_v3-v*/MINIAODSIM |
-| Anastasia | MC_QCD_HT2000toInf | 25.24 |  |   | /QCD_HT2000toInf_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring16MiniAODv1-PUSpring16_80X_mcRun2_asymptotic_2016_v3-v*/MINIAODSIM |
+|  | MC_QCD_HT1500to2000 | 119.9 |  |  | /QCD_HT1500to2000_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring16MiniAODv1-PUSpring16_80X_mcRun2_asymptotic_2016_v3-v1/MINIAODSIM |
+| Anastasia | MC_QCD_HT2000toInf | 25.24 |  |   | /QCD_HT2000toInf_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring16MiniAODv1-PUSpring16_80X_mcRun2_asymptotic_2016_v3-v1/MINIAODSIM |
 | Thomas | MC_WJets_LNu_HT100To200 | 1345 * 1.21 |  |  | /WJetsToLNu_HT-100To200_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring16MiniAODv1-PUSpring16_80X_mcRun2_asymptotic_2016_v3*/MINIAODSIM |
 | Thomas | MC_WJets_LNu_HT200To400 | 359.7 * 1.21 |  |  | /WJetsToLNu_HT-200To400_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring16MiniAODv1-PUSpring16_80X_mcRun2_asymptotic_2016_v3*/MINIAODSIM |
 | Thomas | MC_WJets_LNu_HT400To600 | 48.91 * 1.21 |  |  | /WJetsToLNu_HT-400To600_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring16MiniAODv1-PUSpring16_80X_mcRun2_asymptotic_2016_v3*/MINIAODSIM |
