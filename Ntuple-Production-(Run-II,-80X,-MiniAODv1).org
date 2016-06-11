@@ -46,9 +46,9 @@ The production has to be based on the instructions given at [[https://github.com
 | Anastasia | MC_ZprimeToTT_10w_M3000 |  |  | 171658 | /ZprimeToTT_M-3000_W-300_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring16MiniAODv1-PUSpring16RAWAODSIM_80X_mcRun2_asymptotic_2016_v3-v1/MINIAODSIM |
 | Anastasia | MC_ZprimeToTT_10w_M3500 |  |  | 98991 |  /ZprimeToTT_M-3500_W-350_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring16MiniAODv1-PUSpring16RAWAODSIM_80X_mcRun2_asymptotic_2016_v3-v1/MINIAODSIM |
 | Anastasia | MC_ZprimeToTT_10w_M4000 | |  |  | /ZprimeToTT_M-4000_W-400_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring16MiniAODv1-PUSpring16RAWAODSIM_80X_mcRun2_asymptotic_2016_v3-v1/MINIAODSIM |
-| Anastasia | MC_ZprimeToTT_30w_M1000 | | |  | /ZprimeToTT_M-1000_W-300_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring16MiniAODv1-PUSpring16RAWAODSIM_80X_mcRun2_asymptotic_2016_v3-v1/MINIAODSIM |
+| Anastasia | MC_ZprimeToTT_30w_M1000 | | | 79157 | /ZprimeToTT_M-1000_W-300_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring16MiniAODv1-PUSpring16RAWAODSIM_80X_mcRun2_asymptotic_2016_v3-v1/MINIAODSIM |
 | Anastasia | MC_ZprimeToTT_30w_M2000 | | |  | /ZprimeToTT_M-2000_W-600_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring16MiniAODv1-PUSpring16RAWAODSIM_80X_mcRun2_asymptotic_2016_v3-v1/MINIAODSIM |
-| Anastasia | MC_ZprimeToTT_30w_M3000 | | |  | /ZprimeToTT_M-3000_W-900_13TeV-madgraph/RunIISpring16MiniAODv1-PUSpring16RAWAODSIM_80X_mcRun2_asymptotic_2016_v3-v1/MINIAODSIM |
+| Anastasia | MC_ZprimeToTT_30w_M3000 | | | 89125 | /ZprimeToTT_M-3000_W-900_13TeV-madgraph/RunIISpring16MiniAODv1-PUSpring16RAWAODSIM_80X_mcRun2_asymptotic_2016_v3-v1/MINIAODSIM |
 | Anastasia | MC_ZprimeToTT_30w_M4000 | | |  | /ZprimeToTT_M-4000_W-1200_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring16MiniAODv1-PUSpring16RAWAODSIM_80X_mcRun2_asymptotic_2016_v3-v1/MINIAODSIM |
 | | MC_TTbarDMJets_pseudoscalar_Mchi-1_Mphi-1000| | | |/TTbarDMJets_pseudoscalar_Mchi-1_Mphi-1000_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring16MiniAODv1-PUSpring16RAWAODSIM_80X_mcRun2_asymptotic_2016_v3*/MINIAODSIM|
 | |MC_TTbarDMJets_scalar_Mchi-10_Mphi-10 | | | |/TTbarDMJets_scalar_Mchi-10_Mphi-10_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring16MiniAODv1-PUSpring16RAWAODSIM_80X_mcRun2_asymptotic_2016_v3*/MINIAODSIM|
