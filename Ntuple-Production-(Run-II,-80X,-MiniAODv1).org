@@ -9,7 +9,7 @@ The production has to be based on the instructions given at [[https://github.com
 |Sample name|Person|Short name|Lumi [pb^{-1}]|
 |-----------+------+----------+-------------|
 |/JetHT/Run2016B-PromptReco-v2/MINIAOD | | | |
-|/SingleElectron/Run2016B-PromptReco-v2/MINIAOD | Anastasia |  | |
+|/SingleElectron/Run2016B-PromptReco-v2/MINIAOD | Anastasia |  | SingleElectron_Run2016B |
 |/SingleMuon/Run2016B-PromptReco-v2/MINIAOD | Thomas | SingleMuon_Run2016B | |
 
 ** Signal samples
@@ -18,7 +18,7 @@ The production has to be based on the instructions given at [[https://github.com
 |-----------+------+----------+-------------+------------|
 | Anastasia  | MC_RSGluon_M-500 |  | | 100000 |  /RSGluonToTT_M-500_TuneCUETP8M1_13TeV-pythia8/RunIISpring16MiniAODv1-PUSpring16RAWAODSIM_80X_mcRun2_asymptotic_2016_v3-v1/MINIAODSIM  |
 | Anastasia | MC_RSGluon_M-750 |  |  | 100000 |  /RSGluonToTT_M-750_TuneCUETP8M1_13TeV-pythia8/RunIISpring16MiniAODv1-PUSpring16RAWAODSIM_80X_mcRun2_asymptotic_2016_v3-v1/MINIAODSIM |
-| Anastasia | MC_RSGluon_M-1000 |  |  |  | /RSGluonToTT_M-1000_TuneCUETP8M1_13TeV-pythia8/RunIISpring16MiniAODv1-PUSpring16RAWAODSIM_80X_mcRun2_asymptotic_2016_v3-v1/MINIAODSIM |
+| Anastasia | MC_RSGluon_M-1000 |  |  | 100000 | /RSGluonToTT_M-1000_TuneCUETP8M1_13TeV-pythia8/RunIISpring16MiniAODv1-PUSpring16RAWAODSIM_80X_mcRun2_asymptotic_2016_v3-v1/MINIAODSIM |
 | Anastasia  | MC_RSGluon_M-1250 |  | | 100000 | /RSGluonToTT_M-1250_TuneCUETP8M1_13TeV-pythia8/RunIISpring16MiniAODv1-PUSpring16RAWAODSIM_80X_mcRun2_asymptotic_2016_v3-v1/MINIAODSIM |
 | Anastasia | MC_RSGluon_M-1500 |  |  | 94175 | /RSGluonToTT_M-1500_TuneCUETP8M1_13TeV-pythia8/RunIISpring16MiniAODv1-PUSpring16RAWAODSIM_80X_mcRun2_asymptotic_2016_v3-v1/MINIAODSIM |
 | Anastasia | MC_RSGluon_M-2000 |  |  | 100000 | /RSGluonToTT_M-2000_TuneCUETP8M1_13TeV-pythia8/RunIISpring16MiniAODv1-PUSpring16RAWAODSIM_80X_mcRun2_asymptotic_2016_v3-v1/MINIAODSIM |
