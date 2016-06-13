@@ -16,16 +16,16 @@ The production has to be based on the instructions given at [[https://github.com
 
 |Person|Short name|Cross section [pb]| Lumi weight [pb^{-1}]| Events Weighted|Sample name|
 |-----------+------+----------+-------------+------------|
-| Anastasia  | MC_RSGluon_M-500 |  | | 100000 |  /RSGluonToTT_M-500_TuneCUETP8M1_13TeV-pythia8/RunIISpring16MiniAODv1-PUSpring16RAWAODSIM_80X_mcRun2_asymptotic_2016_v3-v1/MINIAODSIM  |
-| Anastasia | MC_RSGluon_M-750 |  |  | 100000 |  /RSGluonToTT_M-750_TuneCUETP8M1_13TeV-pythia8/RunIISpring16MiniAODv1-PUSpring16RAWAODSIM_80X_mcRun2_asymptotic_2016_v3-v1/MINIAODSIM |
-| Anastasia | MC_RSGluon_M-1000 |  |  | 100000 | /RSGluonToTT_M-1000_TuneCUETP8M1_13TeV-pythia8/RunIISpring16MiniAODv1-PUSpring16RAWAODSIM_80X_mcRun2_asymptotic_2016_v3-v1/MINIAODSIM |
-| Anastasia  | MC_RSGluon_M-1250 |  | | 100000 | /RSGluonToTT_M-1250_TuneCUETP8M1_13TeV-pythia8/RunIISpring16MiniAODv1-PUSpring16RAWAODSIM_80X_mcRun2_asymptotic_2016_v3-v1/MINIAODSIM |
-| Anastasia | MC_RSGluon_M-1500 |  |  | 94175 | /RSGluonToTT_M-1500_TuneCUETP8M1_13TeV-pythia8/RunIISpring16MiniAODv1-PUSpring16RAWAODSIM_80X_mcRun2_asymptotic_2016_v3-v1/MINIAODSIM |
-| Anastasia | MC_RSGluon_M-2000 |  |  | 100000 | /RSGluonToTT_M-2000_TuneCUETP8M1_13TeV-pythia8/RunIISpring16MiniAODv1-PUSpring16RAWAODSIM_80X_mcRun2_asymptotic_2016_v3-v1/MINIAODSIM |
-| Anastasia | MC_RSGluon_M-2500 |  |  | 96464 | /RSGluonToTT_M-2500_TuneCUETP8M1_13TeV-pythia8/RunIISpring16MiniAODv1-PUSpring16RAWAODSIM_80X_mcRun2_asymptotic_2016_v3-v1/MINIAODSIM |
-| Anastasia | MC_RSGluon_M-3000 |  |  | 99755 | /RSGluonToTT_M-3000_TuneCUETP8M1_13TeV-pythia8/RunIISpring16MiniAODv1-PUSpring16RAWAODSIM_80X_mcRun2_asymptotic_2016_v3-v1/MINIAODSIM |
-|   | MC_RSGluon_M3500 |  |  | set INVALID | /RSGluonToTT_M-3500_TuneCUETP8M1_13TeV-pythia8/RunIISpring16MiniAODv1-PUSpring16RAWAODSIM_80X_mcRun2_asymptotic_2016_v3-v1/MINIAODSIM |
-| Anastasia | MC_RSGluon_M-4000 | | | 99136 | /RSGluonToTT_M-4000_TuneCUETP8M1_13TeV-pythia8/RunIISpring16MiniAODv1-PUSpring16RAWAODSIM_80X_mcRun2_asymptotic_2016_v3-v1/MINIAODSIM |
+| Anastasia  | MC_RSGluonToTT_M-500 |  | | 100000 |  /RSGluonToTT_M-500_TuneCUETP8M1_13TeV-pythia8/RunIISpring16MiniAODv1-PUSpring16RAWAODSIM_80X_mcRun2_asymptotic_2016_v3-v1/MINIAODSIM  |
+| Anastasia | MC_RSGluonToTT_M-750 |  |  | 100000 |  /RSGluonToTT_M-750_TuneCUETP8M1_13TeV-pythia8/RunIISpring16MiniAODv1-PUSpring16RAWAODSIM_80X_mcRun2_asymptotic_2016_v3-v1/MINIAODSIM |
+| Anastasia | MC_RSGluonToTT_M-1000 |  |  | 100000 | /RSGluonToTT_M-1000_TuneCUETP8M1_13TeV-pythia8/RunIISpring16MiniAODv1-PUSpring16RAWAODSIM_80X_mcRun2_asymptotic_2016_v3-v1/MINIAODSIM |
+| Anastasia  | MC_RSGluonToTT_M-1250 |  | | 100000 | /RSGluonToTT_M-1250_TuneCUETP8M1_13TeV-pythia8/RunIISpring16MiniAODv1-PUSpring16RAWAODSIM_80X_mcRun2_asymptotic_2016_v3-v1/MINIAODSIM |
+| Anastasia | MC_RSGluonToTT_M-1500 |  |  | 94175 | /RSGluonToTT_M-1500_TuneCUETP8M1_13TeV-pythia8/RunIISpring16MiniAODv1-PUSpring16RAWAODSIM_80X_mcRun2_asymptotic_2016_v3-v1/MINIAODSIM |
+| Anastasia | MC_RSGluonToTT_M-2000 |  |  | 100000 | /RSGluonToTT_M-2000_TuneCUETP8M1_13TeV-pythia8/RunIISpring16MiniAODv1-PUSpring16RAWAODSIM_80X_mcRun2_asymptotic_2016_v3-v1/MINIAODSIM |
+| Anastasia | MC_RSGluonToTT_M-2500 |  |  | 96464 | /RSGluonToTT_M-2500_TuneCUETP8M1_13TeV-pythia8/RunIISpring16MiniAODv1-PUSpring16RAWAODSIM_80X_mcRun2_asymptotic_2016_v3-v1/MINIAODSIM |
+| Anastasia | MC_RSGluonToTT_M-3000 |  |  | 99755 | /RSGluonToTT_M-3000_TuneCUETP8M1_13TeV-pythia8/RunIISpring16MiniAODv1-PUSpring16RAWAODSIM_80X_mcRun2_asymptotic_2016_v3-v1/MINIAODSIM |
+|   | MC_RSGluonToTT_M3500 |  |  | set INVALID | /RSGluonToTT_M-3500_TuneCUETP8M1_13TeV-pythia8/RunIISpring16MiniAODv1-PUSpring16RAWAODSIM_80X_mcRun2_asymptotic_2016_v3-v1/MINIAODSIM |
+| Anastasia | MC_RSGluonToTT_M-4000 | | | 99136 | /RSGluonToTT_M-4000_TuneCUETP8M1_13TeV-pythia8/RunIISpring16MiniAODv1-PUSpring16RAWAODSIM_80X_mcRun2_asymptotic_2016_v3-v1/MINIAODSIM |
 | Anastasia | MC_ZprimeToTT_01w_M0500 |  |  | 101258 | /ZprimeToTT_M-500_W-5_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring16MiniAODv1-PUSpring16RAWAODSIM_80X_mcRun2_asymptotic_2016_v3-v1/MINIAODSIM  |
 | Anastasia | MC_ZprimeToTT_01w_M0750 |  |  |  91349 | /ZprimeToTT_M-750_W-7p5_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring16MiniAODv1-PUSpring16RAWAODSIM_80X_mcRun2_asymptotic_2016_v3-v1/MINIAODSIM |
 | Anastasia | MC_ZprimeToTT_01w_M1000 |  |  | 103785 | /ZprimeToTT_M-1000_W-10_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring16MiniAODv1-PUSpring16RAWAODSIM_80X_mcRun2_asymptotic_2016_v3-v1/MINIAODSIM  |
