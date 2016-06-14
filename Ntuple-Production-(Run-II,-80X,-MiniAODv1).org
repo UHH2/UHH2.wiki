@@ -117,10 +117,10 @@ The production has to be based on the instructions given at [[https://github.com
 
 |Person|Short name|Cross section [pb]| Lumi weight [pb^{-1}]| Events Weighted|Sample name|
 |-----------+------+----------+-------------+------------|
-|  | MC_ST_t-channel_4f_leptonDecays |70.69|  |   | /ST_t-channel_4f_leptonDecays_13TeV-amcatnlo-pythia8_TuneCUETP8M1/RunIISpring16MiniAODv1-PUSpring16_80X_mcRun2_asymptotic_2016_v3-v*/MINIAODSIM |
+| Daniel | MC_ST_t-channel_4f_leptonDecays |70.69|  |   | /ST_t-channel_4f_leptonDecays_13TeV-amcatnlo-pythia8_TuneCUETP8M1/RunIISpring16MiniAODv1-PUSpring16_80X_mcRun2_asymptotic_2016_v3-v*/MINIAODSIM |
 | Marc | MC_STpos_tW_inc | 35.6 |  | 998400 | /ST_tW_top_5f_inclusiveDecays_13TeV-powheg-pythia8_TuneCUETP8M1/RunIISpring16MiniAODv1-PUSpring16_80X_mcRun2_asymptotic_2016_v3*/MINIAODSIM |
 | Marc | MC_STneg_tW_inc | 35.6 |  | 967600 | /ST_tW_antitop_5f_inclusiveDecays_13TeV-powheg-pythia8_TuneCUETP8M1/RunIISpring16MiniAODv1-PUSpring16_80X_mcRun2_asymptotic_2016_v3*/MINIAODSIM |
-|  | MC_ST_s-channel_4f_leptonDecays | 3.36 |  |  | /ST_s-channel_4f_leptonDecays_13TeV-amcatnlo-pythia8_TuneCUETP8M1/RunIISpring16MiniAODv1-PUSpring16_80X_mcRun2_asymptotic_2016_v3-v*/MINIAODSIM |
+| Daniel | MC_ST_s-channel_4f_leptonDecays | 3.36 |  |  | /ST_s-channel_4f_leptonDecays_13TeV-amcatnlo-pythia8_TuneCUETP8M1/RunIISpring16MiniAODv1-PUSpring16_80X_mcRun2_asymptotic_2016_v3-v*/MINIAODSIM |
 | Thomas | MC_TTbar |831.76| 40113.6 | 33364899 | /TT_TuneCUETP8M1_13TeV-powheg-pythia8/RunIISpring16MiniAODv1-PUSpring16_80X_mcRun2_asymptotic_2016_v3_ext3*/MINIAODSIM |
 |  | MC_TT_Mtt0700to1000      | 76.605 |          |  | /TT_Mtt-700to1000_TuneCUETP8M1_13TeV-powheg-pythia8/RunIISpring16MiniAODv1-PUSpring16_80X_mcRun2_asymptotic_2016_v3*/MINIAODSIM |
 |  | MC_TT_Mtt1000toINFT | 20.578 |          |  | /TT_Mtt-1000toInf_TuneCUETP8M1_13TeV-powheg-pythia8/RunIISpring16MiniAODv1-PUSpring16_80X_mcRun2_asymptotic_2016_v3*/MINIAODSIM |
