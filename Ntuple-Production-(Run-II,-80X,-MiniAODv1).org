@@ -180,4 +180,4 @@ The production has to be based on the instructions given at [[https://github.com
 | Anastasia | MC_GJets_HT-400To600 | 274.4 | 9214.34 | 2528414 | /GJets_HT-400To600_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring16MiniAODv1-PUSpring16_80X_mcRun2_asymptotic_2016_v3-v1/MINIAODSIM |
 | Anastasia | MC_GJets_HT-600ToInf | 93.46 | 26313.4 | 2459255 | /GJets_HT-600ToInf_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/RunIISpring16MiniAODv1-PUSpring16_80X_mcRun2_asymptotic_2016_v3-v1/MINIAODSIM |
 | Anastasia | MC_QCD_Pt-15to7000_Flat_pythia8_PUFlat |  N/A | N/A |  | /QCD_Pt-15to7000_TuneCUETP8M1_Flat_13TeV_pythia8/RunIISpring16MiniAODv1-PUFlat0to50_magnetOn_80X_mcRun2_asymptotic_2016_v3-v1/MINIAODSIM |
-| Anastasia | |  N/A | N/A |  |  |
+| Anastasia | MC_QCD_Pt-15to7000_Flat_herwigpp_PUSpring16 |  N/A | N/A |  | /QCD_Pt-15to7000_TuneCUETHS1_Flat_13TeV_herwigpp/RunIISpring16MiniAODv1-PUSpring16_80X_mcRun2_asymptotic_2016_v3-v1/MINIAODSIM |
