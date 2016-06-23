@@ -122,7 +122,8 @@ The production has to be based on the instructions given at [[https://github.com
 | Marc | MC_STneg_tW_inc | 35.6 | 27179.8 | 967600 | /ST_tW_antitop_5f_inclusiveDecays_13TeV-powheg-pythia8_TuneCUETP8M1/RunIISpring16MiniAODv1-PUSpring16_80X_mcRun2_asymptotic_2016_v3*/MINIAODSIM |
 | Daniel | MC_ST_s-channel_4f_leptonDecays | 3.36 | 1.00318e+06 | 3370668.41375 | /ST_s-channel_4f_leptonDecays_13TeV-amcatnlo-pythia8_TuneCUETP8M1/RunIISpring16MiniAODv1-PUSpring16_80X_mcRun2_asymptotic_2016_v3-v*/MINIAODSIM |
 | Thomas | MC_TTbar |831.76| 40113.6 | 33364899 | /TT_TuneCUETP8M1_13TeV-powheg-pythia8/RunIISpring16MiniAODv1-PUSpring16_80X_mcRun2_asymptotic_2016_v3_ext3*/MINIAODSIM |
-| Thomas | MC_TTbar_ext |831.76|  |  | /TT_TuneCUETP8M1_13TeV-powheg-pythia8/RunIISpring16MiniAODv1-PUSpring16_80X_mcRun2_asymptotic_2016_v3_ext4*/MINIAODSIM |
+| Thomas | MC_TTbar_ext |831.76| 219323.8 (only ext) | 182424800 | /TT_TuneCUETP8M1_13TeV-powheg-pythia8/RunIISpring16MiniAODv1-PUSpring16_80X_mcRun2_asymptotic_2016_v3_ext4*/MINIAODSIM |
+|        |              |      | 259437.5 (MC_TTbar+MC_TTbar_ext) | |
 |  | MC_TT_Mtt0700to1000      | 76.605 |          |  | /TT_Mtt-700to1000_TuneCUETP8M1_13TeV-powheg-pythia8/RunIISpring16MiniAODv1-PUSpring16_80X_mcRun2_asymptotic_2016_v3*/MINIAODSIM |
 | Doug | MC_TT_Mtt1000toInf | 20.578 | 1125910.2 | 23168980.0 | /TT_Mtt-1000toInf_TuneCUETP8M1_13TeV-powheg-pythia8/RunIISpring16MiniAODv1-PUSpring16_80X_mcRun2_asymptotic_2016_v3_ext2-v1/MINIAODSIM |
 | Doug | MC_TTbarScaleUp | 831.76 | 11856.9 | 9862076.0 | /TT_TuneCUETP8M1_13TeV-powheg-scaleup-pythia8/RunIISpring16MiniAODv1-PUSpring16_80X_mcRun2_asymptotic_2016_v3-v1/MINIAODSIM |
