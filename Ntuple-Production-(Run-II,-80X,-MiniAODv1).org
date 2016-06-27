@@ -10,7 +10,7 @@ The production has to be based on the instructions given at [[https://github.com
 |-----------+------+----------+-------------|
 |/JetHT/Run2016B-PromptReco-v2/MINIAOD | Anastasia | | 3990.0 |
 |/SingleElectron/Run2016B-PromptReco-v2/MINIAOD | Anastasia | DATA_SingleElectron_Run2016B | 2070.0 (NB: top-up to 3990.0 under way, 23.06.2016)|
-|/SingleMuon/Run2016B-PromptReco-v2/MINIAOD | Thomas | SingleMuon_Run2016B | |
+|/SingleMuon/Run2016B-PromptReco-v2/MINIAOD | Thomas | SingleMuon_Run2016B | (NB: top-up to 3990.0 under way, 26.06.2016)|
 
 ** Signal samples
 
