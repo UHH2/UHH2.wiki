@@ -13,7 +13,9 @@ The production has to be based on the instructions given at [[https://github.com
 |/SingleElectron/Run2016B-PromptReco-v2/MINIAOD | Anastasia | DATA_SingleElectron_Run2016B | B+C+D = 12900 |
 |/SingleElectron/Run2016C-PromptReco-v2/MINIAOD | Anastasia | DATA_SingleElectron_Run2016C | |
 |/SingleElectron/Run2016D-PromptReco-v2/MINIAOD | Anastasia | DATA_SingleElectron_Run2016D | |
-|/SingleMuon/Run2016B-PromptReco-v2/MINIAOD | Thomas | SingleMuon_Run2016B | 3990.0 |
+|/SingleMuon/Run2016B-PromptReco-v2/MINIAOD | Thomas | DATA_SingleMuon | B+C+D = 12900 |
+|/SingleMuon/Run2016C-PromptReco-v2/MINIAOD | Thomas | DATA_SingleMuon |  |
+|/SingleMuon/Run2016D-PromptReco-v2/MINIAOD | Thomas | DATA_SingleMuon |  |
 
 ** Signal samples
 
