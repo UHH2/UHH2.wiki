@@ -9,6 +9,9 @@ The production has to be based on the instructions given at [[https://github.com
 |Sample name|Person|Short name|Lumi [pb^{-1}]|
 |-----------+------+----------+-------------|
 |/JetHT/Run2016B-PromptReco-v2/MINIAOD | Anastasia | DATA_JetHT_Run2016B | 3990.0 |
+|/JetHT/Run2016B-PromptReco-v2/MINIAOD | Arne | DATA_JetHT_Run2016B_NewMETCollection | B+C+D = 12900 |
+|/JetHT/Run2016C-PromptReco-v2/MINIAOD | Arne | DATA_JetHT_Run2016C_NewMETCollection|  |
+|/JetHT/Run2016D-PromptReco-v2/MINIAOD | Arne | DATA_JetHT_Run2016D_NewMETCollection |  |
 |/SingleElectron/Run2016B-PromptReco-v2/MINIAOD | Anastasia | DATA_SingleElectron_Run2016B | 3990.0|
 |/SingleElectron/Run2016B-PromptReco-v2/MINIAOD | Anastasia | DATA_SingleElectron_Run2016B | B+C+D = 12900 |
 |/SingleElectron/Run2016C-PromptReco-v2/MINIAOD | Anastasia | DATA_SingleElectron_Run2016C | |
