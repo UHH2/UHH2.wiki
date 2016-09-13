@@ -9,9 +9,13 @@ The production has to be based on the instructions given at [[https://github.com
 |Sample name|Person|Short name|Lumi [pb^{-1}]|
 |-----------+------+----------+-------------|
 |/JetHT/Run2016B-PromptReco-v2/MINIAOD | Anastasia | DATA_JetHT_Run2016B | 3990.0 |
-|/JetHT/Run2016B-PromptReco-v2/MINIAOD | Arne | DATA_JetHT_Run2016B_NewMETCollection | B+C+D = 12900 |
-|/JetHT/Run2016C-PromptReco-v2/MINIAOD | Arne | DATA_JetHT_Run2016C_NewMETCollection|  |
-|/JetHT/Run2016D-PromptReco-v2/MINIAOD | Arne | DATA_JetHT_Run2016D_NewMETCollection |  |
+|/JetHT/Run2016B-PromptReco-v2/MINIAOD | Arne | DATA_JetHT_Run2016B_NewMETCollection | 5800  |
+|/JetHT/Run2016C-PromptReco-v2/MINIAOD | Arne | DATA_JetHT_Run2016C_NewMETCollection| 2600 |
+|/JetHT/Run2016D-PromptReco-v2/MINIAOD | Arne | DATA_JetHT_Run2016D_NewMETCollection | 4300 (B+C+D = 12900)|
+|/JetHT/Run2016E-PromptReco-v2/MINIAOD | Anastasia | DATA_JetHT_Run2016E | 4100 |
+|/JetHT/Run2016E-29Jul2016-v1/MINIAOD  | Anastasia | DATA_JetHT_Run2016E_29Jul |  |
+|/JetHT/Run2016F-PromptReco-v1/MINIAOD | Anastasia | DATA_JetHT_Run2016F | 3200 |
+|/JetHT/Run2016G-PromptReco-v1/MINIAOD | Anastasia | DATA_JetHT_Run2016G | 1800 |
 |/SingleElectron/Run2016B-PromptReco-v2/MINIAOD | Anastasia | DATA_SingleElectron_Run2016B | 3990.0|
 |/SingleElectron/Run2016B-PromptReco-v2/MINIAOD | Anastasia | DATA_SingleElectron_Run2016B | B+C+D = 12900 |
 |/SingleElectron/Run2016C-PromptReco-v2/MINIAOD | Anastasia | DATA_SingleElectron_Run2016C | |
