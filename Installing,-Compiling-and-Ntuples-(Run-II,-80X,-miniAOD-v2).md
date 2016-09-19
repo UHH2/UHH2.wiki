@@ -1,3 +1,14 @@
+# List of Ntuples
+
+Please sign up in the table:
+
+https://docs.google.com/spreadsheets/d/1U1wALjqXxqZJSw-muj_zvvZSaZ2_B3CMmIID6IT1iD4/edit#gid=0
+
+if you are processing a Run II sample. Enter the full sample name from DAS into the field "Sample name". If you have processed a sample, you should upload an =xml= file to =UHH2/common/datasets/RunII_80X_v1= with a list of files belonging to this dataset. Please choose a meaningful name for the =xml= file and enter it in the table ("Short name"). Cross sections for most of these processes can be found in [[https://twiki.cern.ch/twiki/bin/viewauth/CMS/SummaryTable1G25ns][SM]] and [[https://twiki.cern.ch/twiki/bin/viewauth/CMS/B2GMonteCarlo][B2G Signal]].
+
+**** For MC the nickname has to to start with "MC_" otherwise the ntuplewriter thinks its data and no GenParticles are stored 
+
+
 # Installation
 
 Installing requires two steps: Installing SFrame and installing UHH2. It is assumed that a CMS environment is available on the machine.
