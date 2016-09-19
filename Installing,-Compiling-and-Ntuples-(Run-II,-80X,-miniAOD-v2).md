@@ -34,7 +34,7 @@ cd CMSSW_8_0_20/src
 cmsenv
 git cms-init
 git cms-merge-topic gkasieczka:test-httv2-8014
-git cms-merge-topic ikrav:egm_id_80X-v1
+git cms-merge-topic ikrav:egm_id_80X_v1
 scram b -j 10
 git clone -b RunII_80X_v2 https://github.com/UHH2/UHH2.git
 ```
