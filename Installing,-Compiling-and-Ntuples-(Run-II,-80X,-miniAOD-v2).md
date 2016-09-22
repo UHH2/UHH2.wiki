@@ -5,6 +5,10 @@ Please sign up in the table:
 https://docs.google.com/spreadsheets/d/1U1wALjqXxqZJSw-muj_zvvZSaZ2_B3CMmIID6IT1iD4/edit#gid=0
 
 if you are processing a sample. 
+ntuplewriter.py settings: 
+Default at the moment: data = true !!!
+reHLT is not found correctly by crab. If using crab check sample and set it to true.
+
 
 
 # Installation
