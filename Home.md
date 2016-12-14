@@ -18,6 +18,10 @@ In the menu on the right you can find wiki pages for installation/compiling and 
 
 `RunII_80X_v1`: based on MiniAODv1 in CMSSW_80X
 
+`RunII_80X_v2`: based on MiniAODv2 in CMSSW_80X
+
+`RunII_80X_v3`: based on MiniAODv2, Moriond17 re-reco, in CMSSW_80X
+
 To get a first overview of the structure of `UHH2`, read [[Code Overview|Code Overview]]. This page also explains how to start a new analysis. Some more specific documentation is on the [[Event Class|Event Class]] and the [[Metadata|Metadata]] pages.
 
 See the [[Running|Running]] page for a step-by-step introduction how to actually run over data; it will use the example code.
