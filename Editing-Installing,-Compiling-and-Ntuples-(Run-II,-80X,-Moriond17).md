@@ -2,7 +2,7 @@
 
 Please sign up in the table:
 
-https://docs.google.com/spreadsheets/d/1U1wALjqXxqZJSw-muj_zvvZSaZ2_B3CMmIID6IT1iD4/edit#gid=0
+https://docs.google.com/spreadsheets/d/1SdhNI6314kPB1WFUnbTRFdrfuuaw7IYEzAsT-vrzvfE
 
 if you are processing a sample. 
 ntuplewriter.py settings: 
