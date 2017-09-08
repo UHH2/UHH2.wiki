@@ -6,12 +6,6 @@ https://docs.google.com/spreadsheets/d/139j4Z-gC0PXYdq8X7eTdAScuNBwR99K-N_KovDuu
 
 if you are processing a sample. 
 
-ntuplewriter.py settings: 
-Default at the moment: data = true !!!
-reHLT is not found correctly by crab. If using crab check sample and set it to true.
-
-
-
 # Installation
 
 Installing requires two steps: Installing SFrame and installing UHH2. It is assumed that a CMS environment is available on the machine.
