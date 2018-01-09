@@ -23,7 +23,7 @@ Alternatively, execute all the steps given in the `install.sh` script one after 
 
 ## 2. Compiling
 
-Before compiling, make sure to set up CMSSW (via `cmsenv`) and SFrame (via `cd SFrame;source setup.sh`), if not already done before. Now you can compile the core SFrame package (with the same ROOT version as used in CMSSW). Go to the `SFrame` installation directory and type `make`.
+Before compiling, make sure to set up CMSSW (do `cmsenv` in `CMSSW_9_4_*/src`) and SFrame (do `source setup.sh` in the `SFrame` directory), if not already done before. Now you can compile the core SFrame package (with the same ROOT version as used in CMSSW). Go to the `SFrame` installation directory and type `make`.
 
 **NB:** each time you log back in, you need to run **both** `cmsenv` **and** `source setup.sh`.
 
