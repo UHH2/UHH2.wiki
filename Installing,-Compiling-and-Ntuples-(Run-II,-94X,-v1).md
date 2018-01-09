@@ -2,21 +2,11 @@
 
 # Installation
 
-Installing requires two steps: Installing SFrame and installing UHH2. It is assumed that a CMS environment is available on the machine.
+Installing requires installing SFrame and installing UHH2. This is now done via one script. It is assumed that a CMS environment is available on the machine.
 
-## 1. Install SFrame
+## 1. Install SFrame & UHH2
 
-First, install SFrame. To start with a clean setup, it is recommended to install a new version of SFrame via
-
-```
-git clone https://github.com/UHH2/SFrame.git
-```
-
-Do not compile SFrame yet - CMSSW must be setup first (to build SFrame against the right ROOT version). Compilation will be done in a latter step.
-
-## 2. Install `UHH2`
-
-To setup CMSSW and install `UHH2`, download the installation script from GitHub and execute it:
+To setup SFrame, CMSSW, and `UHH2`, download the installation script from GitHub and execute it:
 
 ```
 wget https://raw.githubusercontent.com/UHH2/UHH2/RunII_94X_v1/scripts/install.sh
@@ -31,7 +21,7 @@ and try again.
 
 Alternatively, execute all the steps given in the `install.sh` script one after the other. Sometimes, the compilation with `cmsRun` fails. In this case, start a new installation in a clean shell.
 
-## 3. Compiling
+## 2. Compiling
 
 Before compiling, make sure to set up CMSSW (via `cmsenv`) and SFrame (via `cd SFrame;source setup.sh`), if not already done before. Now you can compile the core SFrame package (with the same ROOT version as used in CMSSW). Go to the `SFrame` installation directory and type `make`.
 
