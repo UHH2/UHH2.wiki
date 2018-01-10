@@ -25,7 +25,7 @@ Alternatively, execute all the steps given in the `install.sh` script one after 
 
 Before compiling, make sure to set up CMSSW (do `cmsenv` in `CMSSW_9_4_*/src`) and SFrame (do `source setup.sh` in the `SFrame` directory), if not already done before. 
 
-**NB:** each time you log back in, you need to run **both** `cmsenv` **and** `source setup.sh`.
+**NB:** each time you log back in, you need to run **both** `cmsenv` **and** `source setup.sh`. NB if you got SFrame prior to 10th Jan 2018, you will have to do the latter inside the `SFrame` directory.
 
 ### Compile SFrame
 
