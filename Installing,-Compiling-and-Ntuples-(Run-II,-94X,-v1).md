@@ -4,11 +4,11 @@ https://docs.google.com/spreadsheets/d/17drvaGFJdsErpC_qCF3A0_WSY-umtUlgOtOx9VvV
 
 # Installation
 
-Installing requires installing SFrame and installing UHH2. This is now done via one script. It is assumed that a CMS environment is available on the machine.
+Installing requires installing FastJet, SFrame, and UHH2. This is now done via one script. It is assumed that a CMS environment is available on the machine.
 
-## 1. Install SFrame & UHH2
+## 1. Install FastJet, SFrame & UHH2
 
-To setup SFrame, CMSSW, and `UHH2`, download the installation script from GitHub and execute it:
+Download the installation script from GitHub and execute it:
 
 ```
 wget https://raw.githubusercontent.com/UHH2/UHH2/RunII_94X_v1/scripts/install.sh
@@ -28,6 +28,8 @@ Alternatively, execute all the steps given in the `install.sh` script one after 
 Before compiling, make sure to set up CMSSW (do `cmsenv` in `CMSSW_9_4_*/src`) and SFrame (do `source setup.sh` in the `SFrame` directory), if not already done before. 
 
 **NB:** each time you log back in, you need to run **both** `cmsenv` **and** `source setup.sh`. NB if you got SFrame prior to 10th Jan 2018, you will have to do the latter inside the `SFrame` directory.
+
+NB2: FastJet should have already been compiled when `install.sh` was run.
 
 ### Compile SFrame
 
