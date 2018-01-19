@@ -1,0 +1,50 @@
+# How to create & use pileup weights
+
+## Context
+
+MC events are generated with a certain "true" pileup distribution (pileup = overlapping pp collisions). This may be uniform over some range, or 0, or one value. In a given simulated event however, the number of pileup will not necessarily be **exactly** that value (except for the case of 0PU). Instead, this original number (known as the _**number of true interactions**_) is used as the mean of a Poisson distribution, and a random number is drawn according to that distribution, and this number will be the number of PU in _that_ specific event (known as just **nPU** or similar). If you plotted that value for lots of MC events, it will look like a Poisson distribution (if the # true interactions was one value).
+
+(In CMSSW, this is stored in MiniAOD in a PileupSummaryInfo object: http://cmsdoxygen.web.cern.ch/cmsdoxygen/CMSSW_9_4_1/doc/html/d3/d93/classPileUpSummaryInfo_1_1PileUpSummaryInfo.html)
+
+Now, the MC is generated with a reasonable idea of the pileup, but when we take data we instead get a different distribution depending on beam conditions, instantaneous luminosity, etc. Since analyses can be dependent on pileup, if an analyst wants to compare data & MC, they should "reweight" their MC events such that the pileup matches that in data.
+
+Thus, an analysis needs:
+
+1) histograms of data & MC pileup distributions
+2) some way of using them to reweight events in the analysis
+
+These will now be covered. Note that step 1 is not necessary for every analyst - typically with new data one person creates it and commits it to the repo for everyone else to use.
+
+### Creating the input histograms
+
+The data and MC histograms are created separately.
+
+#### Data histogram
+
+TODO
+
+#### MC histogram
+
+For MC, since we used the `--calcMode true` in the data, we must therefore compare to the number of **true** interactions in the MC (not the reconstructed).
+The `MCPileupReweight` module (see below) expects the MC histogram to have a certain name and be in a certain directory.
+To make all of this easier, the `EventHists` module produces exactly this histogram.
+
+Therefore, the user should run over MC once with just this module. The output file will assumed to be called `MyMCPileupHistogram.root`.
+
+### Using the input histograms in your analysis
+
+The `MCPileupReweight` module does all the reweighting for you.
+When including it, you should also include the following in your XMl config:
+
+```xml
+<Item Name="pileup_directory_data" Value=/path/to/MyDataPileupHistogram.root />
+<Item Name="pileup_directory" Value=/path/to/MyMCPileupHistogram.root />
+```
+
+Then, in your main analysis `process()` method, remember to call the `process()` method of your `MCPileupReweight` object. This will automatically multiple the event weight by the pileup weight, and also store the pileup weight in the output tree for later inspection.
+
+**Note** if you are using a `CommonModules` object then pileup reweighting is by default **on** for MC events. So don't do it twice! To turn it off, use the `CommonModules::disable_mcpileupreweight()` method.
+
+## Useful links
+
+https://twiki.cern.ch/twiki/bin/view/CMS/PileupJSONFileforData
