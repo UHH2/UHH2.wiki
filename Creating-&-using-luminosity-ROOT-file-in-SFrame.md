@@ -42,6 +42,8 @@ if (event.isRealData) {
 }
 ```
 
+**Note** if you are using a `CommonModules` object then lumi reweighting is by default **on** for MC events. So don't do it twice! To turn it off, use the `CommonModules::disable_mclumiweight()` method.
+
 # Useful links
 
 * Physics validation (announcement of JSONs) https://hypernews.cern.ch/HyperNews/CMS/get/physics-validation.html
