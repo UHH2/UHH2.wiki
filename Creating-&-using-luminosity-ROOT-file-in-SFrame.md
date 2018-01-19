@@ -42,7 +42,7 @@ if (event.isRealData) {
 }
 ```
 
-**Note** if you are using a `CommonModules` object then lumi reweighting is by default **on** for MC events. So don't do it twice! To turn it off, use the `CommonModules::disable_mclumiweight()` method.
+**Note** if you are using a `CommonModules` object then lumi selection is **by default on** for data events. So no need to do it twice! To turn it off, use the `CommonModules::disable_lumisel()` method.
 
 # Useful links
 
