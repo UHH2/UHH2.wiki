@@ -43,7 +43,9 @@ When including it, you should also include the following in your XMl config:
 
 Then, in your main analysis `process()` method, remember to call the `process()` method of your `MCPileupReweight` object. This will automatically multiple the event weight by the pileup weight, and also store the pileup weight in the output tree for later inspection.
 
-**Note** if you are using a `CommonModules` object then pileup reweighting is by default **on** for MC events. So don't do it twice! To turn it off, use the `CommonModules::disable_mcpileupreweight()` method.
+Then you can just use `event.weight` when filling histograms, etc as per usual.
+
+**Important** if you are using a `CommonModules` object then pileup reweighting is **by default on** for MC events. So don't do it twice! To turn it off, use the `CommonModules::disable_mcpileupreweight()` method.
 
 ## Useful links
 
