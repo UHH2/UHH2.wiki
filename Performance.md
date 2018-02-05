@@ -1,5 +1,16 @@
 # Performance
 
+## fastjet & fastjet-contrib dependence
+
+Note that CMSSW 8_0_X and 9_4_X are based on fastjet 3.1.0 and fastjet-contrib 1.026.
+
+HOTVR works with fastjet 3.1.0, but has a **significant** speedup with fastjet 3.2.1. e.g. for ttbar MC 1.21 s/evt (v3.1.0) vs 0.30 s/evt (v3.2.1).
+However, due to an API change in `fastjet::JetDefinition`, CMSSW packages that create an instance of that class must be checked out & recompiled (RecoBTag/SecondaryVertex, RecoJets/JetAlgorithms, RecoJets/JetProducers, PhysicsTools/JetMCAlgos).
+
+The ECF modules have a **significant** speedup with fastjet-contrib 1.032 e.g. 0.159 s/evt (1.026) vs 0.016 s/evt (v1.032).
+
+For comparison, the total event time for MC is then ~ 2.5s with the above changes (was ~4s before). For data the event time is ~ 1.8s with changes (was ~ 3s before).
+
 ## Event sizes
 
  * plain miniAOD: 40-60kB/event, depending on sample and pileup scenario
