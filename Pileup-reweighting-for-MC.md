@@ -21,7 +21,18 @@ The data and MC histograms are created separately.
 
 #### Data histogram
 
-TODO
+Do:
+
+```
+pileupCalc.py -i MyAnalysisJSON.txt --inputLumiJSON PileupJSON.txt --calcMode true --minBiasXsec 69200 --maxPileupBin 100 --numPileupBins 100  MyDataPileupHistogram.root
+```
+
+where:
+
+- `MyAnalysisJSON.txt` is the Lumi JSON (e.g. Golden JSON)
+- `PileupJSON.txt` is the pileup JSON (as announced on Physics Validation HyperNews), e.g. ``/afs/cern.ch/cms/CAF/CMSCOMM/COMM_DQM/certification/Collisions17/13TeV/PileUp/pileup_latest.txt`
+- 69200 is the total inelastic cross-section in ub (use 69400 for 2012, should check this)
+- You should set the binning to match the MC histogram.
 
 #### MC histogram
 
