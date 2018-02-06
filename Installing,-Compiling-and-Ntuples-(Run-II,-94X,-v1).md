@@ -86,6 +86,6 @@ pileupCalc.py \
 MyDataPileupHistogram_EOY2017ReReco.root
 ```
 
-Pileup MC hist (`common/data/MyMCPileupHistogram_2017_WinterMC.root`) from https://github.com/cms-sw/cmssw/blob/master/SimGeneral/MixingModule/python/mix_probFunction_25ns_PoissonOOTPU_cfi.py
+Pileup MC hist (`common/data/MyMCPileupHistogram_2017_WinterMC.root`) from https://github.com/cms-sw/cmssw/blob/master/SimGeneral/MixingModule/python/mix_2017_25ns_WinterMC_PUScenarioV1_PoissonOOTPU_cfi.py
 
 
