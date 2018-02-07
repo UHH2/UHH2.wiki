@@ -38,7 +38,15 @@ where:
 
 For MC, since we used the `--calcMode true` in the data, we must therefore compare to the number of **true** interactions in the MC (not the reconstructed).
 The `MCPileupReweight` module (see below) expects the MC histogram to have a certain name and be in a certain directory.
-To make all of this easier, the `EventHists` module produces exactly this histogram.
+There are 2 ways to generate the MC distribution.
+
+1) Use `scripts/makeMCPileupHist.py` in conjunction with the official PU mixing python config
+
+e.g. SimGeneral.MixingModule.mix_2017_25ns_WinterMC_PUScenarioV1_PoissonOOTPU_cfi
+
+2) Use `examples/MakePileupHistMC.xml` to make the necessary hist from your sample.
+
+This is necessary in 94X MC, as the distribution may have spikes at 0 or other values, and a glutton of vertices at 75-100.
 
 Therefore, the user should run over MC once with just this module. The output file will assumed to be called `MyMCPileupHistogram.root`.
 
