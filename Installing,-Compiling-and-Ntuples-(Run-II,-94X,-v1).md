@@ -86,6 +86,6 @@ pileupCalc.py \
 MyDataPileupHistogram_EOY2017ReReco.root
 ```
 
-Pileup MC hist (`common/data/MyMCPileupHistogram_2017_WinterMC.root`) from https://github.com/cms-sw/cmssw/blob/master/SimGeneral/MixingModule/python/mix_2017_25ns_WinterMC_PUScenarioV1_PoissonOOTPU_cfi.py
+The "proper" MC pileup hist is hist (`common/data/MyMCPileupHistogram_2017_WinterMC.root`) from https://github.com/cms-sw/cmssw/blob/master/SimGeneral/MixingModule/python/mix_2017_25ns_WinterMC_PUScenarioV1_PoissonOOTPU_cfi.py
 
-
+**IMPORTANT:** due to issues when the MC was generated, the number of true interactions may actually be different from this and have peaks at 0, <0, or some specific value. Therefore you should create a MC pileup hist for each sample.
