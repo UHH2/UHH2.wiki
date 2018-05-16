@@ -1,8 +1,6 @@
 # List of Ntuples
 
-Please sign up in the table:
-
-https://docs.google.com/spreadsheets/d/1SdhNI6314kPB1WFUnbTRFdrfuuaw7IYEzAsT-vrzvfE
+The list of Ntuples is currently put together. If the first version is available, a link is put here where you can sign up for production.
 
 if you are processing a sample. 
 ntuplewriter.py settings: 
