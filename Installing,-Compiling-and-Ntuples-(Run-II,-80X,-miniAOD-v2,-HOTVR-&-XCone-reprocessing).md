@@ -1,8 +1,12 @@
 # List of Ntuples
 
-The list of Ntuples is currently put together. If the first version is available, a link is put here where you can sign up for production.
+Please sign up in the table:
 
-if you are processing a sample. 
+https://docs.google.com/spreadsheets/d/1f_3-lPmxO6T-fu0MZr-CoiWz5YwsAsU1UGCVeNs7gaI/edit#gid=2063034921
+
+The list is color coded (red, yellow, green, teal) from "very urgent" (red) to "needed at some point" (teal). Please sign up for samples in the red/yellow category first. The samples that are not colored are currently not requested but may be useful at some point.
+ 
+If you are processing a sample.
 ntuplewriter.py settings: 
 Default at the moment: data = true !!!
 reHLT is not found correctly by crab. If using crab check sample and set it to true.
