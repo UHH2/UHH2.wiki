@@ -46,6 +46,7 @@ if (event.isRealData) {
 
 # Useful links
 
+* Lumi POG TWiki: https://twiki.cern.ch/twiki/bin/view/CMS/TWikiLUM
 * Physics validation (announcement of JSONs) https://hypernews.cern.ch/HyperNews/CMS/get/physics-validation.html
 * Data certification: https://hypernews.cern.ch/HyperNews/CMS/get/offline-dqm.html
 * Lumi hypernews: https://hypernews.cern.ch/HyperNews/CMS/get/luminosity.html
