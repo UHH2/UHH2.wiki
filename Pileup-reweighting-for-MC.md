@@ -44,7 +44,7 @@ There are 2 ways to generate the MC distribution.
 
 e.g. SimGeneral.MixingModule.mix_2017_25ns_WinterMC_PUScenarioV1_PoissonOOTPU_cfi
 
-2) Use `examples/MakePileupHistMC.xml` to make the necessary hist from your sample.
+2) Use `examples/config/MakePileupHistMC.xml` to make the necessary hist from your sample.
 
 This is necessary in 94X MC, as the distribution may have spikes at 0 or other values, and a glutton of vertices at 75-100.
 
