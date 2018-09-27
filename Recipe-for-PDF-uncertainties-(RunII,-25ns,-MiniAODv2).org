@@ -71,6 +71,10 @@ Some PDF sets, e.g. PDF4LHC, come with 2 forms of the uncertainties: Hessian, an
 
 This difference is important when calculating the final uncertainty from all the uncertainty variations (see Section 6.2 of the PDF4LHC recommendations for LHC Run II paper below). The main difference is that MC variation has to be divided by =sqrt(N - 1)= where N is the number of variation sets (e.g. 100).
 
+Hessian: Compute uncertainty on observable from each hessian variation and add in quadrature
+
+MC Replicas: Make a distribution of the observable under the (eg 100) MC replicas and either take the RMS as the uncertainty or propagate the full distribution for non-gaussian cases
+
 ** Note on =PDFWeights= class
 
 UHH2 has a =PDFWeights= class that, instead of using the stored weights in MINIAOD, directly calls LHAPDF using the parton momentum fractions. This may be useful when trying to use a PDF set not stored in MINIAOD, or for validating the weights.
