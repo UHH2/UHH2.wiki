@@ -24,8 +24,9 @@ To access the header, in which a list of systematic weights is stored, one has t
 
 ** More information
 
-More info is given in this presentation by Josh Bendavid (Slides 10 to 16): https://indico.cern.ch/event/459797/contribution/2/attachments/1181555/1710844/mcaod-Nov4-2015.pdf
+More info is given in this presentation by Josh Bendavid (Slides 10 to 16): 
 
+https://indico.cern.ch/event/459797/contributions/1961581/attachments/1181555/1800214/mcaod-Feb15-2016.pdf
 
 
 |Short sample name| First entry| Last entry| Weight for normalization|
@@ -60,3 +61,23 @@ for (unsigned i=0; i < 100; ++i) {
     my_hist.Fill(my_value, event.weight * sys_weights[i+MY_FIRST_INDEX]/orig_weight);
 }
 #+END_EXAMPLE
+
+** Note on Hessian vs MC sets
+
+Some PDF sets, e.g. PDF4LHC, come with 2 forms of the uncertainties: Hessian, and Monte Carlo. The name of the PDF set is only somewhat helpful in denoting this: if it has =_mc= in it (e.g. =PDF4LHC15_nlo_mc_pdfas=) it uses MC uncertainties, otherwise it uses Hessian uncertainties.
+
+This difference is important when calculating the final uncertainty from all the uncertainty variations (see Section 6.2 of the PDF4LHC recommendations for LHC Run II paper below). The main difference is that MC variation has to be divided by =sqrt(N - 1)= where N is the number of variation sets (e.g. 100).
+
+** Note on =PDFWeights= class
+
+UHH2 has a =PDFWeights= class that, instead of using the stored weights in MINIAOD, directly calls LHAPDF using the parton momentum fractions. This may be useful when trying to use a PDF set not stored in MINIAOD, or for validating the weights.
+
+** Helpful links
+
+- [[https://twiki.cern.ch/twiki/bin/viewauth/CMS/LHEReaderCMSSW][LHEReaderCMSSW]]
+- [[https://twiki.cern.ch/twiki/bin/viewauth/CMS/PDFatCMS][PDFatCMS]]
+- [[https://twiki.cern.ch/twiki/bin/viewauth/CMS/TopSystematics#PDF_uncertainties][TopSystematics#PDF_uncertainties]]
+
+PDF4LHC recommendations:
+- [[http://www.hep.ucl.ac.uk/pdf4lhc/PDF4LHC_practical_guide.pdf][PDF4LHC practical guide]]
+- [[https://arxiv.org/abs/1510.03865][PDF4LHC recommendations for LHC Run II]]
