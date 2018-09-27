@@ -1,6 +1,10 @@
+In RunII, the different PDF sets and their uncertainty variations are now stored directly in MINIAOD as weights. This makes applying the variations and calculating the uncertainty much easier. Additionally, the mu_R and mu_F (renormalisation and factorisation scales, respectively) are also stored as weights.
+
+In our UHH2 code, we store these in =Event::systweights()=.
+
 ** Applying PDF uncertainties
 
-For applying PDF systematic uncertainies to your analysis, you should follow the recipe below. In general, there are 100 systematic weights adressing this untertainty stored for some, not all, samples in the genInfo tree. 
+For applying PDF systematic uncertainties to your analysis, you should follow the recipe below. In general, there are 100 systematic weights addressing this uncertainty stored for some, not all, samples in the genInfo tree. 
 Each histogram that is used for your final limit calculation needs to be filled an additional 100 times, once for each systematic weight. This needs to be implemented in your code by yourself since every analysis uses different histograms for limit calculation.
 
 *1. Read the systematic weights*: The systematic weight itself can be read by =event.get->systweights().at(X)=. 
