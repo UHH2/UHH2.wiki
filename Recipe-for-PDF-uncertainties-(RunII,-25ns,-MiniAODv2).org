@@ -79,7 +79,7 @@ MC Replicas: Make a distribution of the observable under the (eg 100) MC replica
 
 UHH2 has a =PDFWeights= class that, instead of using the stored weights in MINIAOD, directly calls LHAPDF using the parton momentum fractions. This may be useful when trying to use a PDF set not stored in MINIAOD, or for validating the weights.
 
-** Note on potentially "buggy" samples **
+** Note on potentially "buggy" samples
 
 Please note that certain MC samples, especially those whose LHE was made in 2015 (MG2.2.2), do not store `originalXWGTUP` correctly if the hard process has >=10 particles, due to a bug in how MG writes out the event.
 You can easily spot this: `originalXWGTUP()` should have the exact same value as `sys_weights[0]` - if it does not, use `sysWeights[0]` in lieu of `originalXWGTUP` in all the above formulae.
