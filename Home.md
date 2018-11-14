@@ -30,9 +30,11 @@ In the menu on the right you can find wiki pages for installation/compiling and 
 
 `RunII_94X_v2`: like 94X_v1, but adds in L1 trigger objects for prefiring studies
 
-`RunII_94X_v3`: for 2017 MiniAODv2 **IN PROGRESS**
+`RunII_94X_v3`: for 2017 MiniAODv2. Update MET recipe for EE2017 fix, and V2 of Electron IDs.
 
 `RunII_101_v1`: for 2018 data, Runs A-C, taken with CMSSW_10_1_X. **IN PROGRESS**
+
+`RunII_102X_v1`: first attempt at "legacy" release that can handle 201[6|7|8] data & MC, with all their relevant conditions, IDs, etc
 
 To get a first overview of the structure of `UHH2`, read [[Code Overview|Code Overview]]. This page also explains how to start a new analysis. Some more specific documentation is on the [[Event Class|Event Class]] and the [[Metadata|Metadata]] pages.
 
