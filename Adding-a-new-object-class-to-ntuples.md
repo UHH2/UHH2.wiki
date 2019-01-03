@@ -1,0 +1,50 @@
+# Adding a new object class
+
+Guide for when you want to add a new UHH2 object class. I will use an imaginary new class, `MyGenJet`, for the purpose of demonstration.
+
+**NB** not fully tested, please fix if you find issues!
+
+## 1. Write your header
+
+Put it in `UHH2/core/include`, e.g. `UHH2/core/include/MyGenJet.h`
+
+Generally a wise idea to inherit from `Particle` or `FlavorParticle` if suitable, or even from other derived classes.
+
+### Member variables
+
+- Should be named `m_blah`
+- Should have a getter (`blah()`) & setter (`set_blah(x)`)
+- Should be initialised to some sensible default value in the constructor, otherwise Bad Things may happen, and the object will **not** be thread-safe.
+
+TODO: more recommendations, thread-safety things.
+
+## 2. Add it to the list of classes and things to get compiled
+
+This will ensure ROOT can write & read this class to/from file.
+
+- `core/include/NtupleObjects.h`: add `#include "UHH2/core/include/MyGenJet.h`
+- `core/include/SUHH2core_LinkDef.h`: add
+
+```
+#pragma link C++ class MyGenJet+;
+#pragma link C++ class std::vector<MyGenJet>+;
+```
+
+(the latter assuming you will want to store a vector of the object in the ntuple.)
+
+- `core/src/classes.h`: add `#include "UHH2/core/include/MyGenJet.h`, and inside the nested namespaces, a dummy instantiation of your class & vector or class:
+
+```
+MyGenJet mgj;
+std::vector<MyGenJet> mgj;
+```
+- `core/src/classes_def.xml`: add 
+
+```
+<class name="MyGenJet"/>
+<class name="std::vector<MyGenJet>"/>
+```
+
+## 3. Compile
+
+You should compile **both** SFrame & UHH2, ensuring you do `make clean` and `scram build clean` beforehand to ensure you are compiling correctly.
