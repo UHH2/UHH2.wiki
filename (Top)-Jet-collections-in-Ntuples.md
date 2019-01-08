@@ -361,7 +361,9 @@ cms.PSet(
 
 Because this is all complicated, here is a diagram/cheatsheet to remind how these modules fit into place:
 
+![jetdiagram 001](https://user-images.githubusercontent.com/3728382/50839630-02214100-1361-11e9-8251-1af1d4e67b32.jpeg)
 
+(needs some clarification)
 
 ## Helpful sw links
 
