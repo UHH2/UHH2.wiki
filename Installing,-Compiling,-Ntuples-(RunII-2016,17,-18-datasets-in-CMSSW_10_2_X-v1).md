@@ -6,14 +6,14 @@ Installing requires installing FastJet, SFrame, and UHH2. This is now done via o
 
 **Before you begin:** it is a good idea to create an empty directory, and in there run the following commands. This ensures it will not clash with any existing installations of FastJet, SFrame, & UHH2.
 
+**Also** please don't skip installing FastJet & SFrame - fresh copies are needed, otherwise you will get issues linking & compiling things.
+
 Download the installation script from GitHub and execute it:
 
 ```
 wget https://raw.githubusercontent.com/UHH2/UHH2/RunII_102X_v1/scripts/install.sh
 source install.sh
 ```
-
-Please don't skip installing FastJet & SFrame - fresh copies are needed, otherwise you will get issues linking & compiling things.
 
 If this exceeds your quota, do 
 ```
