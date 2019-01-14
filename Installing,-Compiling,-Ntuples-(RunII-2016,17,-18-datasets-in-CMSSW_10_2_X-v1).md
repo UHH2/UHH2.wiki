@@ -4,6 +4,8 @@ Installing requires installing FastJet, SFrame, and UHH2. This is now done via o
 
 ## 1. Install FastJet, SFrame & UHH2
 
+**Before you begin:** it is a good idea to create an empty directory, and in there run the following commands. This ensures it will not clash with any existing installations of FastJet, SFrame, & UHH2.
+
 Download the installation script from GitHub and execute it:
 
 ```
