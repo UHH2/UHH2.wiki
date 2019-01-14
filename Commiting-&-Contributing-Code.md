@@ -2,9 +2,42 @@
 
 To work with `UHH2` code, clone the `UHH2` repository from here. Keep code specific to an analysis in a separate repository in the `UHH2` group.
 
-It is **strongly** recommended to do all developments in a separate branch, so keep 'master' always track the origin (`UHH2`) master branch.
+It is **strongly** recommended to do all developments in a separate branch: assuming you start from a reference branch named `<refbranch>`, and you want a new branch named `<mybranch>`
 
-To get code in the UHH2 group repository, make a fork of the `UHH2` repository via the web interface on github. Then, rebase your changes on latest `UHH2/master` and push to your github fork (assuming the remote name is `my-uhh2`):
+```
+git checkout <refbranch>
+git checkout -b <mybranch>
+```
+
+You can then commit to your new branch.
+
+# Contributing
+
+To get code in the UHH2 group repository, make a fork of the `UHH2` repository via the web interface on github. 
+Then add your fork as a remote:
+
+- either as HTTPS:
+`git remote add <name> https://github.com/<name>/UHH2.git`
+- or as ssh if you have set it up with github (https://help.github.com/articles/connecting-to-github-with-ssh/):
+`git remote add <name> git@github.com:<name>/UHH2.git`
+
+where `<name>` is your github name.
+
+You can then push your changes to your fork. It's a good idea to fetch & rebase on top of any changes to your base branch as well:
+
+```
+git checkout <refbranch>
+git pull origin <refbranch>
+git push <name> <mybranch>
+```
+
+where `<mybranch>` is the name of your branch with modifications.
+
+Then, go to the github interface and make a pull request for `UHH2/<refbranch>`, where `<refbranch>` is the brnach you want to merge into (e.g. `RunII_102X_v1`)
+
+**OLD STUFF BELOW, to be update**
+
+Then, rebase your changes on latest `UHH2/master` and push to your github fork (assuming the remote name is `my-uhh2`):
 
 ```
 git checkout master
@@ -14,8 +47,6 @@ git push my-uhh2
 ```
 
 You can also use an interactive rebase to make the commit history nicer by passing `-i` to the rebase above.
-
-Then, go to the github interface and make a pull request for `UHH2/master`.
 
 # Branching Model
 
