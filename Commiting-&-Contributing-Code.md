@@ -23,11 +23,12 @@ Then add your fork as a remote:
 
 where `<name>` is your github name.
 
-You can then push your changes to your fork. It's a good idea to fetch & rebase on top of any changes to your base branch as well:
+You can then push your changes to your fork. It's a good idea to fetch & rebase on top of any changes to your base branch as well (replace `git pull` with `git rebase` if you know what you're doing!):
 
 ```
-git checkout <refbranch>
+# fetch and merge in any remote changes:
 git pull origin <refbranch>
+# push to your fork
 git push <name> <mybranch>
 ```
 
