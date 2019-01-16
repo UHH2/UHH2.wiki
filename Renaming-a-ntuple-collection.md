@@ -1,5 +1,3 @@
-# Renaming a ntuple collection
-
 In a CMSSW Ntuple config, you may wish to rename a collection: maybe it has too cumbersome a name, or for some consistency across different inputs/settings. This is possible to do by using an `EDAlias`.
 
 **CAVEAT** you can only use an `EDAlias` in products made in the current `cms.Process`. .e.g you cannot rename the `slimmedJets` in MINIAOD
