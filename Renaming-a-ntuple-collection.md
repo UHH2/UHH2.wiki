@@ -30,7 +30,9 @@ From this, you can determine that the "friendly class name" is "patJets".
 You can then add in the alias. For a simple old->new rename, it has the form:
 
 ```
-process.<new name> = cms.EDAlias(<old name> = cms.VPSet( cms.PSet(type=cms.string(<friendly class name>)) ))
+process.<new name> = cms.EDAlias(
+    <old name> = cms.VPSet( cms.PSet(type=cms.string(<friendly class name>)) )
+)
 ```
 
 so in our case:
