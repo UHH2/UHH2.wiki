@@ -42,7 +42,9 @@ so in our case:
 so we add:
 
 ```
-process.newJets = cms.EDAlias(updatedPatJetsSlimmedJetsPuppi = cms.VPSet( cms.PSet(type=cms.string("patJets")) ))
+process.newJets = cms.EDAlias(
+    updatedPatJetsSlimmedJetsPuppi = cms.VPSet( cms.PSet(type=cms.string("patJets")) )
+)
 ```
 
 You don't need to add it to a Task object.
