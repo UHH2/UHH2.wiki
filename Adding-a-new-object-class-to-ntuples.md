@@ -44,7 +44,14 @@ std::vector<MyGenJet> mgj;
 <class name="MyGenJet"/>
 <class name="std::vector<MyGenJet>"/>
 ```
+## 3. Setup Event collection
 
-## 3. Compile
+If you have an `Event::myjets` then in `core/src/EventHelper.cxx` add
+
+```
+IMPL_SETUP(myjets, vector<MyGenJet>)
+```
+
+## 4. Compile
 
 You should compile **both** SFrame & UHH2, ensuring you do `make clean` and `scram build clean` beforehand to ensure you are compiling correctly.
