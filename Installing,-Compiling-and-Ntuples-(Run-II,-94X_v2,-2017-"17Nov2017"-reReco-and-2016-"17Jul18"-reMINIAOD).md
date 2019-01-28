@@ -9,26 +9,13 @@ If you are processing a sample.
 ntuplewriter.py settings: 
 Default at the moment: data = true !!!
 
-
-
 # Installation
 
-Installing requires two steps: Installing SFrame and installing UHH2. It is assumed that a CMS environment is available on the machine.
+Installing requires installing FastJet, SFrame, and UHH2. This is now done via one script. It is assumed that a CMS environment is available on the machine.
 
-## 1. Install and Compile SFrame
+## 1. Install FastJet, SFrame & UHH2
 
-As first step, install SFrame. To start with a clean setup, it is recommended to install a new version of SFrame via
-
-```
-git clone https://github.com/UHH2/SFrame.git
-```
-
-Before compiling SFrame, remember to setup CMSSW first (to build SFrame against the right root version) and source `setup.sh` in the SFrame directory (see below).
-
-
-## 2. Install `UHH2`
-
-To install `UHH2`, download the installation script from github and execute it:
+Download the installation script from GitHub and execute it:
 
 ```
 wget https://raw.githubusercontent.com/UHH2/UHH2/RunII_94X_v2/scripts/install.sh
