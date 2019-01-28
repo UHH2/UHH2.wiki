@@ -24,7 +24,7 @@ and try again.
 Alternativally, execute all the steps given in the `install.sh` script one after the other. Sometimes, the compilation with `cmsRun` fails. In this case, start a new installation in a clean shell.
 
 
-## 3. Compiling
+## 2. Compiling
 
 Before compiling, make sure to set up CMSSW (via `cmsenv`) and SFrame (via `source setup.sh`), if not already done before. Now you can compile the core SFrame package (with the same ROOT version as used in CMSSW). Go to the SFrame installation directory and type `make`.
 
