@@ -31,7 +31,7 @@ and try again.
 Alternativally, execute all the steps given in the `install.sh` script one after the other. Sometimes, the compilation with `cmsRun` fails. In this case, start a new installation in a clean shell.
 
 
-## 3. Compiling
+## 2. Compiling
 
 Before compiling, make sure to set up CMSSW (via `cmsenv`) and SFrame (via `source setup.sh`), if not already done before. Now you can compile the core SFrame package (with the same ROOT version as used in CMSSW). Go to the SFrame installation directory and type `make`.
 
@@ -47,7 +47,7 @@ make scram
 ```
 This will actually run `scram b` in the whole CMSSW installation and thus also compile other CMSSW packages (if this is not what you want only run `make sframe` and run `scram b` manually).
 
-### 3.a. Notes on SFrame compilation
+### 2.a. Notes on SFrame compilation
 
 For the SFrame compilation, as default, only the directories from the `UHH2/UHH2` repository are compiled (see `UHH2/Makefile` for details). To enable compilation of _additional_ analysis directories, create `UHH2/Makefile.local` with the contents such as
 ```
@@ -58,7 +58,7 @@ This will trigger the build also in the directories named `MyAnalysis1` and `MyA
 
 For cleaning up, use `make clean`. Cleaning up manually can be done by removing all files in the `obj` subdirectory (which is the location used by all auto-generated files) and the SFrame libraries, i.e. `$SFRAME_DIR/lib/libSUHH2*`.
 
-### 3.b. Notes on CMSSW compilation
+### 2.b. Notes on CMSSW compilation
 
 You can also compile the CMSSW part by executing
 ```
