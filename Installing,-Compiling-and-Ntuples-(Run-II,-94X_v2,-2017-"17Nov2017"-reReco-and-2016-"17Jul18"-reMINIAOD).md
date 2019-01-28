@@ -33,9 +33,17 @@ Alternativally, execute all the steps given in the `install.sh` script one after
 
 ## 2. Compiling
 
-Before compiling, make sure to set up CMSSW (via `cmsenv`) and SFrame (via `source setup.sh`), if not already done before. Now you can compile the core SFrame package (with the same ROOT version as used in CMSSW). Go to the SFrame installation directory and type `make`.
+Before compiling, make sure to set up CMSSW (do `cmsenv` in `CMSSW_*/src`) and SFrame (do `source setup.sh` in the `SFrame` directory), if not already done before. 
 
-Before goind on, it is important to realize that the UHH2 code has -- in general -- to be compiled twice: once for CMSSW and once for SFrame execution. This is because both packages have different dependencies and naming conventions; for example, the SFrame binaries will be placed in `$SFRAME_LIB_DIR`, while the CMSSW binaries are in `$CMSSW_BASE/lib/$SCRAM_ARCH`.
+**NB:** each time you log back in, you need to run **both** `cmsenv` **and** `source setup.sh`. 
+
+### Compile SFrame
+
+Now you can compile the core SFrame package (with the same ROOT version as used in CMSSW). Go to the `SFrame` installation directory and type `make`.
+
+### Compile UHH2
+
+Before going on, it is important to realize that the UHH2 code has -- in general -- to be compiled twice: once for CMSSW and once for SFrame execution. This is because both packages have different dependencies and naming conventions; for example, the SFrame binaries will be placed in `$SFRAME_LIB_DIR`, while the CMSSW binaries are in `$CMSSW_BASE/lib/$SCRAM_ARCH`.
 
 Usually, all you need to do is go to the `UHH2` directory and type `make`. This will build both the code for SFrame and for CMSSW. To only build the code for SFrame use, execute
 ```
