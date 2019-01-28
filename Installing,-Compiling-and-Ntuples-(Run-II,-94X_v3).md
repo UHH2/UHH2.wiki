@@ -21,9 +21,6 @@ export CMSSW_GIT_REFERENCE=<DIRECTORYWITHENOUGHSPACE>/cmssw.git
 ```
 and try again. 
 
-Alternativally, execute all the steps given in the `install.sh` script one after the other. Sometimes, the compilation with `cmsRun` fails. In this case, start a new installation in a clean shell.
-
-
 ## 2. Compiling
 
 Before compiling, make sure to set up CMSSW (do `cmsenv` in `CMSSW_*/src`) and SFrame (do `source setup.sh` in the `SFrame` directory), if not already done before. 
