@@ -179,8 +179,8 @@ In addition to the previous `useSoftDrop`, `beta`, and `zcut` params, we now als
 
 This produces the following jet collections:
 
-- a `reco::BasicJet` collection of the groomed jets, accessed via e.g. ``cms.InputTag("ak8CHSJetsSoftDrop", "")`
-- a `reco::PFJet` collection of the subjets, accessed via e.g. `cms.InputTag("ak8CHSJetsSoftDrop", "SubJets")`
+- a `reco::BasicJet` collection of the groomed jets, accessed via e.g. `cms.InputTag("ak8CHSJetsSoftDrop", "")`. **This is always a `BasicJetCollection` irrespective of what you put in `jetType`**
+- a `reco::PFJet` collection of the subjets, accessed via e.g. `cms.InputTag("ak8CHSJetsSoftDrop", "SubJets")` (type taken from `jetType`)
 
 You might ask, why do both of these? I can't remember why, I think there is some issue using `reco::BasicJet`s later on.
 
