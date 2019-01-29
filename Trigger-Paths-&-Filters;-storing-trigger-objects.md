@@ -7,3 +7,8 @@ Instead, there is a dump of all HLT trigger paths & their modules here: https://
 The NtupleWriter has the ability to store the trigger object. To do so you need the **last** filter in the HLT path, and pass it to `triggerObjects_sources`.
 
 You can find out the name of the filter using the repository above.
+
+## Links
+
+- https://twiki.cern.ch/twiki/bin/view/CMSPublic/SWGuideGlobalHLT
+- https://twiki.cern.ch/twiki/bin/view/CMSPublic/SWGuideHltGetConfiguration (old)
