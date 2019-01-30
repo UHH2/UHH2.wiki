@@ -42,7 +42,7 @@ See the [[Running|Running]] page for a step-by-step introduction how to actually
 
 One of the goals of `UHH2` was to be able to run the same code on standalone ntuples and within CMSSW. While this goal was achieved, some limitations and differences exist, see [[CMSSW vs. SFrame]].
 
-How to contribute code to the `UHH2/UHH2` repository is described in [[Commiting Code]]. Please stick to the [[Code Conventions]] for new code.
+How to contribute code to the `UHH2/UHH2` repository is described in [[Committing Code]]. Please stick to the [[Code Conventions]] for new code.
 
 Finally, a separate page discusses [[Performance|Performance]] -- both in terms of data size and runtime -- which can help estimating the time required for certain workflows.
 
