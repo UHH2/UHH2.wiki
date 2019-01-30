@@ -1,0 +1,53 @@
+- [**Home**](Home)
+
+- **Ntuple instructions per branch/release**
+  - **10_2_X, 2016/17/18**
+    - [Installing, Compiling and Ntuples (RunII 2016,17,18 datasets in CMSSW_10_2_X v1)](Installing,-Compiling,-Ntuples-(RunII-2016,17,-18-datasets-in-CMSSW_10_2_X-v1))
+  - **9_4_X, 2017**
+    - [Installing, Compiling and Ntuples (Run II, 94X_v1)](Installing,-Compiling-and-Ntuples-(Run-II,-94X,-v1))
+    - [Installing, Compiling and Ntuples (Run II, 94X_v2, 2017 "17Nov2017" reReco and 2016 "17Jul18" reMINIAOD)](Installing,-Compiling-and-Ntuples-(Run-II,-94X_v2,-2017-%2217Nov2017%22-reReco-and-2016-%2217Jul18%22-reMINIAOD))
+    - [Installing, Compiling and Ntuples (Run II, 94X_v3)](Installing,-Compiling-and-Ntuples-(Run-II,-94X_v3))
+  - **9_2_X, 2017**
+    - [Installing, Compiling and Ntuples (Run II, 92X, v1)](Installing,-Compiling-and-Ntuples-(Run-II,-92X,-v1))
+  - **8_0_X, 2016**
+    - [Installing and Compiling (Run II, 80X, miniAOD v1, 80X_v1)](Installing-and-Compiling-(Run-II,-80X,-miniAOD-v1))
+    - [Ntuple Production (Run II, 80X, MiniAODv1)](Ntuple-Production-(Run-II,-80X,-MiniAODv1))
+    - [Installing, Compiling and Ntuples (Run II, 80X, miniAOD v2, 80X_v2)](Installing,-Compiling-and-Ntuples-(Run-II,-80X,-miniAOD-v2))
+    - [Installing, Compiling and Ntuples (Run II, 80X, Moriond17, 80X_v3)](Installing,-Compiling-and-Ntuples-(Run-II,-80X,-Moriond17))
+    - [Installing, Compiling and Ntuples (Run II, 80X, miniAOD v2, HOTVR & XCone reprocessing, 80X_v5)](Installing,-Compiling-and-Ntuples-(Run-II,-80X,-miniAOD-v2,-HOTVR-&-XCone-reprocessing))
+
+- **Analysis info**
+  - [Creating & using luminosity ROOT file in SFrame](Creating-&-using-luminosity-ROOT-file-in-SFrame)
+  - [NtupleFormat](NtupleFormat)
+  - [Pileup reweighting for MC](Pileup-reweighting-for-MC)
+  - [Recipe for PDF uncertainties (RunII, 25ns, MiniAODv2)](Recipe-for-PDF-uncertainties-(RunII,-25ns,-MiniAODv2))
+  - [Running](Running)
+  - [Trigger Paths & Filters; storing trigger objects](Trigger-Paths-&-Filters;-storing-trigger-objects)
+- **Developer tips**
+  - [(Top) Jet collections in Ntuples]((Top)-Jet-collections-in-Ntuples)
+  - [Adding a new object class to ntuples](Adding-a-new-object-class-to-ntuples)
+  - [CMSSW vs. SFrame](CMSSW-vs.-SFrame)
+  - [Code Conventions](Code-Conventions)
+  - [Code Overview](Code-Overview)
+  - [Committing & Contributing Code](Committing-&-Contributing-Code)
+  - [Event Class](Event-Class)
+  - [Metadata](Metadata)
+  - [Performance](Performance)
+  - [Porting changes across branches (cherry-picking)](Porting-changes-across-branches-(cherry-picking))
+  - [Renaming a ntuple collection](Renaming-a-ntuple-collection)  
+
+- **Older ntuple instructions**
+  - **7_6_X, 25ns, 2015**
+    - [Installing and Compiling (Run II, 25ns)](https://github.com/UHH2/UHH2/wiki/Installing-and-Compiling-(Run-II,-25ns))
+    - [Installing and Compiling (Run II, 25ns, miniAOD v2)](Installing-and-Compiling-(Run-II,-25ns,-miniAOD-v2))
+    - [Installing and Compiling (Run II, 76X, 25ns, miniAOD v2)](Installing-and-Compiling-(Run-II,-76X,-25ns,-miniAOD-v2))
+    - [Ntuple Production (Run II, 25ns v1 MC ONLY!)](Ntuple-Production-(Run-II,-25ns-v1-MC-ONLY!))
+    - [Ntuple Production (Run II, 25ns, MiniAODv2)](Ntuple-Production-(Run-II,-25ns,-MiniAODv2))
+    - [Ntuple Production (Run II, 25ns, prompt reco D v3)](Ntuple-Production-(Run-II,-25ns,-prompt-reco-D-v3))
+    - [Ntuple Production (Run II, 76X, 25ns, MiniAODv2)](Ntuple-Production-(Run-II,-76X,-25ns,-MiniAODv2))
+  - **7_4_X, 50ns, 2015**
+    - [Installing and Compiling (Run II, 50ns)](Installing-and-Compiling-(Run-II,-50ns))
+    - [Ntuple Production (Run II, 2nd round, 50ns)](Ntuple-Production-(Run-II,-2nd-round,-50ns))
+  - **Phys14, 2014**
+    - [List of PHYS14 Ntuples](List-of-PHYS14-Ntuples)
+    - [Ntuple Production (Phys14)](Ntuple-Production-(Phys14))
