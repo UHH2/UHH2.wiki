@@ -188,7 +188,7 @@ You might ask, why do both of these? I can't remember why, I think there is some
 
 Jet collections are currently `reco::PFJet` collections, which carry no extra info about the jet. "PAT-ifying", i.e. turning them into `pat::Jet` collections, can add in extra variables, userFloats, etc.
 
-This is done with the `addJetCollection()` function, e.g. `patJetsAk8CHSJets`:
+This is done with the `addJetCollection()` function from JetToolbox, e.g. `patJetsAk8CHSJets`:
 
 ```
 addJetCollection(process,
