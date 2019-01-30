@@ -5,8 +5,7 @@ To work with `UHH2` code, clone the `UHH2` repository from here. Keep code speci
 It is **strongly** recommended to do all developments in a separate branch: assuming you start from a reference branch named `<refbranch>`, and you want a new branch named `<mybranch>`
 
 ```
-git checkout <refbranch>
-git checkout -b <mybranch>
+git checkout -b <mybranch> <refbranch>
 ```
 
 You can then commit to your new branch.
