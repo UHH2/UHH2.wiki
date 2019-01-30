@@ -1,12 +1,26 @@
-We do not work from a single "master" branch (although there is a `master` branch). Instead we have different branches based on the dataset & release the user is working on. There are often a few different "versions" for a given year, e.g. `94X_v1`, `94X_v2`, `94X_v3`. A user might be working on `94X_v3`, commit a change, and want it to appear in `94X_v1`, or even in different years, e.g. `102X_v1` or `80X_v5`.
+We do not work from a single "master" branch (even though there is a `master` branch). Instead we have different branches based on the dataset & release the user is working on. There are often a few different "versions" for a given year, e.g. `94X_v1`, `94X_v2`, `94X_v3`. A user might be working on `94X_v3`, commit a change, and want it to appear in `94X_v1`, or even in different years, e.g. `102X_v1` or `80X_v5`.
 
 We cannot simply merge the two branches, as that would bring in a whole host of changes we do not want. Instead we can **cherry-pick** individual commit(s) across, to only commit the changes we want.
 
+Cherry-picking essentially takes the changes made by the commit, and applies them on top of the current HEAD.
+
+> Anything in `<...>` is something that the user is supposed to put in place, do not include the `<` `>`!
+
 ## Howto
 
-1) Find the "hash" of the commit you want to cherry-pick
+Example: you want to port [this commit](https://github.com/UHH2/UHH2/commit/4065979311912e64ef3f2dce3f59b6c1efd177b1) from `RunII_102X_v1` to `RunII_94X_v3`.
 
-2) Checkout a new branch from the destination branch
+### 1. Find the "hash" of the commit you want to cherry-pick
+
+Each commit in git is identified by a unique "hash": a long string of alphanumeric characters. This way individual commits can always be referenced.
+
+To find a commit hash: 
+
+- either look it up on github: the hash is the long alphanumeric string in the URL, or on the page it should say "commit 4065979311912e64ef3f2dce3f59b6c1efd177b1". `4065979311912e64ef3f2dce3f59b6c1efd177b1` is the hash we need.
+
+- use `git log` or `git hist` to show the "shortened" hash for each commit (e.g. the above would just be `40659793`)
+
+### 2. Checkout a new branch from the destination branch
 
 This way you leave the main `RunII_94X_v3` branch clean
 
@@ -16,9 +30,27 @@ e.g. in the above example, you would do
 git checkout -b myCherryPick94Xv3 RunII_94X_v3
 ```
 
-3) Cherry-pick away
+**NB** you should checkout and update your destination branch first: e.g. `git checkout RunII_94X_v3 && git pull <UHH2 remote name>  RunII_94X_v3`. This ensures there are no other changes that conflict with your cherry-picking
 
+### 3. Cherry-pick away
 
+For one commit:
+
+```
+git cherry-pick -x <hash>
+```
+
+e.g. `git cherry-pick -x 4065979311912e64ef3f2dce3f59b6c1efd177b1`
+
+The `-x` here is important to refer to the original commit made.
+
+One can also cherry-pick a range of commits: by using `git cherry-pick -x <hash A>..<hashB>` where `<hash A>` should be older than `<hash B>`.
+
+**Conflicts**: sometimes there will be conflicts when cherry-picking. You need to fix these, then `git add` the files, then finally do `git cherry-pick --continue`. `git status` should inform you what you need to do.
+
+### 4. Carry on
+
+The previous command will automatically commit to your branch. You can carry on editing, or push to your fork & make a pull request.
 
 Some links:
 
