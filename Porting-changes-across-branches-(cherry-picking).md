@@ -4,6 +4,8 @@ We cannot simply merge the two branches, as that would bring in a whole host of 
 
 Cherry-picking essentially takes the changes made by the commit, and applies them on top of the current HEAD.
 
+This has the advantage that it copies the original commits, with the original committer, and can reference them to ensure good provenance; as opposed to copying all the changes and committing them in one monolithic block.
+
 > Anything in `<...>` is something that the user is supposed to put in place, do not include the `<` `>`!
 
 ## Howto
