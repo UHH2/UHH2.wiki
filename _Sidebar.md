@@ -3,7 +3,7 @@
 - **Ntuple instructions per branch/release**
   - **10_2_X, 2016/17/18**
     - [Installing, Compiling and Ntuples (RunII 2016,17,18 datasets in CMSSW_10_2_X v1)](Installing,-Compiling,-Ntuples-(RunII-2016,17,-18-datasets-in-CMSSW_10_2_X-v1))
-    - [Complete RunII data analysis with UHH2 branch RunII_102X_v1](https://github.com/UHH2/UHH2/wiki/Complete-RunII-data-analysis-with-UHH2-branch-RunII_102X_v1)] (https://github.com/UHH2/UHH2/wiki/Complete-RunII-data-analysis-with-UHH2-branch-RunII_102X_v1)
+    - [Complete RunII data analysis with UHH2 branch RunII_102X_v1](https://github.com/UHH2/UHH2/wiki/Complete-RunII-data-analysis-with-UHH2-branch-RunII_102X_v1)
   - **9_4_X, 2017**
     - [Installing, Compiling and Ntuples (Run II, 94X_v1)](Installing,-Compiling-and-Ntuples-(Run-II,-94X,-v1))
     - [Installing, Compiling and Ntuples (Run II, 94X_v2, 2017 "17Nov2017" reReco and 2016 "17Jul18" reMINIAOD)](Installing,-Compiling-and-Ntuples-(Run-II,-94X_v2,-2017-%2217Nov2017%22-reReco-and-2016-%2217Jul18%22-reMINIAOD))
