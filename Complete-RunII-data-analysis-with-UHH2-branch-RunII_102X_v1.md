@@ -1,0 +1,48 @@
+Analysis of 2016/2017/2018 data and MC produced with various CMSSW versions (8_0_X, 9_4_X and 10_2_X) is possible with just one CMSSW version (10_2_X). We take advantage of it and launch procession of RunII data in UHH2 format in one branch, RunII_102X_v1, for consistency and more smooth analysis later one.
+Updated to the ntuples can be found here in [Object/collection updates for 10_2_X](https://github.com/UHH2/UHH2/issues/1055)
+Here we list changes should be done on alaysis level:
+**GENERAL**
+
+- * Make use of year tag to implement 2016/2017/2018 specific parts
+
+
+**JETS** (not substructure)
+
+- * Update JetID https://twiki.cern.ch/twiki/bin/viewauth/CMS/JetID#Recommendations_for_13_TeV_data
+
+
+**TOP JETS**
+
+(may be helpful: https://github.com/UHH2/UHH2/wiki/(Top)-Jet-collections-in-Ntuples)
+
+
+**GEN JETS**
+
+
+**GEN TOP JETS**
+
+
+**MET**
+
+**MUONS**
+
+**ELECTRONS**
+
+**TRIGGER**
+
+- * Add in year-specific MET filters (like extra EE one for 2017)
+- * Add UHH2 module to do L1Prefiring weights a la the main recipe so we can reapply them if necessary (only if we store photons. unlikely weights will change)
+
+
+**GEN PARTICLES**
+
+
+**HOTVR/XCONE (RECO and GEN) JETS**
+
+**TAUS**
+
+**PF CANDIDATES**
+
+**GEN/EVENT INFO**
+
+**PHOTONS**
