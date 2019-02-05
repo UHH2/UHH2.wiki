@@ -3,12 +3,12 @@ Updated to the ntuples can be found here in [Object/collection updates for 10_2_
 Here we list changes should be done on alaysis level:
 **GENERAL**
 
-- * Make use of year tag to implement 2016/2017/2018 specific parts
+* Make use of year tag to implement 2016/2017/2018 specific parts
 
 
 **JETS** (not substructure)
 
-- * Update JetID https://twiki.cern.ch/twiki/bin/viewauth/CMS/JetID#Recommendations_for_13_TeV_data
+* Update JetID https://twiki.cern.ch/twiki/bin/viewauth/CMS/JetID#Recommendations_for_13_TeV_data
 
 
 **TOP JETS**
@@ -30,8 +30,8 @@ Here we list changes should be done on alaysis level:
 
 **TRIGGER**
 
-- * Add in year-specific MET filters (like extra EE one for 2017)
-- * Add UHH2 module to do L1Prefiring weights a la the main recipe so we can reapply them if necessary (only if we store photons. unlikely weights will change)
+* Add in year-specific MET filters (like extra EE one for 2017)
+* Add UHH2 module to do L1Prefiring weights a la the main recipe so we can reapply them if necessary (only if we store photons. unlikely weights will change)
 
 
 **GEN PARTICLES**
