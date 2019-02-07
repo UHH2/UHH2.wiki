@@ -1,5 +1,5 @@
-Analysis of 2016/2017/2018 data and MC produced with various CMSSW versions (8_0_X, 9_4_X and 10_2_X) is possible with just one CMSSW version (10_2_X). We take advantage of it and launch procession of RunII data in UHH2 format in one branch, RunII_102X_v1, for consistency and more smooth analysis later one.
-Updated to the ntuples can be found here in [Object/collection updates for 10_2_X](https://github.com/UHH2/UHH2/issues/1055)
+Analysis of 2016/2017/2018 data and MC produced with various CMSSW versions (8_0_X, 9_4_X and 10_2_X) is possible with just one CMSSW version (10_2_X). We take advantage of it and launch processing of RunII data in UHH2 format in one branch, RunII_102X_v1, for consistency and more smooth analysis of RunII dataset.
+Updates in the ntuples can be found here in [Object/collection updates for 10_2_X](https://github.com/UHH2/UHH2/issues/1055)
 Here we list changes should be done on alaysis level:
 **GENERAL**
 
