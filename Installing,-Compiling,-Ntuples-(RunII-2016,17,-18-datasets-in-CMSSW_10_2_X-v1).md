@@ -74,3 +74,28 @@ scram b clean
 ```
 (as is usual for CMSSW); note that `make clean` only cleans up the SFrame compilation, not the CMSSW one.
 
+## 3. Handling different datasets
+
+This release is unique, in that it can handle multiple years' datasets. We now have unique `ntuplewriter_<type>_<year>.py` config files for each year, with `<type> = data` or `mc`, which one can use directly. In this way, you can use the correct file in e.g. CRAB script, without needing to switch flags.
+
+In order to facilitate this, we now use a generic function, `generate_process(...)` in `core/python/ntuple_generator.py`. The only mandatory argument is a `year` argument. 
+
+The possible `year`s are:
+
+- `2016v2`: for 2016 MiniAODv2 / 03Feb2017 data
+- `2016v3`: for 2016 MiniAODv3 / rereco data
+- `2017`: for 2017 data & Fall17 MC
+- `2018`: for 2018 data & Autumn18 MC
+
+## 4. Jet Collections
+
+A brief explainer of what is in each jet collection:
+
+| Name                                   | Class type | Clustering algorithm | Cone size | Pileup subtraction | Has groomed subjets? | Substructure/interesting variables                                                                                                                     | Other notes                                                                    |
+|----------------------------------------|------------|----------------------|-----------|--------------------|----------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------|--------------------------------------------------------------------------------|
+| `jetsAk4CHS`                             | Jet        | Anti-kT              | 0.4       | CHS                | No                   | None                                                                                                                                                   | Is just slimmedJets from MiniAOD                                               |
+| `jetsAk4Puppi`                           | Jet        | Anti-kT              | 0.4       | PUPPI              | No                   | PUPPI multiplicities, DeepFlavour                                                                                                                      | slimmedJetsPuppi from MiniAOD + extras                                         |
+| `jetsAk8CHS`                             | Jet        | Anti-kT              | 0.8       | CHS                | No                   | DeepFlavour                                                                                                                                            | Reclustered with low pT threshold (10 GeV), especially for JERC studies        |
+| `jetsAk8Puppi`                           | Jet        | Anti-kT              | 0.8       | PUPPI              | No                   | PUPPI multiplicities, DeepFlavour                                                                                                                      | Reclustered with low pT threshold (10 GeV), especially for JERC studies        |
+| `jetsAk8CHSSubstructure_SoftDropCHS`     | TopJet     | Anti-kT              | 0.8       | CHS                | Yes (SoftDrop)       | DeepFlavour, DeepBoostedJetTags (i.e. DeepJet), Nsubjettiness (groomed & ungroomed), Energy correlation functions (groomed only)                       | Reclustered AK8 CHS jets with groomed subjets, higher pT threshold (150 GeV). Main jet kinematics are **ungroomed**.   |
+| `jetsAk8PuppiSubstructure_SoftDropPuppi` | TopJet     | Anti-kT              | 0.8       | PUPPI              | Yes (SoftDrop)       | PUPPI multiplicities, DeepFlavour, DeepBoostedJetTags (i.e. DeepJet), Nsubjettiness (groomed & ungroomed), Energy correlation functions (groomed only) | Reclustered AK8 PUPPI jets with groomed subjets, higher pT threshold (150 GeV). Main jet kinematics are **ungroomed**. Not the `slimmedJetsAK8` in MiniAOD. |
