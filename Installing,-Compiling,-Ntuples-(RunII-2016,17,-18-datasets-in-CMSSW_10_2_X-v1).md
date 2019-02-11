@@ -1,8 +1,13 @@
+**Table of contents**
+
+1. [Installation](#installation)
+2. [Compiling](#compiling)
+3. [Handling different datasets](#handling-different-datasets)
+[Jet Collections](#jet-collections)
+
 # Installation
 
 Installing requires installing FastJet, SFrame, and UHH2. This is now done via one script. It is assumed that a CMS environment is available on the machine.
-
-## 1. Install FastJet, SFrame & UHH2
 
 **Before you begin:** it is a good idea to create an empty directory, and in there run the following commands. This ensures it will not clash with any existing installations of FastJet, SFrame, & UHH2.
 
@@ -23,7 +28,7 @@ and try again.
 
 Alternatively, execute all the steps given in the `install.sh` script one after the other. Sometimes, the compilation with `cmsRun` fails. In this case, start a new installation in a clean shell.
 
-## 2. Compiling
+# Compiling
 
 Before compiling, make sure to set up CMSSW (do `cmsenv` in `CMSSW_10_2_*/src`) and SFrame (do `source setup.sh` in the `SFrame` directory), if not already done before. 
 
@@ -49,7 +54,7 @@ make scram
 ```
 This will actually run `scram b` in the whole CMSSW installation and thus also compile other CMSSW packages (if this is not what you want only run `make sframe` and run `scram b` manually).
 
-### 2.a. Notes on SFrame compilation
+## 2.a. Notes on SFrame compilation
 
 For the SFrame compilation, as default, only the directories from the `UHH2/UHH2` repository are compiled (see `UHH2/Makefile` for details). To enable compilation of _additional_ analysis directories, create `UHH2/Makefile.local` with the contents such as
 ```
@@ -60,7 +65,7 @@ This will trigger the build also in the directories named `MyAnalysis1` and `MyA
 
 For cleaning up, use `make clean`. Cleaning up manually can be done by removing all files in the `obj` subdirectory (which is the location used by all auto-generated files) and the SFrame libraries, i.e. `$SFRAME_DIR/lib/libSUHH2*`.
 
-### 2.b. Notes on CMSSW compilation
+## 2.b. Notes on CMSSW compilation
 
 You can also compile the CMSSW part by executing
 ```
@@ -74,7 +79,7 @@ scram b clean
 ```
 (as is usual for CMSSW); note that `make clean` only cleans up the SFrame compilation, not the CMSSW one.
 
-## 3. Handling different datasets
+# Handling different datasets
 
 This release is unique, in that it can handle multiple years' datasets. We now have unique `ntuplewriter_<type>_<year>.py` config files for each year, with `<type> = data` or `mc`, which one can use directly. In this way, you can use the correct file in e.g. CRAB script, without needing to switch flags.
 
@@ -87,7 +92,7 @@ The possible `year`s are:
 - `2017`: for 2017 data & Fall17 MC
 - `2018`: for 2018 data & Autumn18 MC
 
-## 4. Jet Collections
+# Jet Collections
 
 The jet collections are designed to be consistent across all years/datasets.
 A brief explainer of what is in each jet collection:
