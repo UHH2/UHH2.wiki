@@ -3,7 +3,7 @@
 1. [Installation](#installation)
 2. [Compiling](#compiling)
 3. [Handling different datasets](#handling-different-datasets)
-[Jet Collections](#jet-collections)
+4. [Jet Collections](#jet-collections)
 
 # Installation
 
