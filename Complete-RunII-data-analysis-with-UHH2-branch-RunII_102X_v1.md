@@ -47,3 +47,9 @@ Here we list changes should be done on analysis level:
 **GEN/EVENT INFO**
 
 **PHOTONS**
+
+
+**PAG recommendation pages for reference:**
+
+- https://twiki.cern.ch/twiki/bin/viewauth/CMS/ExoObjectRecommendationsRun2
+- https://twiki.cern.ch/twiki/bin/view/CMS/SUSRecommendationsRun2Legacy
