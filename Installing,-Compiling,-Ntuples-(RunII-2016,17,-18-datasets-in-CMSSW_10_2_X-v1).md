@@ -92,6 +92,18 @@ The possible `year`s are:
 - `2017`: for 2017 data & Fall17 MC
 - `2018`: for 2018 data & Autumn18 MC
 
+You can then simply run each script: `cmsRun ntuplewriter_<type>_<year>.py`
+
+**Bonus**
+
+There are now some commandline arguments! See `cmsRun ntuplewriter_<type>_<year>.py help` for all of them.
+
+e.g.:
+
+```
+cmsRun ntuplewriter_xxx_yyy.py maxEvents=100 outputFile=testNtuple.root wantSummary=1
+```
+
 # Jet Collections
 
 The jet collections are designed to be consistent across all years/datasets.
