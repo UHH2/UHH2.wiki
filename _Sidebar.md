@@ -23,7 +23,9 @@
   - [Pileup reweighting for MC](Pileup-reweighting-for-MC)
   - [Recipe for PDF uncertainties (RunII, 25ns, MiniAODv2)](Recipe-for-PDF-uncertainties-(RunII,-25ns,-MiniAODv2))
   - [Running](Running)
+  - [Storing user variables in objects](Storing-user-variables-in-objects)
   - [Trigger Paths & Filters; storing trigger objects](Trigger-Paths-&-Filters;-storing-trigger-objects)
+
 - **Developer tips**
   - [(Top) Jet collections in Ntuples]((Top)-Jet-collections-in-Ntuples)
   - [Adding a new object class to ntuples](Adding-a-new-object-class-to-ntuples)
