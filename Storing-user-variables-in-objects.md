@@ -1,5 +1,3 @@
-# Storing user variables in objects
-
 It is possible to store a user-defined variable in an object whilst running an analysis.
 This is possible when the object's class has a `Tags` member variable, e.g. `Jet` objects.
 
