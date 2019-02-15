@@ -11,6 +11,7 @@ Here we list changes should be done on analysis level:
 
    Tag is stored per event and not visible in constructor of classes. One can add year in "Version" parameter of xml file, which is accessible via context (uhh2::Context ctx) as "dataset_version". 
 Example:
+
 bool is2017 = (ctx.get("dataset_version").find("2017") != std::string::npos);
 
 **JETS** (not substructure)
