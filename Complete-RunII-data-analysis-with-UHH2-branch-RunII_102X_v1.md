@@ -9,10 +9,10 @@ Here we list changes should be done on analysis level:
 
 * Make use of year tag to implement 2016/2017/2018 specific parts
 
-   Tag is stored per event and not visible in constructor of classes. One can add year in "Version" parameter of xml file, which is accessible via context (uhh2::Context ctx) as "dataset_version". 
+Tag is stored per event and not visible in constructor of classes. One can add year in "Version" parameter of xml file, which is accessible via context (uhh2::Context ctx) as "dataset_version". 
 Example:
-
 `bool is2017 = (ctx.get("dataset_version").find("2017") != std::string::npos);`
+
 
 **JETS** (not substructure)
 * Update JEC, make sure the most up to date JEC is used for 2016/2017/2018 and all are different
