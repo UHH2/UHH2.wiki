@@ -1,8 +1,8 @@
 # UHH2 Analysis Framework 
 
-The UHH2 analysis framework is the successor of the [UHHAnalysis Framework](https://github.com/UHHAnalysis/), meant to be used for 13 TeV data with CMSSW7X. Like UHHAnalysis, it also uses SFrame to process data locally; however, it is not as tightly coupled to SFrame and in fact also allows to run the same code within CMSSW directly.
+The UHH2 analysis framework is the successor of the [UHHAnalysis Framework](https://github.com/UHHAnalysis/), meant to be used for 13 TeV data with CMSSW. Like UHHAnalysis, it also uses SFrame to process data locally; however, it is not as tightly coupled to SFrame and in fact also allows to run the same code within CMSSW directly.
 
-The current `master` branch of the `UHH2` framework includes the latest developments. Stable branches exist for the production of ntuples from various versions of `MiniAOD` samples. The ntuple format is documented on the page [[NtupleFormat]]. The [[NtupleFormat]] page also contains a list of known limitations/issues of the ntuple data contents. 
+Stable branches exist for the production & analysis of ntuples from various versions of `MiniAOD` samples. The ntuple format is documented on the page [[NtupleFormat]]. The [[NtupleFormat]] page also contains a list of known limitations/issues of the ntuple data contents. 
 
 In the menu on the right you can find wiki pages for installation/compiling and ntuple production summaries for various tags. Currently available tags are:
 
