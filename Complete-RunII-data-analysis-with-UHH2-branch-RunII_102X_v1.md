@@ -24,8 +24,7 @@ Example:
   * 2017 recommendation: Fall17_17Nov2017_V32
   * 2018 recommendation: Autumn18_V4
 
-* Update JetID working point. Note that working points for CHS and PUPPI are different according to JetMET recommendation:
-https://twiki.cern.ch/twiki/bin/viewauth/CMS/JetID#Recommendations_for_13_TeV_data
+* Update JetID working point. Note that working points for CHS and PUPPI are different according to [JetMET recommendation](https://twiki.cern.ch/twiki/bin/viewauth/CMS/JetID#Recommendations_for_13_TeV_data)
 
 These are implemented as WP_LOOSE_CHS, WP_TIGHT_CHS, WP_LOOSE_PUPPI, WP_TIGHT_PUPPI, WP_TIGHT_LEPVETO. The switch between years is done automatically during event processing.
 
