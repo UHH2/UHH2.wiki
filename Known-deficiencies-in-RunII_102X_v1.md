@@ -1,0 +1,5 @@
+There are a number of inescapable shortcomings in the RunII_102X_v* branch. Some have workarounds, some are only specific to certain situations:
+
+- In MC `GenInfo::xPDF1/2()` are not stored in 2017,18 MC (this isn't us - they simply are not in the MiniAOD). To recover this, one should run LHAPDF with the correct PDGID (`GenInfo::pdf_id1/2()`), qScale (`GenInfo::qScale()`), and momentum fractions x (`GenInfo::pdf_x1/2()`). You'll have to lookup the original card to see what PDF set was used.
+
+- In all MC, the list of `prunedPrunedGenParticles` is not meaningful for Herwig-based MC, due to how it handles particles' status codes. It should be fine for other generators. 
