@@ -3,6 +3,9 @@ Analysis of 2016/2017/2018 data and MC produced with various CMSSW versions (8_0
 Updates in the ntuples can be found here in [Object/collection updates for 10_2_X](https://github.com/UHH2/UHH2/issues/1055), 
 with a summary set of slides here: https://indico.desy.de/indico/event/22578/contribution/0/material/slides/0.pdf
 
+Samples for processing are collected here:
+https://docs.google.com/spreadsheets/d/19LSGDYDcXwhwowhub_-dIHpalkSmkYABOnRDSRnj38U/edit#gid=0
+
 Here we list changes should be done on analysis level:
 
 **GENERAL**
