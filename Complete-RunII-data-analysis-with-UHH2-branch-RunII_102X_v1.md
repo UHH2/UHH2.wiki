@@ -59,7 +59,8 @@ These are implemented as WP_LOOSE_CHS, WP_TIGHT_CHS, WP_LOOSE_PUPPI, WP_TIGHT_PU
 **HOTVR/XCONE (RECO and GEN) JETS**
 
 **TAUS**
-
+* Taus are removed, clean your config files. If you want/plan to use them, speak up asap
+ 
 **PF CANDIDATES**
 
 **GEN/EVENT INFO**
