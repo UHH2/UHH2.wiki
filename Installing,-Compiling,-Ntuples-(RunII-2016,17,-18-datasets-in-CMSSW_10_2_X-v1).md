@@ -4,6 +4,7 @@
 2. [Compiling](#compiling)
 3. [Handling different datasets](#handling-different-datasets)
 4. [Jet Collections](#jet-collections)
+5. [GenJet Collections](#genjet-collections)
 
 # Installation
 
@@ -118,3 +119,18 @@ A brief explainer of what is in each jet collection:
 | **Has groomed subjets?**               | No                               | No                                     | No                                                                      | No                                                                      | Yes (SoftDrop)                                                                                                                    | Yes (SoftDrop)                                                                                                                                         |
 | **Substructure/interesting variables** | None                             | PUPPI multiplicities, DeepFlavour      | DeepFlavour                                                             | PUPPI multiplicities, DeepFlavour                                       | DeepFlavour, DeepBoostedJetTags (i.e. DeepJet), Nsubjettiness (tau_1,2,3,4, groomed & ungroomed), Energy correlation functions (N=2,3 * beta=1,2, groomed only)  | PUPPI multiplicities, DeepFlavour, DeepBoostedJetTags (i.e. DeepJet), Nsubjettiness (tau_1,2,3,4, groomed & ungroomed), Energy correlation functions (N=2,3 * beta=1,2, groomed only) |
 | **Other notes**                        | Is just slimmedJets from MiniAOD | slimmedJetsPuppi from MiniAOD + extras | Reclustered with low pT threshold (10 GeV), especially for JERC studies | Reclustered with low pT threshold (10 GeV), especially for JERC studies | Reclustered AK8 CHS jets with groomed subjets, higher pT threshold (150 GeV). Main jet kinematics are **ungroomed**. Designed for boosted/high pT jet studies.             | Reclustered AK8 PUPPI jets with groomed subjets, higher pT threshold (150 GeV). Main jet kinematics are **ungroomed**. Designed for boosted/high pT jet studies.                                |
+
+
+# GenJet Collections
+
+The following genjet collections are available across all years. Note that all collections are composed of final-state genparticles excluding neutrinos.
+
+| Name                                   | slimmedGenJets | slimmedGenJetsAK8                                                                               | genjetsAk8Substructure             | genjetsAk8SubstructureSoftDrop                                                                                                 |
+|----------------------------------------|----------------|-------------------------------------------------------------------------------------------------|------------------------------------|--------------------------------------------------------------------------------------------------------------------------------|
+| **Class type**                         | `GenJet`       | `GenJet`                                                                                        | `GenTopJet`                        | `GenTopJet`                                                                                                                    |
+| **Clustering algorithm**               | anti-kT        | anti-kT                                                                                         | anti-kT                            | anti-kT                                                                                                                        |
+| **Cone size**                          | 0.4            | 0.8                                                                                             | 0.8                                | 0.8                                                                                                                            |
+| **pT cut**                             | pT > 8 GeV     | pT > 150 GeV. For lower pT studies, 3 jets are kept (with minimal information) from 30-100 GeV. | pT > 150 GeV                       | pT > 150 GeV                                                                                                                   |
+| **Has groomed subjets?**               | No             | No                                                                                              | No                                 | Yes                                                                                                                            |
+| **Substructure/interesting variables** | N/A            | N/A                                                                                             | Ungroomed Njettiness (tau_1,2,3,4) | Groomed Njettiness (tau_1,2,3,4), ECFs (N=2,3 * beta=1,2)                                                                      |
+| **Other notes**                        |                |                                                                                                 | Kinematics are **ungroomed**       | Kinematics are **groomed**. `genparticles_indices` are the constituents of the groomed fatjet (= sum over subjet constituents) |
