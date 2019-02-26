@@ -44,8 +44,10 @@ These are implemented as WP_LOOSE_CHS, WP_TIGHT_CHS, WP_LOOSE_PUPPI, WP_TIGHT_PU
 **MUONS**
 
 **ELECTRONS**
+* Might be useful: [EGamma summary talk at CMS week Dec18](https://indico.cern.ch/event/777545/contributions/3234587/attachments/1766655/2868714/micheli_EG_cmsweek_20181206_4.pdf)
 * Make sure 2016 uses Summer16 and 2017 uses Fall17 electronID
 * Note: cutBasedElectronID without isolation is not checked!
+
 
 **TRIGGER**
 
