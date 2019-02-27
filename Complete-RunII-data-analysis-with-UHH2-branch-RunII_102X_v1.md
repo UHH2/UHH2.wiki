@@ -40,6 +40,7 @@ These are implemented as WP_LOOSE_CHS, WP_TIGHT_CHS, WP_LOOSE_PUPPI, WP_TIGHT_PU
 
 
 **MET**
+* Make sure all MET filters from [JetMET recommendation](https://twiki.cern.ch/twiki/bin/view/CMS/MissingETOptionalFiltersRun2#Analysis_Recommendations_for_ana) are applied
 
 **MUONS**
 
