@@ -90,7 +90,8 @@ The possible `year`s are:
 
 - `2016v2`: for 2016 MiniAODv2 / 03Feb2017 data
 - `2016v3`: for 2016 MiniAODv3 / rereco data
-- `2017`: for 2017 data & Fall17 MC
+- `2017v1`: for 2017 Prompt data & RunIIFall17MiniAOD MC
+- `2017v2`: for 2017 ReReco Data "31Mar18" & RunIIFall17MiniAODv2 MC
 - `2018`: for 2018 data & Autumn18 MC
 
 You can then simply run each script: `cmsRun ntuplewriter_<type>_<year>.py`
