@@ -8,7 +8,9 @@ N/A
 
 - In MC `GenInfo::xPDF1/2()` are not stored in 2017,18 MC (this isn't us - they simply are not in the MiniAOD). To recover this, one should run LHAPDF with the correct PDGID (`GenInfo::pdf_id1/2()`), qScale (`GenInfo::qScale()`), and momentum fractions x (`GenInfo::pdf_x1/2()`). You'll have to lookup the original card to see what PDF set was used.
 
-- In all MC, the list of `prunedPrunedGenParticles` is not meaningful for Herwig-based MC, due to how it handles particles' status codes. It should be fine for other generators. 
+- In all MC, the list of `prunedPrunedGenParticles` is not meaningful for Herwig-based MC, due to how it handles particles' status codes. It should be fine for other generators.
+
+- 2017 MC can have the PU bug. This definitely is a problem for MiniAODv1, and sometimes is a problem for MiniAODv2. See [2017 MC samples with buggy pileup](https://github.com/UHH2/UHH2/wiki/2017-MC-samples-with-buggy-pileup)
 
 ## Data-specific
 
