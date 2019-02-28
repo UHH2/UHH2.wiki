@@ -22,6 +22,7 @@
   - [Creating & using luminosity ROOT file in SFrame](Creating-&-using-luminosity-ROOT-file-in-SFrame)
   - [NtupleFormat](NtupleFormat)
   - [Pileup reweighting for MC](Pileup-reweighting-for-MC)
+  - [2017 MC samples with buggy pileup](2017-MC-samples-with-buggy-pileup)
   - [Recipe for PDF uncertainties (RunII, 25ns, MiniAODv2)](Recipe-for-PDF-uncertainties-(RunII,-25ns,-MiniAODv2))
   - [Running](Running)
   - [Storing user variables in objects](Storing-user-variables-in-objects)
