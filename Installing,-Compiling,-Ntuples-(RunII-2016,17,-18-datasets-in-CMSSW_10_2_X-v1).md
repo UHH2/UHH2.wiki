@@ -121,7 +121,8 @@ A brief explainer of what is in each jet collection:
 | **Substructure/interesting variables** | None                             | PUPPI multiplicities, DeepFlavour      | DeepFlavour                                                             | PUPPI multiplicities, DeepFlavour                                       | DeepFlavour, DeepBoostedJetTags (i.e. DeepJet), Nsubjettiness (tau_1,2,3,4, groomed & ungroomed), Energy correlation functions (N=2,3 * beta=1,2, groomed only)  | PUPPI multiplicities, DeepFlavour, DeepBoostedJetTags (i.e. DeepJet), Nsubjettiness (tau_1,2,3,4, groomed & ungroomed), Energy correlation functions (N=2,3 * beta=1,2, groomed only) |
 | **Other notes**                        | Is just slimmedJets from MiniAOD | slimmedJetsPuppi from MiniAOD + extras | Reclustered with low pT threshold (10 GeV), especially for JERC studies | Reclustered with low pT threshold (10 GeV), especially for JERC studies | Reclustered AK8 CHS jets with groomed subjets, higher pT threshold (150 GeV). Main jet kinematics are **ungroomed**. Designed for boosted/high pT jet studies.             | Reclustered AK8 PUPPI jets with groomed subjets, higher pT threshold (150 GeV). Main jet kinematics are **ungroomed**. Designed for boosted/high pT jet studies.                                |
 
-**NB** DeepCSV, combinedSecondaryVertex, combinedSecondaryVertexMVA is only valid on CHS jets. For PUPPI jets, we take direct from MiniAOD, so be aware. Whilst there may be values, they may not be useful (BTV POG don't support PUPPI jets currently).
+**NB** DeepCSV, combinedSecondaryVertices, and combinedSecondaryVerticesMVA are only valid on CHS jets - BTV POG don't support PUPPI jets (as of last edit). For all jets we take those values from MiniAOD - these may or may not be sensible or valid. For 2016v2 datasets, we recalculate those values ourselves, since they were not in MiniAOD originally.
+
 
 # GenJet Collections
 
