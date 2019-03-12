@@ -4,7 +4,7 @@ There are a number of inescapable shortcomings in the RunII_102X_v* branch. Some
 
 - DeepCSV, combinedSecondaryVertices, and combinedSecondaryVerticesMVA are only valid on CHS jets - BTV POG don't support PUPPI jets (as of last edit). For all jets we take those values from MiniAOD - these may or may not be sensible or valid. For 2016v2 datasets, we recalculate those values ourselves, since they were not in MiniAOD originally.
 
-- Won't compile under OS7/ES7. No obvious reason why.
+- Won't compile under OS7/EL7 (only affect users on `naf-cms-el7.desy.de` machines). No obvious reason why. NB OS7 = CERN term, EL7 = DESY term.
 
 ## MC-specific
 
