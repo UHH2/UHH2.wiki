@@ -1,8 +1,10 @@
 There are a number of inescapable shortcomings in the RunII_102X_v* branch. Some have workarounds, some are only specific to certain situations:
 
-## Affects both data & MC
+## General/affects both data & MC
 
 - DeepCSV, combinedSecondaryVertices, and combinedSecondaryVerticesMVA are only valid on CHS jets - BTV POG don't support PUPPI jets (as of last edit). For all jets we take those values from MiniAOD - these may or may not be sensible or valid. For 2016v2 datasets, we recalculate those values ourselves, since they were not in MiniAOD originally.
+
+- Won't compile under OS7/ES7. No obvious reason why.
 
 ## MC-specific
 
