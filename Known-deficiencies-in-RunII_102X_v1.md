@@ -6,6 +6,8 @@ There are a number of inescapable shortcomings in the RunII_102X_v* branch. Some
 
 - Pileup ID in `Jet` & `TopJet` collections only makes sense for 2016v2 samples. For other years it is not the official one (since it doesn't exist yet)
 
+- Constituents (daughters) of PUPPI jets must first have their PUPPI weight applied before being used in a calculation. This is easily done by: `pfpart.v4() * pfpart.puppiWeight()`. See [ExampleModuleJetConstituents](https://github.com/UHH2/UHH2/blob/RunII_102X_v1/examples/src/ExampleModuleJetConstituents.cxx)
+
 - Won't compile under OS7/EL7 (only affect users on `naf-cms-el7.desy.de` machines). No obvious reason why. NB OS7 = CERN term, EL7 = DESY term.
 
 ## MC-specific
