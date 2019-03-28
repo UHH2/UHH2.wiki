@@ -31,7 +31,8 @@ Inspect output Ntuple.root file with root TBrowser. Does it contain any events? 
 # 3. Select sample from the list
 The list of commonly used samples is collected here:
 https://docs.google.com/spreadsheets/d/19LSGDYDcXwhwowhub_-dIHpalkSmkYABOnRDSRnj38U/edit#gid=0
-Please mark sample you are going to process with your name in column C
+
+**Please mark sample you are going to process with your name in column C of the table!**
 
 # 4. Configure crab job
 The template of crab config is stored as $UHH2/scripts/crab/crab_template.py 
