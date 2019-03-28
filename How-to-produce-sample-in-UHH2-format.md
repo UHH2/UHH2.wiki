@@ -71,4 +71,6 @@ python readaMCatNloEntries.py 10 MC_SampleNickName.xml False
 The last parameter ensures counting of weighted events (important for Madgraph, amc@NLO, etc). 
 
 # 7. Make xml file available for the group
-Push xml file to the repository, create PR on github.
+We store xml files with processed datasets in $UHH2/common/datasets/RunII_102X_v1/. Please note that samples for different years are stored in folders according to year tag and move your xml file in respective folder, i.e $UHH2/common/datasets/RunII_102X_v1/2018/ for 2018 MC.
+
+Finally you can push xml file to the repository and create PR on github. If you commit only xml files, do not forget to use `[ci skip]` in the comment of the PR to skip the detailed automated tests of the PR.
