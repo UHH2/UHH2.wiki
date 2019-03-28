@@ -1,6 +1,8 @@
 For the analysis with UHH2 framework, one needs ntuples in UHH2 format. 
 Such sample can be produced following just few steps described below. The instructions are written for UHH2:RunII_102X_v1 branch, but should work for earlier/later branches too.
- 
+
+If there are any errors or unclear parts in these instructions please contact Robin or Anastasia (or edit it yourself)
+
 # 1. Install CMSSW+UHH2+SFrame
 
 Please follow detailed instruction:
