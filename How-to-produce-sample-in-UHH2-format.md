@@ -40,7 +40,7 @@ The template of crab config is stored as $UHH2/scripts/crab/crab_template.py
 For sure you would like to modify DAS name of the sample(s):
 https://github.com/UHH2/UHH2/blob/RunII_102X_v1/scripts/crab/crab_template.py#L15
 
-And maybe also number of events per one crab jobs. 
+And maybe also number of events per one job. 
 In general it isn't recommended to process too many events in one job. We recommend to stay below 16000 events. This parameter can be modified here: 
 https://github.com/UHH2/UHH2/blob/RunII_102X_v1/scripts/crab/crab_template.py#L50
 
