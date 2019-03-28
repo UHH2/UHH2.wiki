@@ -97,4 +97,4 @@ We store XML files with processed datasets in [`UHH2/common/datasets/RunII_102X_
 Finally you can add, commit, & push your new XML file(s) to your repository, and create a Pull Request (PR) on github. If you commit only XML files, please use `[ci skip]` in the comment of the PR to skip the detailed automated tests of the PR. Please do not commit _both_ new XML files & code changes in the same PR, do them as separate PRs.
 
 # 9. Update the spreadsheet
-Please update the spreadsheet with the number of events. The lumi column will automatically be updated.
+Please update the spreadsheet with the number of events you got in step 7. The lumi column will automatically be updated.
