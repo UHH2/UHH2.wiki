@@ -22,10 +22,10 @@ With such set up any changes you wish to propagate to the main repository, e.g x
 # 2. Run local check
 
 After successful compilation, make sure everything is working as expected, following command below:
-
-`cd $UHH2/core/python/`
-`cmsRun ntuplewriter_mc_2018.py`
-
+```
+cd $UHH2/core/python/
+cmsRun ntuplewriter_mc_2018.py
+```
 
 # 3. Select sample from the list
 
