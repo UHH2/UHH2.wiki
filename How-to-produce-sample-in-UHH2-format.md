@@ -36,6 +36,7 @@ Please mark sample you are going to process with your name in column C of the ta
 
 # 4. Configure crab job
 The template of crab config is stored as $UHH2/scripts/crab/crab_template.py 
+
 For sure you would like to modify DAS name of the sample(s):
 https://github.com/UHH2/UHH2/blob/RunII_102X_v1/scripts/crab/crab_template.py#L15
 
