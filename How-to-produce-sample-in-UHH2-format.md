@@ -1,5 +1,5 @@
 For the analysis with UHH2 framework, one needs ntuples in UHH2 format. 
-Such sample can be produce following just few steps described below. The instruction is written for UHH2:RunII_102X_v1 branch.
+Such sample can be produce following just few steps described below. The instruction is written for UHH2:RunII_102X_v1 branch, but should work for earlier/later branch too.
  
 # 1. Install CMSSW+UHH2+SFrame
 
@@ -26,14 +26,47 @@ After successful compilation, make sure everything is working as expected, follo
 cd $UHH2/core/python/
 cmsRun ntuplewriter_mc_2018.py
 ```
+Inspect output Ntuple.root file with root TBrowser. Does it contain any events? Are branches filled? 
 
 # 3. Select sample from the list
+The list of commonly used samples is collected here:
+https://docs.google.com/spreadsheets/d/19LSGDYDcXwhwowhub_-dIHpalkSmkYABOnRDSRnj38U/edit#gid=0
+Please mark sample you are going to process with your name in column C
 
 # 4. Configure crab job
+The template of crab config is stored as $UHH2/scripts/crab/crab_template.py 
+For sure you would like to modify DAS name of the sample(s):
+https://github.com/UHH2/UHH2/blob/RunII_102X_v1/scripts/crab/crab_template.py#L15
+
+And maybe also number of events per one crab jobs. 
+In general it isn't recommended to process too many events in one job. We recommend to stay below 16000 events. This parameter can be modified here: 
+https://github.com/UHH2/UHH2/blob/RunII_102X_v1/scripts/crab/crab_template.py#L50
+
+# 5. Submission of crab jobs
+The jobs are running on Grid, so before submitting them make sure voms is set, etc:
+```
+source /cvmfs/cms.cern.ch/crab3/crab.sh
+voms-proxy-init -voms cms 79:00
+export export X509_USER_PROXY=/tmp/x509up_u26160
+```
+The next step is submittion:
+```
+./multicrab.py -s crab_template.py
+```
 
 # 5. Create xml file
+After all jobs are successfully done, you should create xml list of the output files:
+```
+cd $UHH2/scripts/crab/
+./create_dataset_xmlfile.py "/pnfs/desy.de/cms/tier2/store/user/YOURCERNNAME/PATHtoOUTPUT" MC_SampleNickName.xml
+```
 
 # 6. Count number of (weighted) events
+```
+cd $UHH2/scripts/crab/
+python readaMCatNloEntries.py 10 MC_SampleNickName.xml False
+```
+The last parameter to count weighted events (Madgraph, amc@NLO, etc). 
 
 # 7. Make xml file available for the group
 Push xml file to the repository, create PR on github.
