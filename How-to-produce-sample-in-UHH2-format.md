@@ -6,7 +6,7 @@ Such sample can be produce following just few steps described below. The instruc
 Please follow detailed instruction:
 https://github.com/UHH2/UHH2/wiki/Installing,-Compiling,-Ntuples-(RunII-2016,17,-18-datasets-in-CMSSW_10_2_X-v1)
 
-It is recommended to fork UHH2 repository first and create copy of RunII_102X_v1 branch in your UHH2 version, instead of using copy of central repository. I.e modify install script:
+It is recommended to fork UHH2 repository first and create copy of RunII_102X_v1 branch in your UHH2 version, instead of using copy of central repository. i.e modify install script:
 https://github.com/UHH2/UHH2/blob/RunII_102X_v1/scripts/install.sh#L136
 With something like this:
 ```
