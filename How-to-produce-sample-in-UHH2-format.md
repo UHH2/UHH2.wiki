@@ -49,7 +49,7 @@ The jobs are running on Grid, so before submitting them make sure voms is set, e
 ```
 source /cvmfs/cms.cern.ch/crab3/crab.sh
 voms-proxy-init -voms cms 79:00
-export export X509_USER_PROXY=/tmp/x509up_u26160
+export X509_USER_PROXY=/tmp/x509up_u26160
 ```
 The next step is submittion:
 ```
