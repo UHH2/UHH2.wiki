@@ -68,7 +68,7 @@ cd $UHH2/scripts/crab/
 cd $UHH2/scripts/crab/
 python readaMCatNloEntries.py 10 MC_SampleNickName.xml False
 ```
-The last parameter to count weighted events (Madgraph, amc@NLO, etc). 
+The last parameter ensures counting of weighted events (important for Madgraph, amc@NLO, etc). 
 
 # 7. Make xml file available for the group
 Push xml file to the repository, create PR on github.
