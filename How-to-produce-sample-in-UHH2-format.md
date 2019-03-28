@@ -1,9 +1,19 @@
 For the analysis with UHH2 framework, one needs ntuples in UHH2 format. 
-Such sample can be produce following steps described below. The instruction is written for 10_2_X UHH2 branch, however should work for later versions too.
+Such sample can be produce following just few steps described below. The instruction is written for UHH2:RunII_102X_v1 branch.
  
 # 1. Install CMSSW+UHH2+SFrame
 
+Please follow detailed instruction below:
+https://github.com/UHH2/UHH2/wiki/Installing,-Compiling,-Ntuples-(RunII-2016,17,-18-datasets-in-CMSSW_10_2_X-v1)
+It is recommended to fork UHH2 repository first and create copy of RunII_102X_v1 branch in your UHH2 version, instead of using copy of central repository. With such set up any changes you wish to propagate to the main repository, e.g xml files of freshly produced dataset, can be easily done with Pull Request (PR).
+
 # 2. Run local check
+
+After successful compilation, make sure everything is working as expected, following command below:
+
+> cd $UHH2/core/python/
+> cmsRun ntuplewriter_mc_2018.py
+
 
 # 3. Select sample from the list
 
