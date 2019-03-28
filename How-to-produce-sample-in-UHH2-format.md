@@ -1,16 +1,16 @@
 For the analysis with UHH2 framework, one needs ntuples in UHH2 format. 
-Such sample can be produce following just few steps described below. The instruction is written for UHH2:RunII_102X_v1 branch, but should work for earlier/later branch too.
+Such sample can be produced following just few steps described below. The instructions are written for UHH2:RunII_102X_v1 branch, but should work for earlier/later branches too.
  
 # 1. Install CMSSW+UHH2+SFrame
 
 Please follow detailed instruction:
-https://github.com/UHH2/UHH2/wiki/Installing,-Compiling,-Ntuples-(RunII-2016,17,-18-datasets-in-CMSSW_10_2_X-v1)
+[Installing, Compiling, Ntuples (RunII 2016,17,18 datasets in CMSSW_10_2_X v1)](https://github.com/UHH2/UHH2/wiki/Installing,-Compiling,-Ntuples-(RunII-2016,17,-18-datasets-in-CMSSW_10_2_X-v1))
 
 It is recommended to fork UHH2 repository first and create copy of RunII_102X_v1 branch in your UHH2 version, instead of using copy of central repository. i.e modify install script:
-https://github.com/UHH2/UHH2/blob/RunII_102X_v1/scripts/install.sh#L136
+[scripts/install.sh#L136](https://github.com/UHH2/UHH2/blob/RunII_102X_v1/scripts/install.sh#L136)
 With something like this:
 ```
-git clone https://github.com/YOURGITHABNAME/UHH2.git                                                                                                             
+git clone https://github.com/YOURGITHUBNAME/UHH2.git                                                                                                             
 cd UHH2                                                                                                                                                                    
 git remote add upstreamUHH2 https://github.com/UHH2/UHH2.git
 git fetch upstreamUHH2
@@ -19,58 +19,82 @@ git checkout upstreamUHH2/RunII_102X_v1 -b myRunII_102X_v1_production
 
 With such set up any changes you wish to propagate to the main repository, e.g xml files of freshly produced dataset, can be easily done with Pull Request (PR).
 
+If you have already checked out the repository, you should pull any recent changes from the main UHH2 remote (`upstreamUHH2` in the above instructions) and recompile.
+
 # 2. Run local check
 
 After successful compilation, make sure everything is working as expected, following command below:
 ```
-cd $UHH2/core/python/
+cd UHH2/core/python/
 cmsRun ntuplewriter_mc_2018.py
 ```
-Inspect output Ntuple.root file with root TBrowser. Does it contain any events? Are branches filled? 
+Inspect the output Ntuple.root file with a `TBrowser` in ROOT. Does it contain any events? Are branches filled? 
 
 # 3. Select sample from the list
 The list of commonly used samples is collected here:
 https://docs.google.com/spreadsheets/d/19LSGDYDcXwhwowhub_-dIHpalkSmkYABOnRDSRnj38U/edit#gid=0
 
-Please mark sample you are going to process with your name in column C of the table **before** submitting jobs!
+Please mark the sample(s) you are going to process with your name in column C of the table **before** submitting jobs!
 
-# 4. Configure crab job
-The template of crab config is stored as $UHH2/scripts/crab/crab_template.py 
+# 4. Configure CRAB job
+The template of crab config is stored in [`UHH2/scripts/crab/crab_template.py`](https://github.com/UHH2/UHH2/blob/RunII_102X_v1/scripts/crab/crab_template.py)
 
-For sure you would like to modify DAS name of the sample(s):
-https://github.com/UHH2/UHH2/blob/RunII_102X_v1/scripts/crab/crab_template.py#L15
+You **must** change / check the following:
 
-And maybe also number of events per one job. 
-In general it isn't recommended to process too many events in one job. We recommend to stay below 16000 events. This parameter can be modified here: 
-https://github.com/UHH2/UHH2/blob/RunII_102X_v1/scripts/crab/crab_template.py#L50
+- the DAS name of the sample(s) specified by `inputDatasets` variable: [scripts/crab/crab_template.py#L15](https://github.com/UHH2/UHH2/blob/RunII_102X_v1/scripts/crab/crab_template.py#L15)
 
-# 5. Submission of crab jobs
-The jobs are running on Grid, so before submitting them make sure voms is set, etc:
+- the config file used, specified by `config.JobType.psetName`. There should already exist specific configs for processing 2016/17/18 for data/MC in the `UHH2/core/python` directory. There are also configs for running with jet constituents stored. This parameter can be modified here: [scripts/crab/crab_template.py#L44](https://github.com/UHH2/UHH2/blob/RunII_102X_v1/scripts/crab/crab_template.py#L44)
+
+- the events per job, specified by `config.Data.unitsPerJob`. In general it isn't recommended to process too many events in one job. We recommend about 16000 events. As a rule of thumb, it processes ~ 4000 events/hour. Note that CRAB has a maximum of 10K jobs per dataset. This parameter can be modified here: 
+[scripts/crab/crab_template.py#L50](https://github.com/UHH2/UHH2/blob/RunII_102X_v1/scripts/crab/crab_template.py#L50)
+
+**NB** you do not have to modify the other parameters, they should all work fine. In particular, the `maxMemoryMB` is set somewhat large on purpose, since our jobs are somewhat RAM-hungry.
+
+# 5. Submission of CRAB jobs
+The jobs will be run on the Grid, so before submitting them make sure voms is set, etc:
 ```
 source /cvmfs/cms.cern.ch/crab3/crab.sh
 voms-proxy-init -voms cms 79:00
 export X509_USER_PROXY=/tmp/x509up_u26160
 ```
-The next step is submittion:
+The next step is submission:
 ```
+cd UHH2/scripts/crab
 ./multicrab.py -s crab_template.py
 ```
 
-# 5. Create xml file
-After all jobs are successfully done, you should create xml list of the output files:
+You can then check their status either via `crab status -d xxx`, or the Dashboard webpage (see link in `crab status -d xxx`).
+
+**DATA**: try to ensure **all** jobs are completed - data is sacred!
+
+**MC**: 1 or 2 failed jobs are acceptable
+
+## 5b. Problems with CRAB jobs
+
+CRAB jobs sometimes run perfectly; sometimes they fail. If they fail, you should carefully check the job logs first! **Do not blindly resubmit jobs without first checking the job log**
+
+In the event of CRAB-related issues, e.g. FileReadErrors, this is often solved by `crab resubmit`.
+
+However, errors such as MissingFileError, Segmentation Faults, too much RSS used, Wall Clock Time Limit, etc, these are errors in our setup and must be fixed by us. **Please inform Robin or Anastasia, or log a Github Issue, if that happens - they are not expected.**
+
+# 6. Create XML file
+After all jobs are successfully done, you should create an XML file for each dataset with a list of the output files:
 ```
 cd $UHH2/scripts/crab/
 ./create_dataset_xmlfile.py "/pnfs/desy.de/cms/tier2/store/user/YOURCERNNAME/PATHtoOUTPUT" MC_SampleNickName.xml
 ```
 
-# 6. Count number of (weighted) events
+# 7. Count number of (weighted) events
 ```
 cd $UHH2/scripts/crab/
 python readaMCatNloEntries.py 10 MC_SampleNickName.xml False
 ```
-The last parameter ensures counting of weighted events (important for Madgraph, amc@NLO, etc). 
+The last parameter ensures counting of weighted events (important for Madgraph, amc@NLO, Powheg, etc). 
 
-# 7. Make xml file available for the group
-We store xml files with processed datasets in $UHH2/common/datasets/RunII_102X_v1/. Please note that samples for different years are stored in folders according to year tag and move your xml file in respective folder, i.e $UHH2/common/datasets/RunII_102X_v1/2018/ for 2018 MC.
+# 8. Make XML file available for the group
+We store XML files with processed datasets in [`UHH2/common/datasets/RunII_102X_v1/`](https://github.com/UHH2/UHH2/tree/RunII_102X_v1/common/datasets/RunII_102X_v1). Please note that samples for different years are stored in folders according to year tag: ensure your xml file is in the respective folder, e.g. `$UHH2/common/datasets/RunII_102X_v1/2018/` for 2018 MC.
 
-Finally you can push xml file to the repository and create PR on github. If you commit only xml files, do not forget to use `[ci skip]` in the comment of the PR to skip the detailed automated tests of the PR.
+Finally you can add, commit, & push your new XML file(s) to your repository, and create a Pull Request (PR) on github. If you commit only XML files, please use `[ci skip]` in the comment of the PR to skip the detailed automated tests of the PR. Please do not commit _both_ new XML files & code changes in the same PR, do them as separate PRs.
+
+# 9. Update the spreadsheet
+Please update the spreadsheet with the number of events. The lumi column will automatically be updated.
