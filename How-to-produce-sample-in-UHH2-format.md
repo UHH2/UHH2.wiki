@@ -21,7 +21,9 @@ git checkout upstreamUHH2/RunII_102X_v1 -b myRunII_102X_v1_production
 
 With such set up any changes you wish to propagate to the main repository, e.g xml files of freshly produced dataset, can be easily done with Pull Request (PR).
 
-If you have already checked out the repository, you should pull any recent changes from the main UHH2 remote (`upstreamUHH2` in the above instructions) and recompile.
+## 1b. I've already got the code
+
+If you have already checked out the repository, you should pull any recent changes from the main UHH2 remote (`upstreamUHH2` in the above instructions) and recompile - best is to first `make clean && scram b clean` then `make`.
 
 # 2. Run local check
 
