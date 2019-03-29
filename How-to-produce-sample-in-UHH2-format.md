@@ -94,7 +94,7 @@ cd $UHH2/scripts/crab/
 python readaMCatNloEntries.py 10 MC_SampleNickName.xml False
 ```
 The last parameter ensures counting of weighted events (important for Madgraph, amc@NLO, Powheg, etc). 
-Please put number of (weighted) events to column G of the samples table: 
+Please put number of (weighted) events to column G of the spreadsheet: 
 https://docs.google.com/spreadsheets/d/19LSGDYDcXwhwowhub_-dIHpalkSmkYABOnRDSRnj38U/edit#gid=0&range=G:G
 
 
