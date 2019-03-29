@@ -49,7 +49,7 @@ You **must** change / check the following:
 
 - the config file used, specified by `config.JobType.psetName`. There should already exist specific configs for processing 2016/17/18 for data/MC in the `UHH2/core/python` directory. There are also configs for running with jet constituents stored. This parameter can be modified here: [scripts/crab/crab_template.py#L44](https://github.com/UHH2/UHH2/blob/RunII_102X_v1/scripts/crab/crab_template.py#L44)
 
-- the events per job, specified by `config.Data.unitsPerJob`. In general it isn't recommended to process too many events in one job. We recommend about 16000 events. As a rule of thumb, it processes ~ 4000 events/hour. Note that CRAB has a maximum of 10K jobs per dataset. This parameter can be modified here: 
+- the events per job, specified by `config.Data.unitsPerJob`. In general it isn't recommended to process too many events in one job. We recommend about 16000 events, although for very large samples you may want to increase this to avoid having too many jobs overall (it is more efficient to have fewer longer running jobs rather than many very short jobs, the latter tends to put you further down in the queue). As a rule of thumb, it processes ~ 4000 events/hour. Note that CRAB has a maximum of 10K jobs per dataset. This parameter can be modified here: 
 [scripts/crab/crab_template.py#L50](https://github.com/UHH2/UHH2/blob/RunII_102X_v1/scripts/crab/crab_template.py#L50)
 
 **NB** you do not have to modify the other parameters, they should all work fine. In particular, the `maxMemoryMB` is set somewhat large on purpose, since our jobs are somewhat RAM-hungry.
