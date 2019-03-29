@@ -71,7 +71,7 @@ You can then check their status either via `crab status -d xxx`, or the Dashboar
 
 **DATA**: try to ensure **all** jobs are completed - data is sacred!
 
-**MC**: 1 or 2 failed jobs are acceptable
+**MC**: 1 or 2 failed jobs (<1%) are acceptable 
 
 ## 5b. Problems with CRAB jobs
 
@@ -94,6 +94,9 @@ cd $UHH2/scripts/crab/
 python readaMCatNloEntries.py 10 MC_SampleNickName.xml False
 ```
 The last parameter ensures counting of weighted events (important for Madgraph, amc@NLO, Powheg, etc). 
+Please put number of (weighted) events to column G of the samples table: 
+https://docs.google.com/spreadsheets/d/19LSGDYDcXwhwowhub_-dIHpalkSmkYABOnRDSRnj38U/edit#gid=0&range=G:G
+
 
 # 8. Make XML file available for the group
 We store XML files with processed datasets in [`UHH2/common/datasets/RunII_102X_v1/`](https://github.com/UHH2/UHH2/tree/RunII_102X_v1/common/datasets/RunII_102X_v1). Please note that samples for different years are stored in folders according to year tag: ensure your xml file is in the respective folder, e.g. `$UHH2/common/datasets/RunII_102X_v1/2018/` for 2018 MC.
