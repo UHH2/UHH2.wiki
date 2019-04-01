@@ -84,13 +84,13 @@ However, errors such as MissingFileError, Segmentation Faults, too much RSS used
 # 6. Create XML file
 After all jobs are successfully done, you should create an XML file for each dataset with a list of the output files:
 ```
-cd $UHH2/scripts/crab/
+cd UHH2/scripts/crab/
 ./create_dataset_xmlfile.py "/pnfs/desy.de/cms/tier2/store/user/YOURCERNNAME/PATHtoOUTPUT" MC_SampleNickName.xml
 ```
 
 # 7. Count number of (weighted) events
 ```
-cd $UHH2/scripts/crab/
+cd UHH2/scripts/crab/
 python readaMCatNloEntries.py 10 MC_SampleNickName.xml False
 ```
 The last parameter ensures counting of weighted events (important for Madgraph, amc@NLO, Powheg, etc). 
