@@ -67,7 +67,7 @@ cd UHH2/scripts/crab
 ./multicrab.py -s crab_template.py
 ```
 
-You can then check their status either via `crab status -d xxx`, or the Dashboard webpage (see link in `crab status -d xxx`).
+You can then check their status either via `crab status -d crab_Test/xxx`, `./multicrab.py --status xxx`, or the Dashboard webpage (see link in `crab status -d xxx`).
 
 **DATA**: try to ensure **all** jobs are completed - data is sacred!
 
