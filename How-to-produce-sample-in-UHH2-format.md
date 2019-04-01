@@ -81,6 +81,8 @@ In the event of CRAB-related issues, e.g. FileReadErrors, this is often solved b
 
 However, errors such as MissingFileError, Segmentation Faults, too much RSS used, Wall Clock Time Limit, etc, these are errors in our setup and must be fixed by us. **Please inform Robin or Anastasia, or log a Github Issue, if that happens - they are not expected.**
 
+If something doesn't work, please ask us first than posting on the Hypernews - it may be an easy fix, or something specific to out framework code.
+
 # 6. Create XML file
 After all jobs are successfully done, you should create an XML file for each dataset with a list of the output files:
 ```
