@@ -58,8 +58,8 @@ You **must** change / check the following:
 The jobs will be run on the Grid, so before submitting them make sure voms is set, etc:
 ```
 source /cvmfs/cms.cern.ch/crab3/crab.sh
-voms-proxy-init -voms cms 79:00
-export X509_USER_PROXY=/tmp/x509up_u26160
+voms-proxy-init -voms cms --valid 79:00
+# If you have certificate difficulties, maybe worth trying: export X509_USER_PROXY=/tmp/x509up_u26160
 ```
 The next step is submission:
 ```
