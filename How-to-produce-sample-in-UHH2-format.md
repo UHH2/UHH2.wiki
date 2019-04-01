@@ -97,6 +97,7 @@ The last parameter ensures counting of weighted events (important for Madgraph, 
 Please put number of (weighted) events to column G of the spreadsheet: 
 https://docs.google.com/spreadsheets/d/19LSGDYDcXwhwowhub_-dIHpalkSmkYABOnRDSRnj38U/edit#gid=0&range=G:G
 
+NB if you are using weighted events, this will take a while. In the above command, it uses 10 parallel processes to do the counting - please modify this appropriately, being respectful of other users on the machine.
 
 # 8. Make XML file available for the group
 We store XML files with processed datasets in [`UHH2/common/datasets/RunII_102X_v1/`](https://github.com/UHH2/UHH2/tree/RunII_102X_v1/common/datasets/RunII_102X_v1). Please note that samples for different years are stored in folders according to year tag: ensure your xml file is in the respective folder, e.g. `$UHH2/common/datasets/RunII_102X_v1/2018/` for 2018 MC.
