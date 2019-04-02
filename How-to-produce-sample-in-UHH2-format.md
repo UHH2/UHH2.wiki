@@ -89,6 +89,8 @@ After all jobs are successfully done, you should create an XML file for each dat
 cd UHH2/scripts/crab/
 ./create_dataset_xmlfile.py "/pnfs/desy.de/cms/tier2/store/user/YOURCERNNAME/PATHtoOUTPUT" MC_SampleNickName.xml
 ```
+SampleNickName is Short name of your choice, just do not forget to write it down in column D of the spreadsheet:
+https://docs.google.com/spreadsheets/d/19LSGDYDcXwhwowhub_-dIHpalkSmkYABOnRDSRnj38U/edit#gid=0&range=D:D
 
 # 7. Count number of (weighted) events
 ```
