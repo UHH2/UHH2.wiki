@@ -43,6 +43,7 @@ These are implemented as WP_LOOSE_CHS, WP_TIGHT_CHS, WP_LOOSE_PUPPI, WP_TIGHT_PU
 * Make sure all MET filters from [JetMET recommendation](https://twiki.cern.ch/twiki/bin/view/CMS/MissingETOptionalFiltersRun2#Analysis_Recommendations_for_ana) are applied
 * Note that flag for "ECAL bad calibration filter update" as recommended in Dec.18 is stored in out ntuples as separate variables. One can access it via EcalBadCalibSelection:
 ` metfilters_selection->add<EcalBadCalibSelection>("EcalBadCalibSelection");`
+* ✅ MET filters in `CommonModules` has been updated for the various years
 
 **MUONS**
 
