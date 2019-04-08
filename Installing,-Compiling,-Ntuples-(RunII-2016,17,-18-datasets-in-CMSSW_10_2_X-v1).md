@@ -21,6 +21,10 @@ wget https://raw.githubusercontent.com/UHH2/UHH2/RunII_102X_v1/scripts/install.s
 source install.sh
 ```
 
+**For csh users:** use the `install.csh` script instead
+
+**For zsh users:** not tested! ⚠️ Currently the `sed` commands don't work properly 
+
 If this exceeds your quota, do 
 ```
 export CMSSW_GIT_REFERENCE=<DIRECTORY_WITH_ENOUGH_SPACE>/cmssw.git
