@@ -95,9 +95,9 @@ https://docs.google.com/spreadsheets/d/19LSGDYDcXwhwowhub_-dIHpalkSmkYABOnRDSRnj
 # 7. Count number of (weighted) events
 ```
 cd UHH2/scripts/crab/
-python readaMCatNloEntries.py 10 MC_SampleNickName.xml False
+python readaMCatNloEntries.py 10 MC_SampleNickName.xml True
 ```
-The last parameter set as `False` ensures counting of weighted events (important for Madgraph, amc@NLO, Powheg, etc). If you know that all event weights are == 1, then use `True` instead for faster processing.
+The last parameter set as `False` ensures counting of weighted events (important for amc@NLO). If you know that all event weights are == 1, then use `True` instead for faster processing.
 
 Please put number of (weighted) events to column G of the spreadsheet: 
 https://docs.google.com/spreadsheets/d/19LSGDYDcXwhwowhub_-dIHpalkSmkYABOnRDSRnj38U/edit#gid=0&range=G:G
