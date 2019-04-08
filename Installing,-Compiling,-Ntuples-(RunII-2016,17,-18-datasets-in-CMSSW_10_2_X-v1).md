@@ -23,7 +23,7 @@ source install.sh
 
 **For csh users:** use the `install.csh` script instead
 
-**For zsh users:** not tested! ⚠️ Currently the `sed` commands don't work properly 
+**For zsh users:** not tested! ❌  Currently the `sed` commands don't work properly 
 
 If this exceeds your quota, do 
 ```
