@@ -10,11 +10,24 @@ Here we list changes should be done on analysis level:
 
 **GENERAL**
 
-* Make use of year tag to implement 2016/2017/2018 specific parts
+* To ensure year-specific changes are passed in correctly, you should include the the "year" in the `Version` parameter in your XML file, e.g.
 
-Tag is stored per event and not visible in constructor of classes. One can add year in "Version" parameter of xml file, which is accessible via context (uhh2::Context ctx) as "dataset_version". 
-Example:
+```<InputData Lumi="1" NEventsMax="-1" Type="MC" Version="TTbar_2018" Cacheable="False">```
+
+This is accessible via the central `uhh2::Context` object, e.g.:
+
 `bool is2017 = (ctx.get("dataset_version").find("2017") != std::string::npos);`
+
+* **Better**: one can also use central enums to do this for you: see the `extract_year()` function in `common/include/Utils.h`, along with the enum class `Year`. This can then be used:
+
+```
+Year year = extract_year(ctx);
+if (year != Year::is2016v2) {
+  ...
+} else if (year == Year::is2018) {
+  ...
+}
+```
 
 
 **JETS** (not substructure)
@@ -46,16 +59,16 @@ These are implemented as WP_LOOSE_CHS, WP_TIGHT_CHS, WP_LOOSE_PUPPI, WP_TIGHT_PU
 * ✅ MET filters in `CommonModules` has been updated for the various years
 
 **MUONS**
+* :warning: IDs in `MuonIds.h/cxx` have **not** been checked - prefer the builtin `Selector`
 
 **ELECTRONS**
 * Might be useful: [EGamma summary talk at CMS week Dec18](https://indico.cern.ch/event/777545/contributions/3234587/attachments/1766655/2868714/micheli_EG_cmsweek_20181206_4.pdf)
 * Make sure 2016 uses Summer16 and 2017 uses Fall17 electronID
-* Note: cutBasedElectronID without isolation is not checked!
+* ⚠️ Note: cutBasedElectronID without isolation is not checked!
 
 
 **TRIGGER**
 
-* Add in year-specific MET filters (like extra EE one for 2017)
 * Add UHH2 module to do L1Prefiring weights a la the main recipe so we can reapply them if necessary (only if we store photons. unlikely weights will change)
 
 
