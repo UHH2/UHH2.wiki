@@ -23,7 +23,7 @@ source install.sh
 
 **For csh users:** use the `install.csh` script instead
 
-**For zsh users:** not tested! ❌  Currently the `sed` commands don't work properly 
+**For zsh users:** should work OK so long as you `source install.sh` 
 
 If this exceeds your quota, do 
 ```
@@ -35,19 +35,24 @@ Alternatively, execute all the steps given in the `install.sh` script one after 
 
 # Compiling
 
-Before compiling, make sure to set up CMSSW (do `cmsenv` in `CMSSW_10_2_*/src`) and SFrame (do `source setup.sh` in the `SFrame` directory), if not already done before. 
+Immediately after running the install script, assuming you are now in `CMSSW_*/src/`:
+
+```
+cmsenv
+cd ../../../SFrame
+source setup.sh
+make -j4
+cd ../CMSSW_*/src/UHH2
+make -j9
+```
 
 **NB:** each time you log back in, you need to run **both** `cmsenv` **and** `source setup.sh`.
 
-NB2: FastJet should have already been compiled when `install.sh` was run.
-
-### Compile SFrame
-
-Now you can compile the core SFrame package (with the same ROOT version as used in CMSSW). Go to the `SFrame` installation directory and type `make`.
-
-### Compile UHH2
+### Compilation info for SFrame & UHH2
 
 Before going on, it is important to realize that the UHH2 code has -- in general -- to be compiled twice: once for CMSSW and once for SFrame execution. This is because both packages have different dependencies and naming conventions; for example, the SFrame binaries will be placed in `$SFRAME_LIB_DIR`, while the CMSSW binaries are in `$CMSSW_BASE/lib/$SCRAM_ARCH`.
+
+Note that SFrame can only be compiled after you "activated" your CMSSW release with `cmsenv` - this is to get the correct ROOT, etc.
 
 Usually, all you need to do is go to the `UHH2` directory and type `make`. This will build both the code for SFrame and for CMSSW. To only build the code for SFrame use, execute
 ```
