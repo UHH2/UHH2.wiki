@@ -33,7 +33,18 @@ git push <name> <mybranch>
 
 where `<mybranch>` is the name of your branch with modifications.
 
-Then, go to the github interface and make a pull request for `UHH2/<refbranch>`, where `<refbranch>` is the brnach you want to merge into (e.g. `RunII_102X_v1`)
+Then, go to the github interface and make a pull request for `UHH2/<refbranch>`, where `<refbranch>` is the branch you want to merge into (e.g. `RunII_102X_v1`)
+
+Things you should observe when making a Pull Request:
+
+- Please put target branch name in title, e.g. `[102X] Fix blah`
+
+- Please write a **meaningful** Pull Request title & message (makes it far easier for person in charge of merging, and later on when something breaks)
+
+- By default, automated compilation and production & testing of ntuples is run:
+  - To only compile the code, and not make ntuples, add `[only compile]` to your Pull Request message
+  - To avoid any automation, e.g. for something that doesn't need compiling like XML files, add `[ci skip]` to your Pull Request message
+
 
 **OLD STUFF BELOW, to be update**
 
