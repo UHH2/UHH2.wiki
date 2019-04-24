@@ -67,6 +67,8 @@ Failure message from server:	Block xxxxxxxxxxxxxxxxxxxxxxxxxx contains more than
 				https://twiki.cern.ch/twiki/bin/view/CMSPublic/CRAB3FAQ
 ```
 
+For reference: https://twiki.cern.ch/twiki/bin/view/CMSPublic/CRAB3FAQ#crab_submit_fails_with_Block_AN1
+
 To solve this we need to split that dataset by # files instead. You should do this separately for each of the problematic datasets, since it requires a per-dataset configuration:
 
 - First look at the largest number of events / file. You can do this from the commandline e.g.:
