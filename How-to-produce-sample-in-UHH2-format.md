@@ -54,6 +54,46 @@ You **must** change / check the following:
 
 **NB** you do not have to modify the other parameters, they should all work fine. In particular, the `maxMemoryMB` is set larger than default on purpose, since our jobs are somewhat RAM-hungry.
 
+## 4b. CRAB jobs for datasets with > 100000 lumis
+
+The standard template will not work for datasets with > 100000 lumisections. Whilst it will submit, if you check for `crab status` it will say e.g.:
+
+```
+Failure message from server:	Block xxxxxxxxxxxxxxxxxxxxxxxxxx contains more than 100000 lumis.
+				This blows up CRAB server memory
+				CRAB can only split this by ignoring lumi information. You can do this
+				using FileBased split algorithm and avoiding any additional request
+				wich may cause lumi information to be looked up. See CRAB FAQ for more info:
+				https://twiki.cern.ch/twiki/bin/view/CMSPublic/CRAB3FAQ
+```
+
+To solve this we need to split that dataset by # files instead. You should do this separately for each of the problematic datasets, since it requires a per-dataset configuration:
+
+- First look at the largest number of events / file. You can do this from the commandline e.g.:
+
+```
+dasgoclient --query="file dataset=<DATASET NAME> | grep file.nevents" | sort -n
+```
+
+Note the last number, this is the largest number of events in a single file.
+Also have a look at the spread of values - typically a lot of files will have similar number of events per file.
+We need this to determine how many files per job we can process.
+
+- **Is this < 70000 events?** If so, you can do at least 1 file per job, since a default job runs for maximum 22 hours, and we do ~ 4000 events / hour. Using this, you can estimate how many files per job you need.
+
+- **Is this > 70000 events?** If so, we can only do 1 file per job, and will have to ask for longer runtime. This should be estimated as: `60 * largest events per file / 4000`
+
+- Modify the `crab_template.py` script:
+```
+config.Data.splitting = 'FileBased'
+config.Data.unitsPerJob = <files per job>
+```
+
+And if you need to ask for a longer runtime, add in:
+```
+config.JobType.maxJobRuntimeMin = <maximum runtime>
+```
+
 # 5. Submission of CRAB jobs
 The jobs will be run on the Grid, so before submitting them make sure voms is set, etc:
 ```
