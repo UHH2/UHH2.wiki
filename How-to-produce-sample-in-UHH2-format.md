@@ -81,7 +81,7 @@ We need this to determine how many files per job we can process.
 
 - **Is this < 70000 events?** If so, you can do at least 1 file per job, since a default job runs for maximum 22 hours, and we do ~ 4000 events / hour. Using this, you can estimate how many files per job you need.
 
-- **Is this > 70000 events?** If so, we can only do 1 file per job, and will have to ask for longer runtime. This should be estimated as: `60 * largest events per file / 4000`
+- **Is this > 70000 events?** If so, we can only do 1 file per job, and will have to ask for longer runtime. This should be estimated as: `60 * largest events per file / 4000`. Note that CRAB can only guarantee a maximum of 2750 minutes (~46 hours) so if it's larger than this, expect some job failures. 
 
 - Modify the `crab_template.py` script:
 ```
