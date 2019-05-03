@@ -30,7 +30,7 @@ if (year != Year::is2016v2) {
 ```
  * PU profile in 2017 samples
 
-Some 2017 samples were produced with bug in PU profile. There was attempt to fix it and re-do some samples (MINIAOD). Such samples contain RunIIFall17MiniAODv2-PU2017_12Apr2018**_new_pmx_**94X_mc2017 in the name. However production was stopped at some point due to higher priority of (at that time new) 2018 samples. Therefore for analysis of 2017 MC we recommend to check PU profile of each sample, especially if  miniAOD does not contain "new_pmx" 
+Some 2017 samples were produced with bug in PU profile. There was attempt to fix it and re-do some samples (MINIAOD). Such samples contain RunIIFall17MiniAODv2-PU2017_12Apr2018 **_new_pmx_** 94X_mc2017 in the name. However production was stopped at some point due to higher priority of (at that time new) 2018 samples. Therefore for analysis of 2017 MC we recommend to check PU profile of each sample, especially if  miniAOD does not contain "new_pmx" 
 
 **JETS** (not substructure)
 * Update JEC, make sure the most up to date JEC is used for 2016/2017/2018 and all are different
