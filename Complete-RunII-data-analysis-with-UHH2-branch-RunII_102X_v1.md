@@ -30,7 +30,7 @@ if (year != Year::is2016v2) {
 ```
  * PU profile in 2017 samples
 
-Some 2017 samples were produced with bug in PU profile. There was attempt to fix it and re-do some samples. Such samples contain **new_pmx** in the MINIOAD name. However production was stopped at some point due to higher priority of (at that time new) 2018 samples. Therefore for analysis of 2017 MC we recommend to check PU profile of each sample, especially if  miniAOD does not contain "new_pmx" 
+Some 2017 samples were produced with bug in PU profile. There was attempt to fix it and re-do some samples. Such samples contain **new_pmx** in the MINIOAD name. However production was stopped at some point due to higher priority of (at that time new) 2018 samples. Therefore for analysis of 2017 MC we recommend to check PU profile of each sample, especially if  miniAOD does not contain "new_pmx". If one checks the parent AODSIM dataset, if it has "PU2017" in its name, the PU profile was fixed. If it does not, it will be buggy and **must** be explicitly checked manually.
 
 **JETS** (not substructure)
 * Update JEC, make sure the most up to date JEC is used for 2016/2017/2018 and all are different
@@ -58,6 +58,7 @@ These are implemented as WP_LOOSE_CHS, WP_TIGHT_CHS, WP_LOOSE_PUPPI, WP_TIGHT_PU
 * Make sure all MET filters from [JetMET recommendation](https://twiki.cern.ch/twiki/bin/view/CMS/MissingETOptionalFiltersRun2#Analysis_Recommendations_for_ana) are applied
 * Note that flag for "ECAL bad calibration filter update" as recommended in Dec.18 is stored in out ntuples as separate variables. One can access it via EcalBadCalibSelection:
 ` metfilters_selection->add<EcalBadCalibSelection>("EcalBadCalibSelection");`
+* For 2016v2, the  Bad Muon filter was rerun, and stored as `Extra_BadPFMuonFilter` trigger flag. The Bad Charged Candidate is not currently recommended.
 * ✅ MET filters in `CommonModules` has been updated for the various years
 
 **MUONS**
