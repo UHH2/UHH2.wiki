@@ -54,9 +54,9 @@ You **must** change / check the following:
 
 **NB** you do not have to modify the other parameters, they should all work fine. In particular, the `maxMemoryMB` is set larger than default on purpose, since our jobs are somewhat RAM-hungry.
 
-## 4b. CRAB jobs for datasets with > 100000 lumis
+## 4b. CRAB jobs for MC datasets with > 100000 lumis bug
 
-The standard template will not work for datasets with > 100000 lumisections. Whilst it will submit, if you check for `crab status` it will say e.g.:
+The standard template will not work for buggy MC datasets with > 100000 lumisections in a block. Whilst it will submit, if you check for `crab status` it will say e.g.:
 
 ```
 Failure message from server:	Block xxxxxxxxxxxxxxxxxxxxxxxxxx contains more than 100000 lumis.
@@ -95,6 +95,8 @@ And if you need to ask for a longer runtime, add in:
 ```
 config.JobType.maxJobRuntimeMin = <maximum runtime>
 ```
+
+**N.B.** you should try using the standard template first! If that fails with the above error, then use this method. However, file-based splitting is very slow, and we normally have trouble processing all files within the time limit, so it is not the recommended method in general, only as a last resort. Additionally, `crab report` is broken for file-based splitting.
 
 # 5. Submission of CRAB jobs
 The jobs will be run on the Grid, so before submitting them make sure voms is set, etc:
