@@ -188,4 +188,4 @@ The above mentioned Twiki states that the cross section that you should use is t
 You may also have problem with `perl` if the `LANG` variables are not properly set. A fix for that is described in https://stackoverflow.com/questions/2499794/how-to-fix-a-locale-setting-warning-from-perl 
 
 # 10. Update the spreadsheet
-Please update the [spreadsheet here](https://docs.google.com/spreadsheets/d/19LSGDYDcXwhwowhub_-dIHpalkSmkYABOnRDSRnj38U/edit#gid=0) with the number of events you got in step 7. The lumi column will automatically be updated.
+Please update the [spreadsheet here](https://docs.google.com/spreadsheets/d/19LSGDYDcXwhwowhub_-dIHpalkSmkYABOnRDSRnj38U/edit#gid=0) with the number of events you got in step 7 and (for MC) with the cross section you obtained in step 9. The lumi column will automatically be updated.
