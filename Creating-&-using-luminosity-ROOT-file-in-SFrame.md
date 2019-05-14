@@ -10,6 +10,11 @@ Unfortunately, this must be passed in as a ROOT file.
 # Creating
 
 First, we need to output lumi info using the `brilcalc` tool, which is probably easiest done on LXPLUS. See http://cms-service-lumi.web.cern.ch/cms-service-lumi/brilwsdoc.html for install instructions.
+You can also used pre-installed version:
+```
+export PATH=$HOME/.local/bin:/cvmfs/cms-bril.cern.ch/brilconda/bin:$PATH
+```
+
 Do:
 
 ```
