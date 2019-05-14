@@ -183,7 +183,9 @@ When cloning the `genproduction` repository you will get an example `datasets.tx
 
 Please make sure that you are using the correct campaign.
 
-The above mentioned [Twiki](https://twiki.cern.ch/twiki/bin/viewauth/CMS/HowToGenXSecAnalyzer#Automated_scripts_to_compute_the)  states that the cross section that you should use is the one `After filter`.
+You may need to try the last step several times before it is working. When you will succeed it will print on the terminal something like `cmsRun genXsec_cfg.py inputFiles="/store/mc/RunIIAutumn18MiniAOD/ZJetsToQQ_HT400to600_qc19_4j_TuneCP5_13TeV-madgraphMLM-pythia8/MINIAODSIM/102X_upgrade2018_realistic_v15-v1/10000/7D8C8A93-5881-B245-833F-46A35C2F674E.root" maxEvents=1000000 2>&1 | tee xsec_ZJetsToQQ_HT400to600_qc19_4j_TuneCP5_13TeV-madgraphMLM-pythia8.log` 
+
+Copy and paste it to the terminal to obtain the cross section. The above mentioned [Twiki](https://twiki.cern.ch/twiki/bin/viewauth/CMS/HowToGenXSecAnalyzer#Automated_scripts_to_compute_the)  states that the cross section that you should use is the one `After filter`.
 
 You may also have problem with `perl` if the `LANG` variables are not properly set. A fix for that is described in [here](https://stackoverflow.com/questions/2499794/how-to-fix-a-locale-setting-warning-from-perl)
 
