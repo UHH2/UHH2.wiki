@@ -136,6 +136,8 @@ cd UHH2/scripts/crab/
 SampleNickName is Short name of your choice, just do not forget to write it down in column D of the spreadsheet:
 https://docs.google.com/spreadsheets/d/19LSGDYDcXwhwowhub_-dIHpalkSmkYABOnRDSRnj38U/edit#gid=0&range=D:D
 
+Please also add in the XML filename if the sample includes jet constituents, e.g. `MC_TTbar_leadingJetConstituents.xml`
+
 # 7. Count number of (weighted) events
 ```
 cd UHH2/scripts/crab/
