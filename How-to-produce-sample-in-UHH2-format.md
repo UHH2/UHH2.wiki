@@ -156,7 +156,7 @@ We store XML files with processed datasets in [`UHH2/common/datasets/RunII_102X_
 Finally you can add, commit, & push your new XML file(s) to your repository, and create a Pull Request (PR) on github. If you commit only XML files, please use `[ci skip]` in the comment of the PR to skip the detailed automated tests of the PR. Please do not commit _both_ new XML files & code changes in the same PR, do them as separate PRs.
 
 # 9. Getting MC cross sections
-If you are producing a MC sample that is not BSM (e.g. a background) you should also update the cross section field in the spreadsheet. The instruction here are based on this Twiki https://twiki.cern.ch/twiki/bin/viewauth/CMS/HowToGenXSecAnalyzer#Automated_scripts_to_compute_the 
+If you are producing a MC sample that is not BSM (e.g. a background) you should also update the cross section field in the spreadsheet. The instruction here are based on this [Twiki](https://twiki.cern.ch/twiki/bin/viewauth/CMS/HowToGenXSecAnalyzer#Automated_scripts_to_compute_the) 
 
 Some of the steps listed there are not working/not really needed. What you need to do is:
 
@@ -183,9 +183,9 @@ When cloning the `genproduction` repository you will get an example `datasets.tx
 
 Please make sure that you are using the correct campaign.
 
-The above mentioned Twiki states that the cross section that you should use is the one `After filter`.
+The above mentioned [Twiki](https://twiki.cern.ch/twiki/bin/viewauth/CMS/HowToGenXSecAnalyzer#Automated_scripts_to_compute_the)  states that the cross section that you should use is the one `After filter`.
 
-You may also have problem with `perl` if the `LANG` variables are not properly set. A fix for that is described in https://stackoverflow.com/questions/2499794/how-to-fix-a-locale-setting-warning-from-perl 
+You may also have problem with `perl` if the `LANG` variables are not properly set. A fix for that is described in [here](https://stackoverflow.com/questions/2499794/how-to-fix-a-locale-setting-warning-from-perl)
 
 # 10. Update the spreadsheet
 Please update the [spreadsheet here](https://docs.google.com/spreadsheets/d/19LSGDYDcXwhwowhub_-dIHpalkSmkYABOnRDSRnj38U/edit#gid=0) with the number of events you got in step 7 and (for MC) with the cross section you obtained in step 9. The lumi column will automatically be updated.
