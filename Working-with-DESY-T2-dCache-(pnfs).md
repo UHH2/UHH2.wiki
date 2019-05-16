@@ -1,5 +1,3 @@
-# Working with DESY Tier 2 dCache
-
 Although users can easily read & `ls` files on the DESY Tier 2 dCache (i.e. `/pnfs/desy.de/cms/tier2/store/user/...`), manipulating files (copying, moving, removing) on it requires special commands.
 
 **You can only manipulate files you own!**
@@ -39,3 +37,7 @@ Some common commands using gfal tools:
 
 - `gfal-xattr`: List or display a file's extended attributes.
 
+For more information on any command, either do `gfal-xxx -h` or `man gfal-xxx`.
+
+
+NB If you used `lcg` tools previously, these are now retired in favour of the gfal tools.
