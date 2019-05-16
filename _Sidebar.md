@@ -28,6 +28,7 @@
   - [Running](Running)
   - [Storing user variables in objects](Storing-user-variables-in-objects)
   - [Trigger Paths & Filters; storing trigger objects](Trigger-Paths-&-Filters;-storing-trigger-objects)
+  - [Working with DESY Tier 2 dCache (`/pnfs`)](Working-with-DESY-T2-dCache-(pnfs)) 
 
 - **Developer tips**
   - [(Top) Jet collections in Ntuples]((Top)-Jet-collections-in-Ntuples)
