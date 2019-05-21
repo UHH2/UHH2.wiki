@@ -121,11 +121,20 @@ You can then check their status either via `crab status -d crab_Test/xxx`, `./mu
 
 CRAB jobs sometimes run perfectly; sometimes they fail. If they fail, you should carefully check the job logs first! **Do not blindly resubmit jobs without first checking the job log**
 
+You can get the job log either by:
+- looking at the Grafana monitoring page, there is a JobLog link for each job
+- using `crab getlog --jobids x,y,z -d XXXX`, see [CRAB3Commands-crab getlog](https://twiki.cern.ch/twiki/bin/view/CMSPublic/CRAB3Commands#crab_getlog)
+
 In the event of CRAB-related issues, e.g. FileReadErrors, this is often solved by `crab resubmit`.
 
 However, errors such as MissingFileError, Segmentation Faults, too much RSS used, Wall Clock Time Limit, etc, these are errors in our setup and must be fixed by us. **Please inform Robin or Anastasia, or log a Github Issue, if that happens - they are not expected.**
 
-If something doesn't work, please ask us first rather than posting on the Hypernews - it may be an easy fix, or something specific to out framework code.
+If you run out of Wall Clock time, you can resubmit with a longer time limit:
+```
+crab resubmit --maxjobruntime 2750 -d XXXX
+```
+
+If something doesn't work, please ask us first rather than posting on the Hypernews - it may be an easy fix, or something specific to our framework code.
 
 # 6. Create XML file
 After all jobs are successfully done, you should create an XML file for each dataset with a list of the output files:
