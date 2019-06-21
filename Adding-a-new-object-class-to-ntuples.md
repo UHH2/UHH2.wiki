@@ -22,17 +22,18 @@ TODO: more recommendations, thread-safety things.
 
 This will ensure ROOT can write & read this class to/from file.
 
-- `core/include/NtupleObjects.h`: add `#include "UHH2/core/include/MyGenJet.h`
+- `core/include/NtupleObjects.h`: add `#include "UHH2/core/include/MyGenJet.h"`
 - `core/include/SUHH2core_LinkDef.h`: add
 
 ```
 #pragma link C++ class MyGenJet+;
 #pragma link C++ class std::vector<MyGenJet>+;
 ```
+before the `#endif`
 
-(the latter assuming you will want to store a vector of the object in the ntuple.)
+(the 2nd line assumes you will want to store a vector of the object in the ntuple.)
 
-- `core/src/classes.h`: add `#include "UHH2/core/include/MyGenJet.h`, and inside the nested namespaces, a dummy instantiation of your class & vector or class:
+- `core/src/classes.h`: add `#include "UHH2/core/include/MyGenJet.h"`, and inside the nested namespaces, a dummy instantiation of your class & vector or class:
 
 ```
 MyGenJet mgj;
@@ -44,9 +45,9 @@ std::vector<MyGenJet> mgj;
 <class name="MyGenJet"/>
 <class name="std::vector<MyGenJet>"/>
 ```
-## 3. Setup Event collection
+## 3. Setup Event collection (optional)
 
-If you have an `Event::myjets` then in `core/src/EventHelper.cxx` add
+If you want to store the collection in the event (e.g. you have an `Event::myjets`), then in `core/src/EventHelper.cxx` add
 
 ```
 IMPL_SETUP(myjets, vector<MyGenJet>)
