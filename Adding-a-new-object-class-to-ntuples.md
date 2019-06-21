@@ -6,6 +6,8 @@ Guide for when you want to add a new UHH2 object class. I will use an imaginary 
 
 Put it in `UHH2/core/include`, e.g. `UHH2/core/include/MyGenJet.h`
 
+(NB it is also possible to put it in a different location, updating future paths accordingly. But the convention is that all such classes go into `core/include`)
+
 Generally a wise idea to inherit from `Particle` or `FlavorParticle` if suitable, or even from other derived classes.
 
 ### Member variables
