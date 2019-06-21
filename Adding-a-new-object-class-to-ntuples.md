@@ -2,8 +2,6 @@
 
 Guide for when you want to add a new UHH2 object class. I will use an imaginary new class, `MyGenJet`, for the purpose of demonstration.
 
-**NB** not fully tested, please fix if you find issues!
-
 ## 1. Write your header
 
 Put it in `UHH2/core/include`, e.g. `UHH2/core/include/MyGenJet.h`
