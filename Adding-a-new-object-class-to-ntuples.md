@@ -37,7 +37,7 @@ before the `#endif`
 
 ```
 MyGenJet mgj;
-std::vector<MyGenJet> mgj;
+std::vector<MyGenJet> mgjs;
 ```
 - `core/src/classes_def.xml`: add 
 
