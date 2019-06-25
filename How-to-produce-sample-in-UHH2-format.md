@@ -45,7 +45,7 @@ The template of crab config is stored in [`UHH2/scripts/crab/crab_template.py`](
 
 You **must** change / check the following:
 
-- the DAS name of the sample(s) specified by `inputDatasets` variable: [scripts/crab/crab_template.py#L66](https://github.com/UHH2/UHH2/blob/RunII_102X_v1/scripts/crab/crab_template.py#L66)
+- the DAS name of the sample(s) specified by `inputDatasets` variable: [scripts/crab/crab_template.py#L68](https://github.com/UHH2/UHH2/blob/RunII_102X_v1/scripts/crab/crab_template.py#L66)
 
 - the config file used, specified by `config.JobType.psetName`. There should already exist specific configs for processing 2016/17/18 for data/MC in the `UHH2/core/python` directory. There are also configs for running with jet constituents stored. This parameter can be modified here: [scripts/crab/crab_template.py#L86](https://github.com/UHH2/UHH2/blob/RunII_102X_v1/scripts/crab/crab_template.py#L86)
 
