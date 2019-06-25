@@ -84,7 +84,7 @@ These are implemented as WP_LOOSE_CHS, WP_TIGHT_CHS, WP_LOOSE_PUPPI, WP_TIGHT_PU
 * Taus are removed, clean your config files. If you want/plan to use them, speak up asap
  
 **PF CANDIDATES**
-For samples with PFParticles, they are all **without** PUPPI weights applied. If you need the equivalent PUPPI particle, you need to times the 4-vector by the stored PUPPI weight:
+* For samples with PFParticles, they are all **without** PUPPI weights applied. If you need the equivalent PUPPI particle, you need to multiply the 4-vector by the stored PUPPI weight:
 
 ```
 p.v4() * p.puppiWeight()
