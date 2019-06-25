@@ -47,10 +47,10 @@ You **must** change / check the following:
 
 - the DAS name of the sample(s) specified by `inputDatasets` variable: [scripts/crab/crab_template.py#L68](https://github.com/UHH2/UHH2/blob/RunII_102X_v1/scripts/crab/crab_template.py#L68)
 
-- the config file used, specified by `config.JobType.psetName`. There should already exist specific configs for processing 2016/17/18 for data/MC in the `UHH2/core/python` directory. There are also configs for running with jet constituents stored. This parameter can be modified here: [scripts/crab/crab_template.py#L86](https://github.com/UHH2/UHH2/blob/RunII_102X_v1/scripts/crab/crab_template.py#L86)
+- the config file used, specified by `config.JobType.psetName`. There should already exist specific configs for processing 2016/17/18 for data/MC in the `UHH2/core/python` directory. There are also configs for running with jet constituents stored. This parameter can be modified here: [scripts/crab/crab_template.py#L88](https://github.com/UHH2/UHH2/blob/RunII_102X_v1/scripts/crab/crab_template.py#L88)
 
 - the events per job, specified by `config.Data.unitsPerJob`. In general it isn't recommended to process too many events in one job. We recommend about 24000 events, although for very large samples you may want to increase this to avoid having too many jobs overall (it is more efficient to have fewer longer running jobs rather than many very short jobs, the latter tends to put you further down in the queue). As a rule of thumb, it processes ~ 4000 events/hour, plus extra time for other CRAB things. Note that CRAB has a maximum of 10K jobs per dataset. This parameter can be modified here: 
-[scripts/crab/crab_template.py#L92](https://github.com/UHH2/UHH2/blob/RunII_102X_v1/scripts/crab/crab_template.py#L92)
+[scripts/crab/crab_template.py#L94](https://github.com/UHH2/UHH2/blob/RunII_102X_v1/scripts/crab/crab_template.py#L94)
 
 **NB** you do not have to modify the other parameters, they should all work fine. In particular, the `maxMemoryMB` is set larger than default on purpose, since our jobs are somewhat RAM-hungry.
 
