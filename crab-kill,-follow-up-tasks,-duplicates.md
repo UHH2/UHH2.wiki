@@ -30,7 +30,7 @@ To solve this, you must produce a "cleaned" XML from the original task using the
 
 ### Producing "cleaned" XML
 
-1) Produce a XML **ONLY** for ntuples from the original task, e.g. into `original.xml`. To do this, you **must** include the specific datetime subdirectory when you specify the file pattern:
+1) Produce a XML **ONLY** for ntuples from the **original** task, e.g. into `original.xml`. To do this, you **must** include the specific datetime subdirectory when you specify the file pattern:
 
 e.g.:
 
