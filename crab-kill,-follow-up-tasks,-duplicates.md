@@ -14,6 +14,8 @@ config.Data.lumiMask = /PATH/TO/notFinishedLumis.json
 
 with the path to that `notFinishedLumis.json` file produced in step 1.
 
+3b) You can also modify other parameters, e.g. if most jobs hit WallClock limit, you should reduce `unitsPerJob` accordingly.
+
 4) Submit your follow-up job.
 
 ## Producing XML for the original (killed) task
