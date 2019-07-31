@@ -34,8 +34,8 @@ To solve this, you must produce a "cleaned" XML from the original task using the
 
 e.g.:
 
-- ✅ `/pnfs/desy.de/cms/tier2/store/user/raggleto/QCD_blah/crab_QCD_blah/190607_083414/*/*.root`
-- ❌ `/pnfs/desy.de/cms/tier2/store/user/raggleto/QCD_blah/crab_QCD_blah/*/*/*.root`
+- ✅ `/pnfs/desy.de/cms/tier2/store/user/xxx/QCD_blah/crab_QCD_blah/190607_083414/*/*.root`
+- ❌ `/pnfs/desy.de/cms/tier2/store/user/xxx/QCD_blah/crab_QCD_blah/*/*/*.root`
 
 otherwise you will end up with _both_ original and follow-up ntuples in the XML.
 
