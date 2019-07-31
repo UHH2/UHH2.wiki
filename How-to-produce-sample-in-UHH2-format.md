@@ -136,6 +136,8 @@ crab resubmit --maxjobruntime 2750 -d XXXX
 
 If something doesn't work, please ask us first rather than posting on the Hypernews - it may be an easy fix, or something specific to our framework code.
 
+If you only part of the jobs finish, you may need to kill the task and submit a new one with only the missing events, with modifications to `unitsPerJob`, etc. More instructions here: [crab kill, follow-up tasks, duplicates](https://github.com/UHH2/UHH2/wiki/crab-kill,-follow-up-tasks,-duplicates)
+
 # 6. Create XML file
 After all jobs are successfully done, you should create an XML file for each dataset with a list of the output files:
 ```
