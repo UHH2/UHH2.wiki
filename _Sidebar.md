@@ -20,6 +20,7 @@
     - [Installing, Compiling and Ntuples (Run II, 80X, miniAOD v2, HOTVR & XCone reprocessing, 80X_v5)](Installing,-Compiling-and-Ntuples-(Run-II,-80X,-miniAOD-v2,-HOTVR-&-XCone-reprocessing))
 
 - **Analysis info**
+  - [crab kill, follow-up tasks, duplicates](crab-kill,-follow-up-tasks,-duplicates)
   - [Creating & using luminosity ROOT file in SFrame](Creating-&-using-luminosity-ROOT-file-in-SFrame)
   - [NtupleFormat](NtupleFormat)
   - [Pileup reweighting for MC](Pileup-reweighting-for-MC)
