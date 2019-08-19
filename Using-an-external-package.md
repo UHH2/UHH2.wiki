@@ -65,6 +65,8 @@ PACKAGELIBNAME=$(shell scram tool tag yyy LIB)
 
 **before** the `USERCXXFLAGS:= ...` line, where `yyy` is the package name.
 
+You should check whether `PACKAGELIBNAME` is one value or multiple: if the latter, you will need to manually add `-lXXX` to `USERLDFLAGS` for each value (where `XXX` is a given value).
+
 ### b. Add new include
 
 Add to the `USERCXXFLAGS := ...` line:
