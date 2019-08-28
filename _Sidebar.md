@@ -38,6 +38,8 @@
   - [Code Conventions](Code-Conventions)
   - [Code Overview](Code-Overview)
   - [Committing & Contributing Code](Committing-&-Contributing-Code)
+  - [Compiling and installing fastjet, fastjet contrib
+](Compiling-and-installing-fastjet,-fastjet-contrib)
   - [Event Class](Event-Class)
   - [Metadata](Metadata)
   - [Performance](Performance)
