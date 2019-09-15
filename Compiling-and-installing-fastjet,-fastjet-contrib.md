@@ -33,6 +33,8 @@ The disadvantage is that it adds to deployment time and complexity.
 
 ## Installation notes
 
+Should have done `cmsenv` first to get right `SCRAM_ARCH`, gcc, etc
+
 ### fastjet
 
 - Running `./configure` can give many warnings/errors about `'aclocal-1.15' is missing on your system`. To avoid this, one must run `autoreconf -f -i` before `./configure`
