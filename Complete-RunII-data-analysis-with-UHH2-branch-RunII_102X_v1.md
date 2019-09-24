@@ -77,19 +77,16 @@ These are implemented as WP_LOOSE_CHS, WP_TIGHT_CHS, WP_LOOSE_PUPPI, WP_TIGHT_PU
 https://github.com/UHH2/TriggerPaths/
 * Few tables listing all triggers with luminosity close to year luminosity.
 
-For 2016 and 2018 difference between "recorded lumi" and total luminosity is required to be below 5%. Here is the list you will get (*) after such requirement:
+For 2016 and 2018 difference between "recorded lumi" and total luminosity is required to be below 5%. Here is the list you will get after such requirement:
 
 2016
-
 http://www.desy.de/~karavdia/unprescaled_HLT_RunII/unprescaled_HLT_paths_2016.html
 
 2018
-
 http://www.desy.de/~karavdia/unprescaled_HLT_RunII/unprescaled_HLT_paths_2018.html
 
 In 2017 many HLT paths were missing in the beginning of data taking (Run2017B, which account for  12% of total luminosity collected in 2017).
 Therefore all paths with at least 80% of 2017 luminosity are collected in the 2017 list:
-
 http://www.desy.de/~karavdia/unprescaled_HLT_RunII/unprescaled_HLT_paths_2017.html
 
 You can also see difference in respect to BCDEF and CDEF luminosity in the table. If difference is above few % in each case, this path most probably was not 100% active or was prescaled  during data taking. 
