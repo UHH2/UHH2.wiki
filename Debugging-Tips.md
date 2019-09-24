@@ -72,6 +72,17 @@ If you still have errors:
 
 - Make sure you are not mixing tabs and spaces: some editors by default insert tab characters, whilst some like spaces. It doesn't matter which you use, so long as it is the same for the whole file. To check this, run your code with `python -tt MYSCRIPT.py`
 
+### CMSSW config debugging
+
+- Remember that modules must be added to a `Task` object (via `task.add(process.XXX)`), and that task must be associated with the `process` object
+
+- You can dump the entire config to one big python file, that resolves all the imports, etc:
+
+```
+with open('myconfig.py', 'w') as f:
+    f.write(process.dumpPython())
+```
+
 ## Shell/bash script debugging
 
 - Add `set -e` to make sure it does not ignore failing commands
