@@ -94,7 +94,6 @@ http://www.desy.de/~karavdia/unprescaled_HLT_RunII/unprescaled_HLT_paths_2017.ht
 
 You can also see difference in respect to BCDEF and CDEF luminosity in the table. If difference is above few % in each case, this path most probably was not 100% active or was prescaled  during data taking. 
 
-(*) on technical side this was obtained by extracting list of all paths with brilcal, respective Golden JSON and normal tag for year of interest. And then for each path total lumi was obtained by summing up luminosity for all path versions (_v*) and comparing it with total lumi stated on PdmV Twiki 
 
 **GEN PARTICLES**
 
