@@ -1,3 +1,16 @@
+- [0: Take a break](#0--take-a-break)
+- [1: Basic checks](#1--basic-checks)
+- [2: Quick fixes](#2--quick-fixes)
+- [C++ debugging](#c---debugging)
+  * [During compilation](#during-compilation)
+  * [During running](#during-running)
+- [XML debugging](#xml-debugging)
+- [Python debugging](#python-debugging)
+- [Shell/bash script debugging](#shell-bash-script-debugging)
+- [Asking for help](#asking-for-help)
+  * [Bad Ways](#bad-ways)
+  * [Good Ways](#good-ways)
+
 Here are some steps to check when trying to diagnose why your code isn't working. This is assuming you are operating within CMSSW, working with CMSSW or UHH2/SFrame code.
 
 ## 0: Take a break
@@ -24,7 +37,19 @@ If those don't work, there are more language-/task-specific tips below:
 
 ## C++ debugging
 
+First step: make sure you recompile as per the "Quick fixes" above. 
 
+Also: **read the error / stack trace thoroughly**. This should give you an idea of what has gone wrong and where.
+
+If you still have errors:
+
+### During compilation
+
+- 
+
+### During running
+
+- You should get a "stack trace" of the lines of code called. This is extremely valuable, and you should check it carefully. Typically, the first line after `<signal handler called>` is the best place to start.
 
 ## XML debugging
 
