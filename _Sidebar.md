@@ -40,6 +40,7 @@
   - [Committing & Contributing Code](Committing-&-Contributing-Code)
   - [Compiling and installing fastjet, fastjet contrib
 ](Compiling-and-installing-fastjet,-fastjet-contrib)
+  - [Debugging tips](Debugging-Tips)
   - [Event Class](Event-Class)
   - [Metadata](Metadata)
   - [Performance](Performance)
