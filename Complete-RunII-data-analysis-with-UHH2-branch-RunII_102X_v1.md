@@ -73,7 +73,23 @@ These are implemented as WP_LOOSE_CHS, WP_TIGHT_CHS, WP_LOOSE_PUPPI, WP_TIGHT_PU
 **TRIGGER**
 
 * Add UHH2 module to do L1Prefiring weights a la the main recipe so we can reapply them if necessary (only if we store photons. unlikely weights will change)
+* Information about trigger configuration collected here:
+https://github.com/UHH2/TriggerPaths/
+* Few tables listing all triggers with luminosity close to year luminosity.
+For 2016 and 2018 difference between "recorded lumi" and total luminosity is required to be below 5%. Here is the list you will get (*) after such requirement:
+2016
+http://www.desy.de/~karavdia/unprescaled_HLT_RunII/unprescaled_HLT_paths_2016.html
 
+2018
+http://www.desy.de/~karavdia/unprescaled_HLT_RunII/unprescaled_HLT_paths_2018.html
+
+In 2017 many HLT paths were missing in the beginning of data taking (Run2017B, which account for  12% of total luminosity collected in 2017).
+Therefore all paths with at least 80% of 2017 luminosity are collected in the 2017 list:
+http://www.desy.de/~karavdia/unprescaled_HLT_RunII/unprescaled_HLT_paths_2017.html
+
+You can also see difference in respect to BCDEF and CDEF luminosity in the table. If difference is above few % in each case, this path most probably was not 100% active or was prescaled  during data taking. 
+
+(*) on technical side this was obtained by extracting list of all paths with brilcal, respective Golden JSON and normal tag for year of interest. And then for each path total lumi was obtained by summing up luminosity for all path versions (_v*) and comparing it with total lumi stated on PdmV Twiki 
 
 **GEN PARTICLES**
 
