@@ -64,6 +64,7 @@ If you still have errors:
 - Error in libraries/lib files are often due to mixing up different installations of Python & associated packages:
 
     + Check `echo $PYTHONPATH` - this lists the locations where python looks for packages. Does it agree with your current `SCRAM_ARCH`?
+    + If there is something weird in your `PYTHONPATH`, you may have added something in `~/.bashrc` or `~/.bash_profile` - check it
     + If you have to edit `PYTHONPATH`, either put it in your `~/.bashrc`, or better yet have a script that sets up your CMMSW/SFrame/UHH2 area, and include that in it.
     + If editing `PYTHONPATH`, make sure you include the existing version: `export PYTHONPATH=/a/b/c:$PYTHONPATH`
     + Did you install a package with `pip install`? This can be problematic, since it "compiles" it against the version of python (and its libraries) at the time you did `pip install`. So if you then change python (e.g. different CMSSW area), it will complain about libraries missing
