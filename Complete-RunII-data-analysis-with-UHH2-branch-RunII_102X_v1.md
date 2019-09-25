@@ -32,6 +32,8 @@ if (year != Year::is2016v2) {
 
 Some 2017 samples were produced with bug in PU profile. There was attempt to fix it and re-do some samples. Such samples contain **new_pmx** in the MINIOAD name. However production was stopped at some point due to higher priority of (at that time new) 2018 samples. Therefore for analysis of 2017 MC we recommend to check PU profile of each sample, especially if  miniAOD does not contain "new_pmx". If one checks the parent AODSIM dataset, if it has "PU2017" in its name, the PU profile was fixed. If it does not, it will be buggy and **must** be explicitly checked manually.
 
+You can use [`scripts/check2017SamplesPileup.py`](https://github.com/UHH2/UHH2/blob/RunII_102X_v1/scripts/check2017SamplesPileup.py) to check one or many dataset names.
+
 **JETS** (not substructure)
 * Update JEC, make sure the most up to date JEC is used for 2016/2017/2018 and all are different
 
