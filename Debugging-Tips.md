@@ -51,6 +51,10 @@ If you still have errors:
 
 - You should get a "stack trace" of the lines of code called. This is extremely valuable, and you should check it carefully. Typically, the first line after `<signal handler called>` is the best place to start.
 
+- If reading from a file, does that file actually exist? Make sure you `ls` it
+
+- If `get`ting an object from within a ROOT file, does an object with that name actually exist in that file? Use `TBrowser` or `Print()` to check.
+
 ## XML debugging
 
 - The XML parser is very strict: there are many things it dislikes, e.g. nested comments
@@ -121,7 +125,7 @@ When asking for help, there are Good Ways and Bad Ways of doing so:
     + What should it have done?
     + What did it do instead?
     + Did you try the basic/quick fixes at the top of this page?
-    + Did it give an error message? If you ran interactively, it should be printed to screen. If you ran a batch job, it may be in the STDOUT file (e.g. `xxx.o123`) or the STDERR file (e.g. `xxx.e123`) - check both!
+    + Did it give an error message? If you ran interactively, it should be printed to screen. If you ran a batch job, it may be in the STDOUT file (e.g. `xxx.o123`) or the STDERR file (e.g. `xxx.e123`) - check both! In `sframe_batch`, these are put in `<workdir>/Stream_XXX`, where `<workdir>` is the name you specified with the `Workdir` argument in your XML file.
     + What steps have you already tried to debug the problem?
     + Have other colleagues seen the same thing?
     + Has this happened before? Is it reproducible, or random?
@@ -132,11 +136,3 @@ When asking for help, there are Good Ways and Bad Ways of doing so:
     + or your `public` directory on `/afs`
 
 - Show the **complete** error message / stack trace - not just the last line
-
-
-
-
-
-
-
-
