@@ -88,6 +88,16 @@ with open('myconfig.py', 'w') as f:
     f.write(process.dumpPython())
 ```
 
+- You can also open the config in (i)python interactively, and explore/manipulate objects:
+
+```
+ipython -i XXX.py
+```
+
+then once it has loaded, e.g. `process.source`, `help(process.p)`, etc
+
+(ipython is like the python shell but better: colours, can scroll through past commands and edit them, can recall previous outputs, can time things, can get help... https://ipython.readthedocs.io/en/stable/interactive/python-ipython-diff.html)
+
 ## Shell/bash script debugging
 
 - Add `set -e` to make sure it does not ignore failing commands
