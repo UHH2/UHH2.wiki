@@ -34,18 +34,43 @@ LWTNN package is already install and you can extract path to it:
 ```
 export lwtnn_point=$(scram tool tag lwtnn LWTNN_BASE)
 ```
-I recommend to store/copy all files related to network obtained in  in one place and set path to it (as exmaple local installation of [UHH2/lwtnnExample](https://github.com/UHH2/lwtnnExample/tree/master) module is used):
+I recommend to store/copy all files related to network obtained in [Very first setp](https://github.com/UHH2/UHH2/wiki/Keras-Neural-Network-application-in-UHH2-module-with-lwtnn#prepare-trained-network) in one place and set path to it (as example here local installation of [UHH2/lwtnnExample](https://github.com/UHH2/lwtnnExample/tree/master) module is used):
 ```
 export input_path=/nfs/dust/cms/user/karavdia/lwtnn_TEST_tmp/lwtnnExample/KerasDNNModel/
 ```
 
 The next step(s) depend on type of the network you have.
-1) Keras Functional API
+###  Keras Functional API
+In this case there is handy script, which helps you to prepare json file for variables:
+```
+python3 $lwtnn_point/converters/kerasfunc2json.py $input_path/architecture.json $input_path/weights.h5 > $input_path/variables.json
+```
+Now you can use this file to create NN json file, which contains network description (architecture, weights, etc):
+```
+python3 $lwtnn_point/converters/kerasfunc2json.py $input_path/architecture.json $input_path/weights.h5 $input_path/variables.json > neural_net.json
+```
+This is main input needed to apply the network in UHH2 module. Copy it in safe place! :)
 
-2) 
-Depending on type of your network, ltwnn can extract json for variables itself.
+To test it run
+```
+$lwtnn_point/bin/lwtnn-test-lightweight-graph neural_net.json
+```
+A basic regression test is performed with a bunch of random numbers. This test just ensures that lwtnn can in fact read your NN.
+
+### Keras Sequential API
+Here you have to prepare json file with variables your self. It's possible to do it in semiautomatic way, by storing variables in *.pkl format and then converting it into json file, as done in this [example](https://github.com/UHH2/lwtnnExample/blob/master/python_scripts/read_input_vars.py). The result should look something like [this](https://github.com/UHH2/lwtnnExample/blob/master/KerasDNNModel/variables.json).
+
+Afterwards run script to prepare NN json file, which contains network description (architecture, weights, etc):
 ```
 python3 $lwtnn_point/converters/keras2json.py $input_path/architecture.json $input_path/variables.json $input_path/weights.h5 > neural_net.json
 ```
+This is main input needed to apply the network in UHH2 module. Copy it in safe place! :)
 
-The step above creates "neural_net.json" file, which contains network description (architecture and weights) 
+To test it try
+```
+$lwtnn_point/bin/lwtnn-test-arbitrary-net neural_net.json
+```
+A basic regression test is performed with a bunch of random numbers. This test just ensures that lwtnn can in fact read your NN.
+
+
+# Apply it in UHH2 module
