@@ -1,3 +1,18 @@
+#Prepare trained network
+First of all you need architecture and trained weights of your network stored. 
+```
+# get the architecture as a json string
+arch = model.to_json()
+# save the architecture string to a file somehow, the below will work
+with open('architecture.json', 'w') as arch_file:
+    arch_file.write(arch)
+# now save the weights as an HDF5 file
+model.save_weights('weights.h5')
+```
+For more detailed explanations see [Keras-Converter section in lwtnn](https://github.com/lwtnn/lwtnn/wiki/Keras-Converter).
+
+
+#Convert network
 Install CMSSW 11X version (should be default for UL setup):
 
 ```
@@ -23,6 +38,10 @@ I recommend to store all files related to network in one place and set path to i
 export input_path=/nfs/dust/cms/user/karavdia/lwtnn_TEST_tmp/lwtnnExample/KerasDNNModel/
 ```
 
+The next step(s) depend on type of the network you have.
+1) Keras Functional API
+
+2) 
 Depending on type of your network, ltwnn can extract json for variables itself.
 ```
 python3 $lwtnn_point/converters/keras2json.py $input_path/architecture.json $input_path/variables.json $input_path/weights.h5 > neural_net.json
