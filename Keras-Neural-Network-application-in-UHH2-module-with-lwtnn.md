@@ -40,7 +40,7 @@ export input_path=/nfs/dust/cms/user/karavdia/lwtnn_TEST_tmp/lwtnnExample/KerasD
 ```
 
 The next step(s) depend on type of the network you have.
-###  Keras Functional API
+###  1st case: Keras Functional API
 In this case there is handy script, which helps you to prepare json file for variables:
 ```
 python3 $lwtnn_point/converters/kerasfunc2json.py $input_path/architecture.json $input_path/weights.h5 > $input_path/variables.json
@@ -57,7 +57,7 @@ $lwtnn_point/bin/lwtnn-test-lightweight-graph neural_net.json
 ```
 A basic regression test is performed with a bunch of random numbers. This test just ensures that lwtnn can in fact read your NN.
 
-### Keras Sequential API
+### 2nd case: Keras Sequential API
 Here you have to prepare json file with variables your self. It's possible to do it in semiautomatic way, by storing variables in *.pkl format and then converting it into json file, as done in this [example](https://github.com/UHH2/lwtnnExample/blob/master/python_scripts/read_input_vars.py). The result should look something like [this](https://github.com/UHH2/lwtnnExample/blob/master/KerasDNNModel/variables.json).
 
 Afterwards run script to prepare NN json file, which contains network description (architecture, weights, etc):
