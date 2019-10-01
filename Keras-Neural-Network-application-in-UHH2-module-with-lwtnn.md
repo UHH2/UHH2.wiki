@@ -73,4 +73,24 @@ $lwtnn_point/bin/lwtnn-test-arbitrary-net neural_net.json
 A basic regression test is performed with a bunch of random numbers. This test just ensures that lwtnn can in fact read your NN.
 
 
-# Apply it in UHH2 module
+# Application in UHH2 module
+There is [example module](https://github.com/UHH2/lwtnnExample/), which contains minimal changes needed to apply Keras network in UHH2 module for Keras Sequential API. 
+
+More particular:
+Add lwtnn in BuildFile:
+https://github.com/UHH2/lwtnnExample/blob/master/BuildFile.xml#L5
+Add it to Makefile:
+https://github.com/UHH2/lwtnnExample/blob/master/Makefile#L4-L7
+
+Include relevant hearders (note: for Keras Functional API you should use 'LightweightGraph' instead of 'LightweightNeuralNetwork'):
+https://github.com/UHH2/lwtnnExample/blob/master/src/LwtnnExampleModule.cxx#L13-L17
+
+Define network and input variables as the module variables:
+https://github.com/UHH2/lwtnnExample/blob/master/src/LwtnnExampleModule.cxx#L51-L52
+
+Set up the module constructor:
+https://github.com/UHH2/lwtnnExample/blob/master/src/LwtnnExampleModule.cxx#L66-L90
+
+In the 'process' function after updating in_vals with values from the event, get network response:
+https://github.com/UHH2/lwtnnExample/blob/master/src/LwtnnExampleModule.cxx#L183-L187
+
