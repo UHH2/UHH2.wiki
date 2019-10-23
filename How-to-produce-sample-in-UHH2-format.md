@@ -101,7 +101,7 @@ config.JobType.maxJobRuntimeMin = <maximum runtime>
 # 5. Submission of CRAB jobs
 The jobs will be run on the Grid, so before submitting them make sure voms is set, etc:
 ```
-source /cvmfs/cms.cern.ch/crab3/crab.sh
+source /cvmfs/cms.cern.ch/crab3/crab_slc6.sh
 voms-proxy-init -voms cms --valid 79:00
 # If you have certificate difficulties, maybe worth trying: export X509_USER_PROXY=/tmp/x509up_u26160
 ```
