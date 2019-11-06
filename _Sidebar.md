@@ -41,6 +41,7 @@
   - [Compiling and installing fastjet, fastjet contrib
 ](Compiling-and-installing-fastjet,-fastjet-contrib)
   - [Debugging tips](Debugging-Tips)
+  - [git(hub) tutorial](Git-(hub)-tutorial)
   - [Event Class](Event-Class)
   - [Metadata](Metadata)
   - [Performance](Performance)
