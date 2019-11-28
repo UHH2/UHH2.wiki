@@ -35,7 +35,7 @@ Alternatively, execute all the steps given in the `install.sh` script one after 
 
 # Compiling
 
-Immediately after running the install script, assuming you are now in `CMSSW_*/src/`:
+Immediately after running the install script, assuming you are now in `CMSSW_*/src/UHH2/`:
 
 ```
 cmsenv
