@@ -26,6 +26,12 @@ There are a few key differences with respect to the RunII_102X_V1 branch:
 
 - Ntuples made in 102X_v2 can also be used in 102X_v1, and vice versa.
 
+- Please commit XML files to the 102X_**v2** branch, not the v1 one.
+
+## The Datasets Sheet
+
+Can be found here: https://docs.google.com/spreadsheets/d/1wqwhKtALjZcejfTXgWE5dPE3bpEo0VQmq52SGE4oab4/edit?usp=sharing
+
 # Installation
 
 Installing requires installing FastJet, SFrame, and UHH2. This is now done via one script. It is assumed that a CMS environment is available on the machine.
