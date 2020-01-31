@@ -41,6 +41,7 @@
   - [Committing & Contributing Code](Committing-&-Contributing-Code)
   - [Compiling and installing fastjet, fastjet contrib
 ](Compiling-and-installing-fastjet,-fastjet-contrib)
+  - [Continuous Integration](UHH2-Continuous-Integration)
   - [Debugging tips](Debugging-Tips)
   - [git(hub) tutorial](Git-(hub)-tutorial)
   - [Handling different years (RunII_102_v1 10_2_X and beyond)](Handling-different-years-(RunII_102_v1---10_2_X-and-beyond))
