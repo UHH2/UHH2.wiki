@@ -1,6 +1,4 @@
-# UHH2 Continuous Integration
-
-_(Not really proper CI, but hey)_
+_(Not really proper CI, but hey, it's as close as we get in HEP)_
 
 ## What is it
 
