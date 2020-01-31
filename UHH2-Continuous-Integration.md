@@ -74,6 +74,8 @@ How it works:
 
 A diagram of this whole thing is here:
 
+[[images/UHH2-integration-flowchart.png]]
+
 ## The CI pipeline
 
 An outline of the steps it runs. This is all configured in the [`.gitlab-ci.yml`](https://gitlab.cern.ch/raggleto/UHH2-integration/blob/master/.gitlab-ci.yml) file.
