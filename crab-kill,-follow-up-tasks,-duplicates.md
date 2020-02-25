@@ -2,7 +2,7 @@
 
 If your task has trouble completing (e.g. lots of time out, stuck in IDLE), you can submit a "follow-up" task with only the data that was not processed in the original task:
 
-1) You must have no jobs running/transferring. You may need to issue `crab kill -d TASKNAME` on that task.
+1) Step 2 won’t work if you have running/transferring jobs, so if necessary do a crab kill first: `crab kill -d TASKNAME` on that task. Allow the system to process the command before proceeding to Step 2.
 
 2) Do `crab report -d TASKNAME`. This will produce several JSON files in `TASKNAME/results`, including `notFinishedLumis.json`
 
