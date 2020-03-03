@@ -51,6 +51,7 @@
   - [Porting changes across branches (cherry-picking)](Porting-changes-across-branches-(cherry-picking))
   - [Renaming a ntuple collection](Renaming-a-ntuple-collection)  
   - [Using an external package](Using-an-external-package)
+  - [DNN/TF dev planning](DNN-TF-dev-planning)
 
 - **Older ntuple instructions**
   - **7_6_X, 25ns, 2015**
