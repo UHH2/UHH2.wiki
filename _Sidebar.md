@@ -23,6 +23,7 @@
 - **Analysis info**
   - [crab kill, follow-up tasks, duplicates](crab-kill,-follow-up-tasks,-duplicates)
   - [Creating & using luminosity ROOT file in SFrame](Creating-&-using-luminosity-ROOT-file-in-SFrame)
+  - [Luminosity & cross-section weighting information for Monte Carlo samples](Luminosity-&-cross-section-weighting-information-for-Monte-Carlo-samples)
   - [NtupleFormat](NtupleFormat)
   - [Pileup reweighting for MC](Pileup-reweighting-for-MC)
   - [2017 MC samples with buggy pileup](2017-MC-samples-with-buggy-pileup)
@@ -32,6 +33,7 @@
   - [Trigger Paths & Filters; storing trigger objects](Trigger-Paths-&-Filters;-storing-trigger-objects)
   - [Working with DESY Tier 2 dCache (`/pnfs`)](Working-with-DESY-T2-dCache-(pnfs)) 
   - [Application of Keras Neural-Network in UHH2](Keras-Neural-Network-application-in-UHH2-module-with-lwtnn)
+
 - **Developer tips**
   - [(Top) Jet collections in Ntuples]((Top)-Jet-collections-in-Ntuples)
   - [Adding a new object class to ntuples](Adding-a-new-object-class-to-ntuples)
