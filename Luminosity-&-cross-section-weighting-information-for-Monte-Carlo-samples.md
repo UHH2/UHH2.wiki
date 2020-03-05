@@ -1,6 +1,6 @@
 ## Background theory
 
-Typically, one wishes to combine MC samples according to (a) their cross-sections, (b) some overall total luminosity. In general, for a cross section `xsec` and total integrated luminosity `L`, we have by definition `N` events:
+Typically, one wishes to combine MC samples according to (a) their cross sections, (b) some overall total luminosity. In general, for a cross section `xsec` and total integrated luminosity `L`, we have by definition `N` events:
 
 ```
 N = xsec * L
