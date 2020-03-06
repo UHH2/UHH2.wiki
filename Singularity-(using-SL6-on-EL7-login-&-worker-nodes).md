@@ -142,3 +142,13 @@ If you need to pass singularity-specific arguments to the job, you can via:
 ```
 
 Note that in the job on the worker node, you may need to setup `LD_LIBRARY_PATH` and `PATH` again; using 
+
+### How to tell you're in a singularity image
+
+You may get lost in nested machines; if you are in a singularity image, doing
+
+```
+echo $SINGULARITY_NAME
+```
+
+should produce a non-empty string.
