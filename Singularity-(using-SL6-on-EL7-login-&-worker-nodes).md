@@ -25,11 +25,23 @@ On the NAF, we have 2 types of "nodes":
 
 For each of these nodes, there are both SL6 and EL7 machines.
 
-> SL6 login nodes: via `ssh naf-cms.desy.de`, and `naf-uhhcms11.desy.de` and `naf-uhhcms12.desy.de`
+#### Login nodes
 
-> EL7 login nodes: via `ssh naf-cms-el7.desy.de`,  and `naf-uhhcms13.desy.de` and `naf-uhhcms14.desy.de`
+- SL6 login nodes: via `ssh naf-cms.desy.de`, and `naf-uhhcms11.desy.de` and `naf-uhhcms12.desy.de`
 
-As stated earlier, if you login to e.g. an EL7 node, you cannot natively compile & run your CMSSW_10_2_X environment - you can only do so on a SL6 login node. Similarly, your jobs will only run natively on a SL6 worker node.
+- EL7 login nodes: via `ssh naf-cms-el7.desy.de`,  and `naf-uhhcms13.desy.de` and `naf-uhhcms14.desy.de`
+
+#### BIRD worker nodes
+
+Add to your htcondor job submit file:
+
+- Require SL6 worker node: `Requirements = ( OpSysAndVer == "SL6" )`
+
+- Require EL7 worker node: `Requirements = ( OpSysAndVer == "CentOS7" )`
+
+- Use either: `Requirements = ( OpSysAndVer == "CentOS7" || OpSysAndVer == "SL6")`
+
+As stated earlier, if you login to e.g. an EL7 node, you **cannot** natively compile & run your CMSSW_10_2_X environment - you can only do so on a SL6 login node. Similarly, your jobs will only run natively on a SL6 worker node.
 
 **BUT** there is a way around this: containers / images.
 
@@ -43,9 +55,11 @@ This means we can login to a EL7 machine, load a SL6 image, and then it is as if
 
 The software we use for this is called [singularity](https://sylabs.io/guides/3.5/user-guide/).
 
-Note that it is only available on EL7 machine.
+Note that it is only available on EL7 machines.
 
 ## A Very Simple Diagram
+
+Picture = 1000 words
 
 ![diagram of singularity inside a machine](https://user-images.githubusercontent.com/3728382/76084843-1d153280-5fb1-11ea-87c6-9ed29e8b9e5b.png)
 
@@ -53,4 +67,78 @@ Note that it is only available on EL7 machine.
 
 ### (1st time only) Download an image to your NFS
 
-It is best to copy the SL6 image to your NFS area first.
+It is best to copy the SL6 image to your NFS area first:
+
+```
+SINGULARITY_CACHEDIR="/nfs/dust/cms/user/$USER/singularity" singularity pull /nfs/dust/cms/user/$USER/slc6_latest.sif docker://cmssw/slc6:latest
+```
+
+Your image is now at `/nfs/dust/cms/user/$USER/slc6_latest.sif`.
+
+You don't need to set `SINGULARITY_CACHEDIR` in future.
+
+### Opening a shell into your image
+
+```
+singularity shell --cleanenv --contain --bind /afs:/afs --bind /nfs:/nfs --bind /pnfs:/pnfs --bind /cvmfs:/cvmfs /nfs/dust/cms/user/$USER/slc6_latest.sif
+```
+
+Note that you will need to redo `source $HOME/.bash_profile` or `source $HOME/.bashrc`, and re-setup your environment (CMSSW, SFrame, UHH2).
+
+You can now e.g. `make` your code, or run with `sframe_main`.
+
+You can leave the image with Ctrl+D or by typing `exit`.
+
+An explanation of the arguments used:
+
+- `shell`: open a shell into the image
+
+- `--cleanenv`: this "cleans" your environment before running container (i.e. doesn't carry through changes to `PATH` etc)
+
+- `--contain`: empty other directories (e.g. `/tmp` and `$HOME`) instead of sharing filesystems from your host
+
+- `--bind /afs:/afs`, and the other `--bind`s: this maps `/afs` in the outer machine to `/afs` inside the container. Similarly for other directories. This means that the drives you use are setup as if you were on a standard NAF login node.
+
+- `/nfs/dust/cms/user/$USER/slc6_latest.sif`: the path to the image. Could also be on `/cvmfs`, but would avoid one on `/afs` for technical reasons.
+
+### Using your singularity image on EL7 worker on BIRD
+
+#### SFrameBatch
+
+SFrameBatch will default to requesting a worker that matches the operating system in `SCRAM_ARCH`.
+However, if you want to enforce using an EL7 worker, add 
+
+```
+--el7worker
+```
+
+when you call `sframe_batch.py` for (re)submission of jobs.
+
+❗️ This relies on your SLC6 image being located in `/nfs/dust/cms/user/$USER/slc6_latest.sif`, will give an error otherwise.
+
+#### In grid-control
+
+Add
+ 
+```
+ +MySingularityImage="/nfs/dust/cms/user/$USER/slc6_latest.sif"
+```
+
+to your GC config file
+
+#### Generic htcondor job submit file
+
+In your htcondor job submit file, you need to tell it (a) to require an EL7 worker node, (b) to use your singularity image:
+
+```
++MySingularityImage = "/nfs/dust/cms/user/$USER/slc6_latest.sif" # path to your singularity image
+Requirements = ( OpSysAndVer == "CentOS7" )
+```
+
+If you need to pass singularity-specific arguments to the job, you can via:
+
+```
++MySingularityArgs = "--my-args"
+```
+
+Note that in the job on the worker node, you may need to setup `LD_LIBRARY_PATH` and `PATH` again; using 
