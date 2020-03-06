@@ -29,6 +29,7 @@
   - [2017 MC samples with buggy pileup](2017-MC-samples-with-buggy-pileup)
   - [Recipe for PDF uncertainties (RunII, 25ns, MiniAODv2)](Recipe-for-PDF-uncertainties-(RunII,-25ns,-MiniAODv2))
   - [Running](Running)
+  - [Singularity (using SL6 on EL7)](Singularity-(using-SL6-on-EL7-login-&-worker-nodes))
   - [Storing user variables in objects](Storing-user-variables-in-objects)
   - [Trigger Paths & Filters; storing trigger objects](Trigger-Paths-&-Filters;-storing-trigger-objects)
   - [Working with DESY Tier 2 dCache (`/pnfs`)](Working-with-DESY-T2-dCache-(pnfs)) 
