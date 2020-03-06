@@ -26,6 +26,7 @@ On the NAF, we have 2 types of "nodes":
 For each of these nodes, there are both SL6 and EL7 machines.
 
 > SL6 login nodes: via `ssh naf-cms.desy.de`, and `naf-uhhcms11.desy.de` and `naf-uhhcms12.desy.de`
+
 > EL7 login nodes: via `ssh naf-cms-el7.desy.de`,  and `naf-uhhcms13.desy.de` and `naf-uhhcms14.desy.de`
 
 As stated earlier, if you login to e.g. an EL7 node, you cannot natively compile & run your CMSSW_10_2_X environment - you can only do so on a SL6 login node. Similarly, your jobs will only run natively on a SL6 worker node.
@@ -44,7 +45,12 @@ The software we use for this is called [singularity](https://sylabs.io/guides/3.
 
 Note that it is only available on EL7 machine.
 
-## Running singularity
+## A Very Simple Diagram
 
-### 0. (1st time only) Download an image to your NFS
+![diagram of singularity inside a machine](https://user-images.githubusercontent.com/3728382/76084843-1d153280-5fb1-11ea-87c6-9ed29e8b9e5b.png)
 
+## Using SL6 via singularity
+
+### (1st time only) Download an image to your NFS
+
+It is best to copy the SL6 image to your NFS area first.
