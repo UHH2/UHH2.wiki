@@ -89,7 +89,11 @@ You don't need to set `SINGULARITY_CACHEDIR` in future.
 singularity shell --cleanenv --contain --bind /afs:/afs --bind /nfs:/nfs --bind /pnfs:/pnfs --bind /cvmfs:/cvmfs /nfs/dust/cms/user/$USER/slc6_latest.sif
 ```
 
-Note that you will need to redo `source $HOME/.bash_profile` or `source $HOME/.bashrc`, and re-setup your environment (CMSSW, SFrame, UHH2).
+**Caveats**:
+
+- You will need to redo `source $HOME/.bash_profile` or `source $HOME/.bashrc` (whichever you use), and re-setup your environment (CMSSW, SFrame, UHH2).
+
+- `module` doesn't appear to work
 
 You can now e.g. `make` your code, or run with `sframe_main`.
 
