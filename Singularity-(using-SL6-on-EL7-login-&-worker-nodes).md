@@ -164,3 +164,5 @@ echo $SINGULARITY_NAME
 ```
 
 should produce a non-empty string.
+
+(And no, you can't currently open a singularity image within a singularity image...)
