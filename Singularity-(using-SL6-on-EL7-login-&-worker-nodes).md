@@ -153,7 +153,7 @@ If you need to pass singularity-specific arguments to the job, you can via:
 +MySingularityArgs = "--my-args"
 ```
 
-Note that in the job on the worker node, you may need to setup `LD_LIBRARY_PATH` and `PATH` again; using `environment = MY_LD_LIBRARY_PATH=...` and then e.g. `export LD_LIBRARY_PATH=$MY_LD_LIBRARY_PATH` in your job script
+Note that in the job on the worker node, you may need to setup `LD_LIBRARY_PATH` and `PATH` again; using `environment = MY_LD_LIBRARY_PATH=...` and then e.g. `export LD_LIBRARY_PATH=$MY_LD_LIBRARY_PATH` in your job executable
 
 ### How to tell you're in a singularity image
 
