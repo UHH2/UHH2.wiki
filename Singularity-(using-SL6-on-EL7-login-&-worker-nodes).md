@@ -89,12 +89,6 @@ You don't need to set `SINGULARITY_CACHEDIR` in future.
 singularity shell --cleanenv --contain --bind /afs:/afs --bind /nfs:/nfs --bind /pnfs:/pnfs --bind /cvmfs:/cvmfs /nfs/dust/cms/user/$USER/slc6_latest.sif
 ```
 
-**Caveats**:
-
-- You will need to redo `source $HOME/.bash_profile` or `source $HOME/.bashrc` (whichever you use), and re-setup your environment (CMSSW, SFrame, UHH2).
-
-- `module` doesn't appear to work
-
 You can now e.g. `make` your code, or run with `sframe_main`.
 
 You can leave the image with Ctrl+D or by typing `exit`.
@@ -110,6 +104,14 @@ An explanation of the arguments used:
 - `--bind /afs:/afs`, and the other `--bind`s: this maps `/afs` in the outer machine to `/afs` inside the container. Similarly for other directories. This means that the drives you use are setup as if you were on a standard NAF login node.
 
 - `/nfs/dust/cms/user/$USER/slc6_latest.sif`: the path to the image. Could also be on `/cvmfs`, but would avoid one on `/afs` for technical reasons.
+
+**Caveats**:
+
+- You will need to redo `source $HOME/.bash_profile` or `source $HOME/.bashrc` (whichever you use), and re-setup your environment (CMSSW, SFrame, UHH2).
+
+- `module` doesn't appear to work
+
+- ❗️ You **cannot** submit jobs to BIRD from within a Singularity image. You must instead open another terminal, login to a node, and submit from there.
 
 ### Using your singularity image on EL7 worker on BIRD
 
@@ -151,7 +153,7 @@ If you need to pass singularity-specific arguments to the job, you can via:
 +MySingularityArgs = "--my-args"
 ```
 
-Note that in the job on the worker node, you may need to setup `LD_LIBRARY_PATH` and `PATH` again; using 
+Note that in the job on the worker node, you may need to setup `LD_LIBRARY_PATH` and `PATH` again; using `environment = MY_LD_LIBRARY_PATH=...` and then e.g. `export LD_LIBRARY_PATH=$MY_LD_LIBRARY_PATH` in your job script
 
 ### How to tell you're in a singularity image
 
