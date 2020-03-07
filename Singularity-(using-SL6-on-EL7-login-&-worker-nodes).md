@@ -5,13 +5,19 @@
 - https://confluence.desy.de/display/IS/Singularity
 - https://confluence.desy.de/display/IS/Singularity+support+in+BIRD
 
+## tl;dr terminology
+
+- **SL6**: the main version of the Linux operating system used on NAF & BIRD machines. Starting to be phased out. Can't run Singularity.
+- **CentOS7**, aka **EL7**: the next version of the Linux operating system to be used on NAF & BIRD machines. Starting to be more widely used. Can run Singularity.
+- **Singularity**: "container" software, used to run another packaged-up computing environment inside your current one, e.g. running SL6 on a CentOS7 machine.
+
 ## Background
 
 There are 2 types of computing operating systems/architectures in use: 
 
 - **SL6**: **S**cientific **L**inux **6**. Also known as slc6.
 
-- **EL7**: Red Hat **E**nterprise **L**inux **7**. Basically the next version on from SL6. Also known as CentOS7, slc7.
+- **EL7**: Red Hat **E**nterprise **L**inux **7**. Basically the next version on from SL6. Also known as CentOS7, or slc7.
 
 ⚠️ Code (e.g. CMSSW) compiled on one of these cannot run on the other! ⚠️ 
 
