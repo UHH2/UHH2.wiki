@@ -83,7 +83,7 @@ Your image is now at `/nfs/dust/cms/user/$USER/slc6_latest.sif`.
 
 You don't need to set `SINGULARITY_CACHEDIR` in future.
 
-### Opening a shell into your image
+### Opening a shell into your image: e.g. to compile, or run interactively
 
 ```
 singularity shell --cleanenv --contain --bind /afs:/afs --bind /nfs:/nfs --bind /pnfs:/pnfs --bind /cvmfs:/cvmfs /nfs/dust/cms/user/$USER/slc6_latest.sif
