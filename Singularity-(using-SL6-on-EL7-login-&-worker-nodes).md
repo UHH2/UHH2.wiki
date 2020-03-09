@@ -19,7 +19,7 @@ There are 2 types of computing operating systems/architectures in use:
 
 - **EL7**: Red Hat **E**nterprise **L**inux **7**. Basically the next version on from SL6. Also known as CentOS7, or slc7.
 
-⚠️ Code (e.g. CMSSW) compiled on one of these cannot run on the other! ⚠️ 
+⚠️ ❗️ Code (e.g. CMSSW) compiled on one of these cannot run on the other! ❗️  ⚠️ 
 
 In CMSSW, you have a `SCRAM_ARCH` environment variable that holds the operating system and GCC version information, e.g. `slc6_amd64_gcc700`. Older CMSSW releases (e.g. 10_2_X) are only available for use on `slc6_*` operating systems, while newer ones (10_6_X and 11_X) are for use on `slc7_*` operating systems only. You cannot do e.g. `cmsrel 10_2_10` on a `slc7` machine.
 
