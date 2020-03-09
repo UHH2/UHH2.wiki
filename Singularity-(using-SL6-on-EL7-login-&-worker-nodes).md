@@ -23,6 +23,14 @@ There are 2 types of computing operating systems/architectures in use:
 
 In CMSSW, you have a `SCRAM_ARCH` environment variable that holds the operating system and GCC version information, e.g. `slc6_amd64_gcc700`. Older CMSSW releases (e.g. 10_2_X) are only available for use on `slc6_*` operating systems, while newer ones (10_6_X and 11_X) are for use on `slc7_*` operating systems only. You cannot do e.g. `cmsrel 10_2_10` on a `slc7` machine.
 
+> **Which operating system version do I need for CMSS_X_Y_Z?**
+>
+> When you do `cmsrel CMSSW_X_Y_Z`, if you are on the wrong OS, it will say e.g.:
+>
+> ```ERROR: Unable to find release area for "CMSSW" version "CMSSW_10_6_0" for arch slc6_amd64_gcc700.```
+>
+> This means you are on a slc6 machine, but that CMSSW version is only available for a slc7 machine.
+
 On the NAF, we have 2 types of "nodes":
 
 - login nodes: the machines you ssh into, e.g. `naf-cms15.desy.de`
