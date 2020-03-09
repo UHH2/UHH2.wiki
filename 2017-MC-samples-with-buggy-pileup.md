@@ -17,6 +17,18 @@ If you are using a buggy sample, you need to derive a PU profile for it, and app
 
 How to make your PU profile files: [Pileup reweighting for MC](https://github.com/UHH2/UHH2/wiki/Pileup-reweighting-for-MC)
 
+## Plots
+
+Here are plots of the buggy PU (blue), fixed (red), and what they should be (black dashed) according to python config, both in linear & log y scale.
+
+![pu_comparison](https://user-images.githubusercontent.com/3728382/76212097-03215d00-6208-11ea-9373-954f2367106f.png)
+![pu_comparison_logY](https://user-images.githubusercontent.com/3728382/76212106-061c4d80-6208-11ea-9167-d003b2309bcd.png)
+
+Here are all the individual QCD Pt binned samples. So you can see they fall into 2 distinct groups of fixed, and buggy. Again both linear & log Y scales.
+
+![pu_comparison_qcd](https://user-images.githubusercontent.com/3728382/76212112-074d7a80-6208-11ea-8b83-7559d314ab44.png)
+![pu_comparison_qcd_logY](https://user-images.githubusercontent.com/3728382/76212115-09173e00-6208-11ea-9a98-811268ba7347.png)
+
 References:
 
 - https://hypernews.cern.ch/HyperNews/CMS/get/prep-ops/5479.html
