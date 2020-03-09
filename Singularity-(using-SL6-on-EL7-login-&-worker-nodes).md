@@ -119,7 +119,7 @@ An explanation of the arguments used:
 
 - `module` doesn't appear to work
 
-- ❗️ You **cannot** submit jobs to BIRD from within a Singularity image. You must instead open another terminal, login to a node, and submit from there.
+- ❗️ **You cannot submit jobs to BIRD from within a Singularity image. You must instead open another terminal, login to a node, and submit from there.**
 
 ### Using your singularity image on EL7 worker on BIRD
 
