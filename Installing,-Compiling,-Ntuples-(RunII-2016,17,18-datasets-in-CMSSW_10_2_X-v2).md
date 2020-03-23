@@ -65,7 +65,7 @@ Immediately after running the install script, assuming you are now in `CMSSW_*/s
 
 ```
 cmsenv
-cd ../../../SFrame
+cd ../../../../SFrame
 source setup.sh
 make -j4
 cd ../CMSSW_*/src/UHH2
