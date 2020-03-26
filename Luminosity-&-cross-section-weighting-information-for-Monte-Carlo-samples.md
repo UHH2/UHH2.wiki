@@ -29,15 +29,7 @@ The `Number of events` column is your `N_gen`.
 
 This automatically calculates the `Lumi [pb^-1]` value, as `N_gen/xsec`.
 
-3) In your XML config file, you have the line
-
-```
-    <Cycle Name="uhh2::AnalysisModuleRunner" OutputDirectory="./" PostFix="" TargetLumi="35918" >
-```
-
-Here, `TargetLumi` is our `L` in the formula above, and is in pb. (35918 is the total 2016 integrated luminosity).
-
-4) In your XML file, you also have various datasets of the form:
+3) In your XML file, you also have various datasets of the form:
 
 ```
         <InputData Lumi="0.02193" NEventsMax="-1" Type="MC" Version="MC_PYTHIA-QCD-Pt15to30" Cacheable="False">
@@ -47,6 +39,15 @@ Here, `TargetLumi` is our `L` in the formula above, and is in pb. (35918 is the 
 ```
 
 Here, the `Lumi` attribute is exactly the one calculated in the google sheet (i.e. `N_gen / xsec`)
+
+4) In your XML config file, you have the line
+
+```
+    <Cycle Name="uhh2::AnalysisModuleRunner" OutputDirectory="./" PostFix="" TargetLumi="35918" >
+```
+
+Here, `TargetLumi` is our `L` in the formula above, and is in pb. (35918 is the total 2016 integrated luminosity).
+
 
 5) In your AnalysisModule, you should run the [`MCLumiWeight `](https://github.com/UHH2/UHH2/blob/RunII_102X_v1/common/src/MCWeight.cxx#L16) module. 
 
