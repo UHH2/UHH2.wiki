@@ -13,7 +13,7 @@ f = xsec * L / N_gen
 ```
 
 > Aside:
-> - **sample list XML file** refers to the XML file that just lists all the ntuple filenames
+> - **sample list XML file** refers to the XML file that just lists all the ntuple filenames for a given physics sample
 > - **config XML file** refers to the XML file that may include several sample list XML files, as well as which AnalysisModule to run, and any other settings e.g. jet collection, output directory
 
 ## How this is done in UHH2/SFrame
