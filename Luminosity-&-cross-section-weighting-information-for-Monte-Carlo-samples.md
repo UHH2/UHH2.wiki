@@ -96,20 +96,12 @@ As shown earlier, the `Lumi` value you use in your config XML file is used as `1
 
 ❗️❗️ **VERY IMPORTANT** ❗️❗️
 
-> Combining extension or backup samples MUST be done in the same `<InputData>` block. The `Lumi` is the **combined** event counts from those samples.
+> Combining extension or backup samples MUST be done using the same `Lumi` value, which must be calculated using the **combined** event counts from those samples.
 
-e.g. we have a `QCD-Pt600to800` sample list XML, and a separate `QCD-Pt600to800-BACKUP` sample list XML. These correspond to the same phase space and same processes. We'd like to use both in our analysis, to use as much stats as possible. 
+e.g. we have a `QCD-Pt600to800` sample list XML, and a separate `QCD-Pt600to800-BACKUP` sample list XML. These correspond to the same phase space and same processes, with cross section `xsec`. We'd like to use both in our analysis, to use as much stats as possible. 
 
-You **MUST** set it like this in your config XML:
+Then the `Lumi` value that is used for both datasets is calculated as `( N(in QCD-Pt600to800) + N(in QCD-Pt600to800-BACKUP) ) / xsec`.
 
-```
-<InputData Lumi="175103.8656" NEventsMax="-1" Type="MC" Version="QCD-Pt600to800_all_2016v3" Cacheable="False">
-&QCD-Pt600to800;
-&QCD-Pt600to800-BACKUP;
-<InputTree Name="AnalysisTree"/>
-</InputData>
-```
+If you calculate the `Lumi` value for each of these two samples individually, you are essentially assuming 2 separate contributions to the same phase space. This will give you the wrong distribution!
 
-where the `Lumi` value is calculated as `( N(in QCD-Pt600to800) + N(in QCD-Pt600to800-BACKUP) ) / xsec`.
-
-If you put them into separate `<InputData>` entries and then sum afterwards, you are essentially assuming 2 separate contributions to the same phase space. This will give you the wrong distribution.
+In your config XML you can either put them in one `<InputData>` block or two - if two, you should ensure that the `Lumi` parameter is the same for both.
