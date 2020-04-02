@@ -32,7 +32,9 @@ Checkwrite Result:
 Success: Able to write in /store/group/uhh/uhh2ntuples/RunII_102X_v2/dummy/ on site T2_DE_DESY
 ```
 
-If you don't see this, you may not have permission to write to the area (it should be obvious from the output message). Please ask Hartmut for permission.
+If you don't see this, you may not have permission to write to the area (it should be obvious from the output message). See https://twiki.cern.ch/twiki/bin/view/CMSPublic/CRAB3Commands#crab_checkwrite for reference
+
+Please ask Hartmut if you need to be given permission to write to the area.
 
 ## Trade-offs
 
