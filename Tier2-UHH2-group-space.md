@@ -39,7 +39,10 @@ Please ask Hartmut if you need to be given permission to write to the area.
 ## Trade-offs
 
 ✅ Shared area for all ntuples, easier to maintain (hopefully)
+
 ✅ Doesn't get replicated, so takes up 1/2 disk space
 
+
 ❌ Doesn't get replicated, so no backup incase things go 💩 
+
 ❌ Harder to track ownership of files in XMLs
