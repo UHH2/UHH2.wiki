@@ -105,6 +105,9 @@ source /cvmfs/cms.cern.ch/crab3/crab_slc6.sh
 voms-proxy-init -voms cms --valid 79:00
 # If you have certificate difficulties, maybe worth trying: export X509_USER_PROXY=/tmp/x509up_u26160
 ```
+
+If you haven't already, check you can write to the shared group area: https://github.com/UHH2/UHH2/wiki/Tier2-UHH2-group-space
+
 The next step is submission:
 ```
 cd UHH2/scripts/crab
