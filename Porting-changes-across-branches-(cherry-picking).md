@@ -54,6 +54,16 @@ One can also cherry-pick a range of commits: by using `git cherry-pick -x <hash 
 
 The previous command will automatically commit to your branch. You can carry on editing, or push to your fork & make a pull request.
 
+## Cherry-picking a range of commits
+
+If you want to cherry-pick a range of commits, e.g. from `asd1234` to `zxc4567`, where the latter is newer than the former, you can do:
+
+```
+git cherry-pick -x asd1234^..zxc4567
+```
+
+❗️ **Note the `^`** after the first commit hash: this gets the commit hash _prior_ to `asd1234`, which is what git wants in a range. Otherwise it will only start from the commit _after_ `asd1234`!
+
 Some links:
 
 - https://git-scm.com/docs/git-cherry-pick
