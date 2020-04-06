@@ -70,7 +70,7 @@ Sometimes a cherry-pick encounters clashes; even if you've followed the same his
 
 Another way: get the PR, then rebase & squash it, convert to patch, apply that instead.
 
-e.g. I want #1491, which consists of 3 commits. 2nd commit causes clash.
+e.g. I want [PR#1491](https://github.com/UHH2/UHH2/pull/1491), which consists of 3 commits. 2nd commit causes clash.
 
 1) `git fetch UHH pull/1491/head` this will get the HEAD after the PR commits
 
