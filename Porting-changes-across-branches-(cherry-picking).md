@@ -64,6 +64,30 @@ git cherry-pick -x asd1234^..zxc4567
 
 ❗️ **Note the `^`** after the first commit hash: this gets the commit hash _prior_ to `asd1234`, which is what git wants in a range. Otherwise it will only start from the commit _after_ `asd1234`!
 
+## Cherry-pick clashes / squashing a PR
+
+Sometimes a cherry-pick encounters clashes; even if you've followed the same history of commits, then this can still occur. This can be frustrating, because subsequent commits may fix it (but you can't apply them yet).
+
+Another way: get the PR, then rebase & squash it, convert to patch, apply that instead.
+
+e.g. I want #1491, which consists of 3 commits. 2nd commit causes clash.
+
+1) `git fetch UHH pull/1491/head` this will get the HEAD after the PR commits
+
+2) `git checkout FETCH_HEAD` since the previous command leaves a detached head otherwise
+
+3) `git checkout -b fetch1491` checkout a branch for good measure
+
+4) Using `git log`, figure out the commit **prior** to the ones you want to squash: e.g. here it's `7557b7e8`, so I do: `git rebase -i 7557b7e8`
+
+5) Now you can `pick` the 1st commit, and choose `squash` (or whatever) for subsequent commits
+
+6) Once saved, you now have the PR in one or more squashed commits. You can now generate a patch for this:  e.g. for commit `3306b56f`, I do: `git format-patch -1 3306b56f`. NB slightly different args for multiple commits, look it up
+
+7) Now switch back to your original branch you were using (`git checkout ...`), and apply the patch file: `git am < 0001-Bug-fix-crash-in-MCPileupReweight.patch`
+
+8) Compile and check all OK.
+
 Some links:
 
 - https://git-scm.com/docs/git-cherry-pick
