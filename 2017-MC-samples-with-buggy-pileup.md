@@ -1,8 +1,10 @@
-The first round of 2017 MC samples had a bug in the pileup mixing, causing -ve # PU, lots of 0 PU, and different PU distributions for the same PU conditions. Obviously, this is all undesired.
+The first round of 2017 MC samples had a bug in the pileup mixing, causing -ve # PU, lots of 0 PU, and different PU distributions for the same PU conditions. Obviously, this is all undesired and massive mess.
 
 This was fixed for 2017 MiniAODv2 **but not all samples have the fix**. ⚠️ 
 
-To tell if your miniaod dataset has the PU fix:
+If your sample has `new_pmx` in its name, it has the fix.
+
+Otherwise, to tell if your miniaod dataset has the PU fix:
 
 1) Find its parent in DAS: `parent dataset=/...`
 
