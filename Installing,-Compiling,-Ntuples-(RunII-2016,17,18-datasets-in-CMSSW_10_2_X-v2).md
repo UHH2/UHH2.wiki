@@ -36,6 +36,8 @@ Can be found here: https://docs.google.com/spreadsheets/d/1wqwhKtALjZcejfTXgWE5d
 
 Installing requires installing FastJet, SFrame, and UHH2. This is now done via one script. It is assumed that a CMS environment is available on the machine.
 
+❗ This branch requires a **SL6** machine, and _not_ an EL7 machine. e.g. `naf-cms11.desy.de` or `lxplus6.cern.ch`.
+
 **Before you begin:** it is a good idea to create an empty directory, and in there run the following commands. This ensures it will not clash with any existing installations of FastJet, SFrame, & UHH2.
 
 **Also** please don't skip installing FastJet & SFrame - fresh copies are needed, otherwise you will get issues linking & compiling things.
