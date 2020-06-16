@@ -23,6 +23,7 @@
 - **Analysis info**
   - [crab kill, follow-up tasks, duplicates](crab-kill,-follow-up-tasks,-duplicates)
   - [Creating & using luminosity ROOT file in SFrame](Creating-&-using-luminosity-ROOT-file-in-SFrame)
+  - [Finding a MINIAOD file from an ntuple event](Finding-a-MINIAOD-file-from-an-ntuple-event)
   - [Luminosity & cross-section weighting information for Monte Carlo samples](Luminosity-&-cross-section-weighting-information-for-Monte-Carlo-samples)
   - [NtupleFormat](NtupleFormat)
   - [Pileup reweighting for MC](Pileup-reweighting-for-MC)
