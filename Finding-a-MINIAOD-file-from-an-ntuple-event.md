@@ -39,7 +39,7 @@ process.source.eventsToProcess = cms.untracked.VEventRange('1:52108988')
 
 The string is in the format `RUN_NUMBER:EVENT_NUMBER`.
 
-More info: https://twiki.cern.ch/twiki/bin/view/CMSPublic/SWGuidePoolInputSources
+More info: https://twiki.cern.ch/twiki/bin/view/CMSPublic/SWGuidePoolInputSources#Example_6_Selecting_Input_Lumi_B
 
 
 5. Running your CMSSW config should now only run over that one event.
