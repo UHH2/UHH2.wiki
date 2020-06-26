@@ -10,6 +10,8 @@ In particular, this method is used for the disk failure at T2 DESY (June 2020) t
 
 N.B. "lumilist" is used here to refer to a JSON of runs/lumisections.
 
+N.B.2 all script referred to here are in `UHH2/scripts`, apart from `compareJSON.py` and `mergeJSON.py`, which already exist in CMSSW, and are executable from any location.
+
 # Method
 
 ## Create list of ntuples to check
