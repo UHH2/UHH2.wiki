@@ -81,3 +81,4 @@ compareJSON.py --sub dataset_all.json lumilist_X_nobad.json missing.json
 ```
 
 You can then use `missing.json` in your `crab_template.py` in the `config.Data.lumiMask` attribute.
+You may need to modify the `get_request_name()` function in `crab_template.py` if you already ran the original CRAB jobs.
