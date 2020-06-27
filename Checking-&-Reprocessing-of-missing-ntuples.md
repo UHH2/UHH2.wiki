@@ -25,6 +25,8 @@ N.B.2 all script referred to here are in `UHH2/scripts`, apart from `compareJSON
 where the list of missing ntuples should just be a txt file with a list of filepaths, e.g. the list from Christoph Wissing.
 This script will produce the file `X_nobad.xml`.
 
+> **NB** at this point, if you are running over MC, you may want to save yourself some trouble, by running the `readaMCatNloEntries.py` script over the new `X_nobad.xml` file. Comparing it to the number in the google sheet, you can see what fraction of events are missing, and whether it is worth processing them. e.g. if you only lose 1% of a large QCD MC, it may not be important.
+
 1. Convert that into plain txt:
 
 ```
@@ -82,3 +84,7 @@ compareJSON.py --sub dataset_all.json lumilist_X_nobad.json missing.json
 
 You can then use `missing.json` in your `crab_template.py` in the `config.Data.lumiMask` attribute.
 You may need to modify the `get_request_name()` function in `crab_template.py` if you already ran the original CRAB jobs, to avoid clashing names.
+
+## Setting up the new XML
+
+After your CRAB jobs have finished, and you have dumped the new files into an XML files, you can use the `crab/combineXML.py` script to combine with your `X_nobad.xml`. Then you can use `readaMCatNloEntries.py` as per usual, and commit it to the UHH2-datasets repository.
