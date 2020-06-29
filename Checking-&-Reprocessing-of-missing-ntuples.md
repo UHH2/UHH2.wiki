@@ -19,7 +19,7 @@ N.B.2 all script referred to here are in `UHH2/scripts`, apart from `compareJSON
 (Optional) Create a copy of the XML, excluding certain (e.g. missing) ntuples:
 
 ```
-./commentOutBadXML.sh <XML filename> <list of missing ntuples>
+./commentOutBadXML.py <XML filename> <list of missing ntuples>
 ```
 
 where the list of missing ntuples should just be a txt file with a list of filepaths, e.g. the list from Christoph Wissing.
@@ -30,7 +30,7 @@ This script will produce the file `X_nobad.xml`.
 1. Convert that into plain txt:
 
 ```
-./xmlToTxt.sh X_nobad.xml X_nobad.txt
+./xmlToTxt.py X_nobad.xml X_nobad.txt
 ```
 
 ## Create lumi list from list of ntuples
