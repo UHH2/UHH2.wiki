@@ -28,6 +28,8 @@ There are a few key differences with respect to the RunII_102X_V2 branch:
 
 - Please commit XML files to the 106X_**v1** branch.
 
+- Issues/TODOs of improvements: https://github.com/UHH2/UHH2/issues/1520
+
 ## The Datasets Sheet
 
 Can be found here: https://docs.google.com/spreadsheets/d/1xJjL1RCMNv-GNNqJ0XKARd9SYYzJftD3--QdB3wPQyw/edit?usp=sharing
@@ -36,7 +38,7 @@ Can be found here: https://docs.google.com/spreadsheets/d/1xJjL1RCMNv-GNNqJ0XKAR
 
 Installing requires installing FastJet, SFrame, and UHH2. This is now done via one script. It is assumed that a CMS environment is available on the machine.
 
-❗ This branch requires an EL7 machine. e.g. `naf-cms15.desy.de`.
+❗ This branch requires an EL7 machine. e.g. `naf-cms-el7.desy.de`.
 
 **Before you begin:** it is a good idea to create an empty directory, and in there run the following commands. This ensures it will not clash with any existing installations of FastJet, SFrame, & UHH2.
 
