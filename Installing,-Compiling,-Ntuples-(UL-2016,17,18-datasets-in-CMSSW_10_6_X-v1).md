@@ -20,6 +20,8 @@ There are a few key differences with respect to the RunII_102X_V2 branch:
 
 - Can be used for normal data analysis, but it's not recommended yet.
 
+- Check with Robin or Andrea in case of doubts.
+
 ## Other things of note
 
 - Ntuples made in 102X can also be used
