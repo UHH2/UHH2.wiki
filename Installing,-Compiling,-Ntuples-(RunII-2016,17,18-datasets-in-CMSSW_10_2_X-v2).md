@@ -18,6 +18,10 @@ There are a few key differences with respect to the RunII_102X_V1 branch:
 
 > The original DeepAK8 training was designed for 2016v2. 2016v3 and newer datasets were made in 94X, which retains more info about low pT particles; therefore the same classifier cannot be run. The newer (v2) training is optimised for these releases, and ensures the same performance as the original training in 2016v2.
 
+- Can be installed on SL6 or EL7 machine architectures
+
+**This is now the recommended 102X branch - updates will not be made to older 102X branches**
+
 ## Who needs this
 
 - If you want the optimal DeepAK8 training for 2016v3/17/18 ntuples.
@@ -26,7 +30,7 @@ There are a few key differences with respect to the RunII_102X_V1 branch:
 
 - Ntuples made in 102X_v2 can also be used in 102X_v1, and vice versa.
 
-- Please commit XML files to the 102X_**v2** branch, not the v1 one.
+- Please commit XML files to the RunII_102X_**v2** directory in the [UHH2-datasets](github.com/UHH2/UHH2-datasets) repo, not the v1 one.
 
 ## The Datasets Sheet
 
@@ -36,7 +40,7 @@ Can be found here: https://docs.google.com/spreadsheets/d/1wqwhKtALjZcejfTXgWE5d
 
 Installing requires installing FastJet, SFrame, and UHH2. This is now done via one script. It is assumed that a CMS environment is available on the machine.
 
-❗ This branch requires a **SL6** machine, and _not_ an EL7 machine. e.g. `naf-cms11.desy.de` or `lxplus6.cern.ch`.
+❗ This branch can be installed on either SL6 or EL7 machines. However, once installed, you should not try and recompile under a different machine architectures - it will break lots of things
 
 **Before you begin:** it is a good idea to create an empty directory, and in there run the following commands. This ensures it will not clash with any existing installations of FastJet, SFrame, & UHH2.
 
