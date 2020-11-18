@@ -21,7 +21,7 @@ There are 2 types of computing operating systems/architectures in use:
 
 ⚠️ ❗️ Code (e.g. CMSSW) compiled on one of these cannot run on the other! ❗️  ⚠️ 
 
-In CMSSW, you have a `SCRAM_ARCH` environment variable that holds the operating system and GCC version information, e.g. `slc6_amd64_gcc700`. Older CMSSW releases (e.g. 10_2_X) are only available for use on `slc6_*` operating systems, while newer ones (10_6_X and 11_X) are for use on `slc7_*` operating systems only. You cannot do e.g. `cmsrel 10_2_10` on a `slc7` machine.
+In CMSSW, you have a `SCRAM_ARCH` environment variable that holds the operating system and GCC version information, e.g. `slc6_amd64_gcc700`. Older CMSSW releases (e.g. 9_4_X) are only available for use on `slc6_*` operating systems, while newer ones (10_6_X and 11_X) are for use on `slc7_*` operating systems only. Some are available for both, e.g. `10_2_17`.
 
 > **Which operating system version do I need for CMSS_X_Y_Z?**
 >
@@ -55,7 +55,7 @@ Add to your htcondor job submit file:
 
 - Use either: `Requirements = ( OpSysAndVer == "CentOS7" || OpSysAndVer == "SL6")`
 
-As stated earlier, if you login to e.g. an EL7 node, you **cannot** natively compile & run your CMSSW_10_2_X environment - you can only do so on a SL6 login node. Similarly, your jobs will only run natively on a SL6 worker node.
+Your jobs will need the same worker node type as your login node.
 
 **BUT** there is a way around this: containers / images.
 
