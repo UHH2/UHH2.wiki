@@ -20,9 +20,11 @@ There are a few key differences with respect to the RunII_102X_V1 branch:
 
 - Can be installed on SL6 or EL7 machine architectures
 
-**This is now the recommended 102X branch - updates will not be made to older 102X branches**
+**This is now the recommended 102X branch - updates will not be made to older 102X branches** ❗
 
 ## Who needs this
+
+- If you want a 102X branch to install on EL7 machines
 
 - If you want the optimal DeepAK8 training for 2016v3/17/18 ntuples.
 
