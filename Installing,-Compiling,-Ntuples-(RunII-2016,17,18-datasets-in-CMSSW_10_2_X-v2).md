@@ -8,6 +8,10 @@
 4. [Jet Collections](#jet-collections)
 5. [GenJet Collections](#genjet-collections)
 
+
+### ❗ This is now the recommended 102X branch - updates will not be made to older 102X branches ❗
+
+
 # Differences vs RunII_102X_v1
 
 There are a few key differences with respect to the RunII_102X_V1 branch:
@@ -19,8 +23,6 @@ There are a few key differences with respect to the RunII_102X_V1 branch:
 > The original DeepAK8 training was designed for 2016v2. 2016v3 and newer datasets were made in 94X, which retains more info about low pT particles; therefore the same classifier cannot be run. The newer (v2) training is optimised for these releases, and ensures the same performance as the original training in 2016v2.
 
 - Can be installed on SL6 or EL7 machine architectures
-
-**This is now the recommended 102X branch - updates will not be made to older 102X branches** ❗
 
 ## Who needs this
 
