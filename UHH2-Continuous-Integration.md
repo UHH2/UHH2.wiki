@@ -107,6 +107,19 @@ There are then many ntuple jobs, one per {data, MC} * {year}. Each one does the 
 - Deploy webpages to DFS
 - Post a comment on the  Github PR with a "summary" (not a Github PR Review), with tables of differing variables, delta timings, and size per branch.
 
+## Openshift explainer
+
+Openshift is a PaaS (Platform-as-a-Service): basically a way to build & run an application or service in the cloud via containers. CERN has a central Openshift service to host small apps, like ours. Openshift can be linked to a Gitlab or Github repo. When you push an update the source code of the app, it will automatically build a new image, deploy it, and start it running.
+
+In our case, we are running a small python HTTP server using the `gunicorn` package, and using the `Flask` package to run the app itself. The purpose of the app is to listen for HTTP `POST` requests coming from Github, interpreting them, and then telling Gitlab what to do by creating a new branch with an updated `.gitlab-ci.yaml`. The `POST` request is setup in Github using a webhook, specifying the destination address of our app. When e.g. a Pull Request is made, it will send the info about the PR to the app as JSON. 
+
+There are a few files necessary for the Openshift python app:
+
+- `requirements.txt` - to install gunicorn, Flask, etc when building the image
+- `app.sh` - do any initial setup,  run gunicorn server. This is a "magic" filename: openshift will run this instead of `wsgi.py`
+- `wsgi.py` - for gunicorn to run
+- `openshiftapp.py` - actual server logic via Flask, handle incoming POST requests from Github on the `*/gitlab-forward` route.
+
 ## Various whys
 
 - Why Gitlab CI?
