@@ -163,4 +163,4 @@ There are then many ntuple jobs, one per {data, MC} * {year}. Each one does the 
  
 ## Detailed setup instructions
 
-See:
+See: [UHH2 Continuous Integration Setup Instructions](UHH2-Continuous-Integration-Setup-Instructions)
