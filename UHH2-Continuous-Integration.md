@@ -76,9 +76,9 @@ A diagram of this whole thing is here:
 
 [[images/UHH2-integration-flowchart.png]]
 
-## The CI pipeline
+## The Gitlab CI pipeline
 
-An outline of the steps it runs. This is all configured in the [`.gitlab-ci.yml`](https://gitlab.cern.ch/raggleto/UHH2-integration/blob/master/.gitlab-ci.yml) file.
+An outline of the steps it runs. This is all configured in the [`.gitlab-ci.yml`](https://gitlab.cern.ch/UHH2/UHH2-integration/blob/master/.gitlab-ci.yml) file.
 
 - Setup CVMFS, and other things so that CMSSW can be installed
 - Get UHH2 code from Github, both the current (reference) version, and with the new version with the PR patch.
@@ -97,7 +97,7 @@ If ntuples are to be made, then the pipeline continues:
 There are then many ntuple jobs, one per {data, MC} * {year}. Each one does the following:
 
 - Get the reference input file from EOS (previously put there manually by me)
-- Run cmsRun with the chosen ntuple configuration over it to make a ntuple
+- Run `cmsRun` with the chosen ntuple configuration over it to make a ntuple
 - Save timings to JSON, and save branch size info to JSON
 - Also save branch data (values) to JSON (yes, horribly inefficient, but we need a ROOT/dictionary-independent format since the class variables may differ)
 - Do this for both the new & reference UHH2 versions
@@ -105,18 +105,18 @@ There are then many ntuple jobs, one per {data, MC} * {year}. Each one does the 
 - Also do comparison of values, e.g. which variables have all 0s, which differ between the new & reference UHH2 ntuples.
 - Make a webpage with all plots, plus timing and size info per branch as tables
 - Deploy webpages to DFS
-- Post a comment on the  Github PR with a "sumary" (not a Github PR Review), with tables of differing variables, delta timings, and size per branch.
+- Post a comment on the  Github PR with a "summary" (not a Github PR Review), with tables of differing variables, delta timings, and size per branch.
 
 ## Various whys
 
 - Why Gitlab CI?
 	- Because CERN has their own version with lots of workers, space, good starting images, and it is relatively easy to configure via the `.gitlab-ci.yml` file
 
-- Why not TravisCI?
-	- Because our jobs typically run much longer than the maximum time, and one would have to setup the base image as well
+- Why not TravisCI/etc?
+	- Because our jobs typically run much longer than the maximum time, and one would have to setup the base image as well.
 
 - Why not use a custom Docker image?
-	- That is one possibility, especially since we have some yum packages that have to be installed. The default SLC6/CC7 images are quite nice, and come with CVMFS setup on them already (the most crucial part, since we get our software through it.) However it does involve an additional setup of image building, and setting up the image correctly to be able to access CVMSFS, etc.
+	- That is one possibility, especially since we have some `yum` packages that have to be installed. The default SLC6/CC7 images are quite nice, and come with CVMFS setup on them already (the most crucial part, since we get our software through it.) However it does involve an additional setup of image building, and setting up the image correctly to be able to access CVMSFS, etc.
 
 - Why have 2 different repositories?
 	- We have one (Github) repository for the main UHH2 code, and another (Gitlab) repository just for the CI scripts. This way we can separately develop each. Additionally, putting it in the UHH2 repository (which relies on branches for different "releases") would be a nightmare to keep every branch up to date. Far better to separate it out as a branch-independent feature.
