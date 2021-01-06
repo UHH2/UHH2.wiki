@@ -50,6 +50,7 @@
   - [Compiling and installing fastjet, fastjet contrib
 ](Compiling-and-installing-fastjet,-fastjet-contrib)
   - [Continuous Integration](UHH2-Continuous-Integration)
+  - [Continuous Integration Setup Instructions](UHH2-Continuous-Integration-Setup-Instructions)
   - [Debugging tips](Debugging-Tips)
   - [git(hub) tutorial](Git-(hub)-tutorial)
   - [Handling different years (RunII_102_v1 10_2_X and beyond)](Handling-different-years-(RunII_102_v1---10_2_X-and-beyond))
