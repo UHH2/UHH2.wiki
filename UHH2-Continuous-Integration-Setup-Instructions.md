@@ -106,11 +106,9 @@ Needed since Openshift app is in the Gitlab repo
 
 - To get MINIAOD input files for ntuples, we put them on EOS/cernbox beforehand, then in the CI job we use `xrdcp` to copy then from EOS to the CI worker.
 
-- First, the MINIAOD files must be copied across to your EOS. The list of files is stored as part of the cmsRun configs in `cmsrun_jobs.py`. Use the `generateXrdcpCmds.py` to create the commands to copy the files across to EOS, first modifying the destination (i.e. your EOS directory). I find it useful to pipe them into a script and execute it. This step only needs to be done once, or when you add new jobs to `cmsrun_jobs.py`.
+- First, the MINIAOD files must be copied across to the service account EOS. The list of files is stored as part of the cmsRun configs in `cmsrun_jobs.py`. Use the `generateXrdcpCmds.py` to create the commands to copy the files across to EOS. I find it useful to pipe them into a script and execute it. This step only needs to be done once, or when you add new jobs to `cmsrun_jobs.py`. Note that this has to be done on LXPLUS as NAF can't access EOS. Also, you have to do `voms-proxy-init` beforehand, as well as a `kinit` for the service account, so that you can (a) get files via xrootd, (b) put them in service account EOS.
 
-**TODO**: use service account EOS for this?
-
-- Then in Gitlab add a variable `EOS_USERNAME` with your CERN username
+- Then in Gitlab add a variable `EOS_USERNAME` with service account username
 
 ## Setup webpage
 
