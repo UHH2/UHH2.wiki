@@ -79,7 +79,9 @@ Needed since Openshift app is in the Gitlab repo
 
 - To authenticate, we need a "Personal access token" for this account from Github: "Settings" > "Developer Settings" > "Personal access tokens". Click "Generate new token" button. Give it a name, and ensure that only `public_repo` is ticked. Then copy the token.
 
-- We then add this to the Gitlab CI as an environment variable: In your Gitlab repo: "Settings" > "CI/CD" > expand "Variables". Add variable with key `GITHuB_TOKEN` and paste your deploy key in the "Value" field.
+- We then add this to the Gitlab CI as an environment variable: In your Gitlab repo: "Settings" > "CI/CD" > expand "Variables". Add variable with key `GITHUB_TOKEN` and paste your deploy key in the "Value" field.
+
+## Add other env vars to Gitlab
 
 ## Links
 
