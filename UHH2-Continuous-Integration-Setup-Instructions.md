@@ -4,7 +4,7 @@ Steps:
 
 - Enable UHH2 Github webhook
 - Setup Gitlab repo
-- Setup Openshift server to listen for Github
+- Setup Openshift app
 - Setup Gitlab CI
 - Copy input MINIAOD files
 - Setup webpage
@@ -17,8 +17,8 @@ Steps:
 
 ## Enable UHH2 Github webhook
 
-- Go to [UHH2 > Settings > Webhooks](https://github.com/UHH2/UHH2/settings/hooks)
-- If webhook isn't there: `Add webhook` button
+- Go to ["UHH2" > "Settings" > "Webhooks"](https://github.com/UHH2/UHH2/settings/hooks) in Github
+- If webhook isn't there: "Add webhook" button
   - Payload URL: `http://uhh2-paas.web.cern.ch/gitlab-forward` (the root URL should match your Openshift site name)
   - Content type: `application/JSON`
   - Under `Which events would you like to trigger this webhook?`, choose `Let me select individual events.`, and ensure `Labels` and `Pull Requests` are selected.
@@ -33,17 +33,17 @@ Needed since Openshift app is in the Gitlab repo
 
 > The CI pipeline is actually run on a fork of the UHH2/UHH2-integration gitlab repo, since it contains private variables (e.g. passwords). I highly recommend you also do the same, otherwise anyone with access to the repo settings (e.g. in an organisation) may also be able to see your secrets!
 
-- `Settings` > `General`: `Project visibility: Internal` (must be Internal or Public to work)
+- "Settings" > "General": `Project visibility: Internal` (must be Internal or Public to work)
 
 ## Setup Openshift repo
 
 - Request an Openshift project:
   - Go to the [Web Services portal](https://webservices.web.cern.ch/)
-  - Click on 'Create a Website'
-  - 'Name': `uhh2-paas`, 'Description': `PaaS for UHH2 integration`, 'Category': `Official website`, 'Site type': `Paas Web Application`
+  - Click on "Create a Website"
+  - "Name": `uhh2-paas`, "Description": `PaaS for UHH2 integration`, "Category:: `Official website`, "Site type": `Paas Web Application`
   - After a few minutes, you will receive an e-mail telling you that your OpenShift website has been created.
 
-- After being created, go to `Site Access & Permissions`: ensure visibility is set to `Internet` (so it can be seen outside the CERN network by Github)
+- After being created, go to "Site Access & Permissions": ensure visibility is set to `Internet` (so it can be seen outside the CERN network by Github)
 
 - To administer the Openshift server, go to `https://openshift.cern.ch/console/project/uhh2-paas`
 
@@ -51,19 +51,23 @@ Needed since Openshift app is in the Gitlab repo
 
 > Each project in OpenShift provisions a unique SSH key that can be used to pull private repositories. Gitlab "Deploy keys" allow read-only or read-write (if enabled) access to your repository.
 
-- First, obtain the public part of the SSH key. From your dashboard in OpenShift, go to 'Resources' > 'Secrets' and select `sshdeploykey`. Clicking on 'show annotations' will display the public key (next to 'cern.ch/ssh-public-key')
+- First, obtain the public part of the SSH key. From your dashboard in OpenShift, in the sidebar go to "Resources" > "Secrets" and select `sshdeploykey`. Clicking on "show annotations" will display the public key (next to `cern.ch/ssh-public-key`)
 
-- In your Gitlab repo, go to 'Settings' > 'Repository' (https://gitlab.cern.ch/raggleto/UHH2-integration/-/settings/repository), under "Deploy Keys" add a new key, with the public part you just copied. Also ensure that "Write access allowed" is ticked.
+- In your Gitlab repo, go to "Settings:" > "Repository", under "Deploy Keys" add a new key, with the public part you just copied. Also ensure that `Write access allowed` is ticked.
 
-- We can now setup our project in Openshift. From the Openshift dashboard: "Add to Project" > "Browse Catalog" > "Python". In the popup box, hit "Next". Then leave the python version at "Latest", give it the name "uhh2-integration", and for the git repository give it the Gitlab **SSH** URL: e.g. `ssh://git@gitlab.cern.ch:7999/XXX/UHH2-integration.git`. Then hit "Create".
+- We can now setup our project in Openshift. From the Openshift dashboard: "Add to Project" > "Browse Catalog" > "Python". In the popup box, hit "Next". Then leave the python version at "Latest", give it the name "uhh2-integration", and for the git repository give it your Gitlab **SSH** URL: e.g. `ssh://git@gitlab.cern.ch:7999/XXX/UHH2-integration.git`. Then hit "Create".
 
 > Must be SSH, not https, otherwise deploy key won't work
 
-- Note that the deploy key is only available whilst it is _building_ the image, not when it is actually _running_. We also need access to it when running to be able to push to gitlab. To do this, we will mount the secret as a volume. From Openshift dashboard sidebar, "Resources" > "Secrets". Click on "sshdeploykey", then "Add to Application" button in upper right. In the popup box, select your application (uhh2-integration), 
-then select "Volume", and enter `/secret` as the Mount Path.
+- Note that the deploy key is only available whilst it is _building_ the image (i.e. _pulling_ from gitlab), not when it is actually _running_. We also need access to it when running to be able to _push_ to gitlab. To do this, we will mount the secret as a volume. From Openshift dashboard sidebar, "Resources" > "Secrets". Click on "sshdeploykey", then "Add to Application" button in upper right. In the popup box, select your application (uhh2-integration), then select "Volume", and enter `/secret` as the Mount Path. This location is used in the `app.sh` script.
 
-From Openshift dashboard sidebar, "Applications" > "Deployments", then click on the **name** of your deployment (e.g. `uhh2-integration`). This will show you info about the running app, and show past versions. You should see 4 tabs: "History", "Configuration", "Environment", "Events". Click on "Configuration".
+- You can see info about your application deployment. From Openshift dashboard sidebar, "Applications" > "Deployments", then click on the **name** of your deployment (e.g. `uhh2-integration`). You can also get here from the main dashboard page, by clicking on the name of your application ("uhh2-integration"). This will show you info about the running app, and show past versions. You should see 4 tabs: "History", "Configuration", "Environment", "Events". 
 
+- We also need to add some variables for `git commit` & `push` to work properly. This is done by setting environment variables in the application. In the application deployment page, under the "Environment" tab, use the "Add Value" button to add `GIT_USERNAME` and `GIT_EMAIL` with your CERN Gitlab username & email. These are automatically used by the `app.sh` script.
+
+- We can also set the building of the app to happen automatically, whenever the gitlab repo is updated. From the sidebar, click on "Builds" > "Builds". Then click on your app's name. This will show you info about the building of the app, and show past versions. You should see 4 tabs: "History", "Configuration", "Environment", "Events". Click on "Configuration". Copy the "Generic Webhook URL". Now go into your Gitlab repo, "Settings" > "Webhooks". Paste the copied URL into the "URL" field. Tick `Push events`, and type `master` into the "Branch name or wildcard pattern to trigger on" field. (This ensures builds only happen for master branch; other branches are for PR testing, so we don't want them to trigger a rebuild!). Also tick `Enable SSL verification`. Then click the "Add webhook" button.
+
+- Test this by clicking the "Test" dropdown box, and selecting "Push event". It should say "Hook executed successfully: HTTP 200".
 
 ## Links
 
