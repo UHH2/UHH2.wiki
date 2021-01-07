@@ -47,10 +47,18 @@ Needed since Openshift app is in the Gitlab repo
 
 - To administer the Openshift server, go to `https://openshift.cern.ch/console/project/uhh2-paas`
 
-- Get the Openshift "SSH key" to give to Gitlab repo as a "Deploy key". This allows it to commit to Gitlab.
+- We need to get the Openshift "SSH key" to give to Gitlab repo as a "Deploy key". This allows it to commit to Gitlab.
 
-> Deploy keys allow read-only or read-write (if enabled) access to your repository.
+> Each project in OpenShift provisions a unique SSH key that can be used to pull private repositories. Gitlab "Deploy keys" allow read-only or read-write (if enabled) access to your repository.
 
+- First, obtain the public part of the SSH key. From your dashboard in OpenShift, go to 'Resources' > 'Secrets' and select `sshdeploykey`. Clicking on 'show annotations' will display the public key (next to 'cern.ch/ssh-public-key')
+
+- In Gitlab repo, go to 'Settings' > 'Repository' (https://gitlab.cern.ch/raggleto/UHH2-integration/-/settings/repository), under "Deploy Keys" add a new key, with the public part you just copied. Also ensure that "Write access allowed" is ticked.
+
+- 
+
+## Links
 
 https://cern.service-now.com/nav_to.do?uri=%2Fkb_view.do%3Fsysparm_article%3DKB0004358
+
 https://cern.service-now.com/service-portal/?sys_kb_id=1423fd0a4f2cb2807db7d3ef0310c734&id=kb_article_view&sysparm_rank=12&sysparm_tsqueryId=ad5bbda51bada450f86e40498b4bcbbe
