@@ -23,4 +23,4 @@ Here is a list of various responsibilities, along with some links to other wiki 
 - Maintain PR testing & visualisation system: [UHH2 Continuous Integration](UHH2-Continuous-Integration), [UHH2 Continuous Integration Setup](UHH2-Continuous-Integration-Setup-Instructions)
   - It's a bit complex and messy, since I had to basically bolt it all together myself, but hopefully not too much should need updating apart from more cmsRun cases
 - Maintaining & writing wiki documentation (and getting users to help out with this). Remember to add to the sidebar, otherwise it's invisible
-- I gave a tutorial on git & github, which was popular. May be worth repeating, or doing other tutorials (e.g. on certain C++/python/debugging/ROOT topics) if you fancy. Half-time cake was also popular.
+- I gave a tutorial on git & github, which was popular. May be worth repeating, or doing other tutorials (e.g. on certain C++/python/debugging/ROOT topics) if you fancy. Half-time cake 🍰 was also popular.
