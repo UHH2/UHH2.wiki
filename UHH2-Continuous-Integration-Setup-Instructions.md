@@ -2,13 +2,15 @@ Following the intro page: [UHH2 Continuous Integration](UHH2-Continuous-Integrat
 
 Steps:
 
-- Enable UHH2 Github webhook
-- Setup Gitlab repo
-- Setup Openshift app
-- Setup Github collaborator account
-- Setup Gitlab CI
-- Copy input MINIAOD files
-- Setup webpage
+- [Assumptions](#Assumptions)
+- [Enable UHH2 Github webhook](#Enable-UHH2-Github-webhook)
+- [Setup Gitlab repo](#Setup-Gitlab-repo)
+- [Setup Openshift app](#Setup-Openshift-app)
+- [Setup Github collaborator account (Allowing Gitlab to write stuff to Github)](#Setup-Github-collaborator-account-(Allowing-Gitlab-to-write-stuff-to-Github))
+- [Setup Gitlab CI](#Setup-Gitlab-CI)
+  - [Kerberos token / CERN service account](#Kerberos-token-/-CERN-service-account)
+- [Copy input MINIAOD files](#Copy-input-MINIAOD-files)
+- [Setup webpage](#Setup-webpage)
 
 ## Assumptions
 
