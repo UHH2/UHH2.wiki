@@ -55,6 +55,7 @@
   - [git(hub) tutorial](Git-(hub)-tutorial)
   - [Handling different years (RunII_102_v1 10_2_X and beyond)](Handling-different-years-(RunII_102_v1---10_2_X-and-beyond))
   - [Event Class](Event-Class)
+  - [Maintainer Responsibilities](Maintainer-Responsibilities)
   - [Metadata](Metadata)
   - [OS Acronyms](OS-Acronyms)
   - [Performance](Performance)
