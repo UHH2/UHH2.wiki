@@ -8,6 +8,8 @@ This has the advantage that it copies the original commits, with the original co
 
 > Anything in `<...>` is something that the user is supposed to put in place, do not include the `<` `>`!
 
+❗️ It's easiest to do it at the same time the original commit/PR happens - do not wait for them to stack up, as you __will__ miss some, and it will get messy!
+
 ## Howto
 
 Example: you want to port [this commit](https://github.com/UHH2/UHH2/commit/4065979311912e64ef3f2dce3f59b6c1efd177b1) from `RunII_102X_v1` to `RunII_94X_v3`.
