@@ -1,0 +1,23 @@
+Here is a list of various responsibilities, along with some links to other wiki pages with details where available. In no particular order:
+
+- Hold UHH2 meetings to discuss framework issues, questions, etc. Use `cms-uhhanalysis` mailing list. Do it more often when more development, or when people using new datasets. Handy to spot issues, get feedback
+- Responsible for creating repos within UHH2 organisation (Roman may also have access?): for analysis repos, once created I typically give the responsible user admin access so they can administer it themselves
+- Responsible for reviewing, merging (or denying!) PRs for UHH2 and UHH2-datasets repos
+  - For PRs that affect the Ntuple content or values, check that the changes have the desired effect by using the visualisations
+  - For PRs that affect ntuple production, check runtime & memory aren't massively affected **TODO**: monitor RAM usage
+- Cherry-pick commits across releases as necessary (sometimes users do this, sometimes not): [Porting changes across branches (cherry picking)](Porting-changes-across-branches-(cherry-picking))
+- Keep on top of changes to NAF, BIRD (e.g. when we switched from PBS to htcondor, moving to EL7-only)
+  - The SFrameBatch tool is maintained primarily by Steffen Albrecht, so work with him on any BIRD/htcondor changes
+- Help out with user issues e.g. compiling, seg faults, CRAB issues, etc. Some debugging tips I started that you could expand upon: [Debugging Tips](Debugging-Tips)
+- Trying to improve speed / space usage when producing ntuples, since it is a slow bottleneck
+- Being told about storage space running out, and pestering users to tidy up. Also collating stats on usage **TODO** write up usage of UHH2-utils
+- Co-ordinating updates to Ntuple recipe as decreed by POGs. Often handy to get more experienced PhDs/postdocs to monitor one particular object, since you can't cover all of them fully
+- Updating Ntuple recipe & releases as necessary, especially when new datasets come out
+  - Typically, we start a new branch when significant changes to ntuple recipe/content
+  - Timescale for changes might be limited: I found it useful to work backwards. e.g. if it is to be used for deriving scale factors for a P(OA)G, check if there's an imminent target conference to have them used for, then work backwards to figure out when ntuples have to be ready by
+  - This also includes updating `scripts/install.(c)sh` as necessary
+- Help out a bit with central ntuple production on CRAB
+- Get users to actually commit their useful analysis modules e.g. scale factors, hot spot maps
+- Maintain PR testing & visualisation system: [UHH2 Continuous Integration](UHH2-Continuous-Integration), [UHH2 Continuous Integration Setup](UHH2-Continuous-Integration-Setup-Instructions)
+  - It's a bit complex and messy, since I had to basically bolt it all together myself, but hopefully not too much should need updating apart from more cmsRun cases
+- Maintaining & writing wiki documentation (and getting users to help out with this). Remember to add to the sidebar, otherwise it's invisible
