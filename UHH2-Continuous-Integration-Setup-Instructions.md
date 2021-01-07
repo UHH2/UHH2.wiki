@@ -53,9 +53,17 @@ Needed since Openshift app is in the Gitlab repo
 
 - First, obtain the public part of the SSH key. From your dashboard in OpenShift, go to 'Resources' > 'Secrets' and select `sshdeploykey`. Clicking on 'show annotations' will display the public key (next to 'cern.ch/ssh-public-key')
 
-- In Gitlab repo, go to 'Settings' > 'Repository' (https://gitlab.cern.ch/raggleto/UHH2-integration/-/settings/repository), under "Deploy Keys" add a new key, with the public part you just copied. Also ensure that "Write access allowed" is ticked.
+- In your Gitlab repo, go to 'Settings' > 'Repository' (https://gitlab.cern.ch/raggleto/UHH2-integration/-/settings/repository), under "Deploy Keys" add a new key, with the public part you just copied. Also ensure that "Write access allowed" is ticked.
 
-- 
+- We can now setup our project in Openshift. From the Openshift dashboard: "Add to Project" > "Browse Catalog" > "Python". In the popup box, hit "Next". Then leave the python version at "Latest", give it the name "uhh2-integration", and for the git repository give it the Gitlab **SSH** URL: e.g. `ssh://git@gitlab.cern.ch:7999/XXX/UHH2-integration.git`. Then hit "Create".
+
+> Must be SSH, not https, otherwise deploy key won't work
+
+- Note that the deploy key is only available whilst it is _building_ the image, not when it is actually _running_. We also need access to it when running to be able to push to gitlab. To do this, we will mount the secret as a volume. From Openshift dashboard sidebar, "Resources" > "Secrets". Click on "sshdeploykey", then "Add to Application" button in upper right. In the popup box, select your application (uhh2-integration), 
+then select "Volume", and enter `/secret` as the Mount Path.
+
+From Openshift dashboard sidebar, "Applications" > "Deployments", then click on the **name** of your deployment (e.g. `uhh2-integration`). This will show you info about the running app, and show past versions. You should see 4 tabs: "History", "Configuration", "Environment", "Events". Click on "Configuration".
+
 
 ## Links
 
