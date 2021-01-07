@@ -11,8 +11,10 @@ Here is a list of various responsibilities, along with some links to other wiki 
 - Help out with user issues e.g. compiling, seg faults, CRAB issues, etc. Some debugging tips I started that you could expand upon: [Debugging Tips](Debugging-Tips)
 - Trying to improve speed / space usage when producing ntuples, since it is a slow bottleneck
 - Being told about storage space running out, and pestering users to tidy up. Also collating stats on usage **TODO** write up usage of UHH2-utils
-- Co-ordinating updates to Ntuple recipe as decreed by POGs. Often handy to get more experienced PhDs/postdocs to monitor one particular object, since you can't cover all of them fully
+- Co-ordinating updates to Ntuple recipe as decreed by POGs, PPD. Often handy to get more experienced PhDs/postdocs to monitor one particular object, since you can't cover all of them fully
 - Updating Ntuple recipe & releases as necessary, especially when new datasets come out
+  - Occasionally this involves some larger changes, e.g. for 102X we had to change GCC version, which required various C++ updates across the code.
+  - We used one big Github Issue to list & track changes for a new release, so others can add/update as necessary. But you do whatever works best for you
   - Typically, we start a new branch when significant changes to ntuple recipe/content
   - Timescale for changes might be limited: I found it useful to work backwards. e.g. if it is to be used for deriving scale factors for a P(OA)G, check if there's an imminent target conference to have them used for, then work backwards to figure out when ntuples have to be ready by
   - This also includes updating `scripts/install.(c)sh` as necessary
