@@ -114,7 +114,23 @@ Needed since Openshift app is in the Gitlab repo
 
 ## Setup webpage
 
+- Currently, we use a DFS website to publish results from testing. **TODO** move to EOS website, since DFS is slow and horrible to maintain
 
+- To get a DFS page: go to web services: https://webservices.web.cern.ch/webservices/, "Create a new website"
+  - "Site category": `Official website`
+  - "Site name": `uhh2-integration`
+  - "Description": `UHH2 integration test results`
+  - "Site type": `Centrally hosted on DFS`
+
+- Once created, one the management page for your site, go to "Site Access & Permissions":
+  - CERN (SSO) Authentication: Change to `CERN Authentication` if it isn't already
+  - Add your CERN service account to the list of "Authorized users"
+  - Under "Visibility", select `Internet`
+ 
+- In Gitlab, add variables:
+  - `DFS_WEBSITE_NAME`: `uhh2-integration` (i.e. what you wrote for "Site name")
+  - `DFS_WEBSITE_USERNAME`: your CERN service account username
+  - `DFS_WEBSITE_PASSWORD`: your CERN service account password
 
 ## Links
 
