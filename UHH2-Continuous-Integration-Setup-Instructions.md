@@ -12,13 +12,14 @@ Steps:
 
 ## Assumptions
 
-- This assumes the Openshift website is named `uhh2-paas`
+- Anything in `<...>` you should replace as appropriate
+- This assumes the Openshift website is named `uhh2-paas`. It will be referred to as `<openshift_name>`
 
 ## Enable UHH2 Github webhook
 
 - Go to ["UHH2" > "Settings" > "Webhooks"](https://github.com/UHH2/UHH2/settings/hooks) in Github
 - If webhook isn't there: "Add webhook" button
-  - Payload URL: `http://uhh2-paas.web.cern.ch/gitlab-forward` (the root URL should match your Openshift site name)
+  - Payload URL: `http://<openshift_name>.web.cern.ch/gitlab-forward` (the root URL should match your Openshift site name)
   - Content type: `application/JSON`
   - Under `Which events would you like to trigger this webhook?`, choose `Let me select individual events.`, and ensure `Labels` and `Pull Requests` are selected.
   - Ensure the `Active` checkbox is ticked
@@ -39,12 +40,12 @@ Needed since Openshift app is in the Gitlab repo
 - Request an Openshift project:
   - Go to the [Web Services portal](https://webservices.web.cern.ch/)
   - Click on "Create a Website"
-  - "Name": `uhh2-paas`, "Description": `PaaS for UHH2 integration`, "Category:: `Official website`, "Site type": `Paas Web Application`
+  - "Name": `<openshift_name>`, "Description": `PaaS for UHH2 integration`, "Category:: `Official website`, "Site type": `Paas Web Application`
   - After a few minutes, you will receive an e-mail telling you that your OpenShift website has been created.
 
 - After being created, go to "Site Access & Permissions": ensure visibility is set to `Internet` (so it can be seen outside the CERN network by Github)
 
-- To administer the Openshift server, go to `https://openshift.cern.ch/console/project/uhh2-paas`
+- To administer the Openshift server, go to `https://openshift.cern.ch/console/project/<openshift_name>`
 
 - We need to get the Openshift "SSH key" to give to Gitlab repo as a "Deploy key". This allows it to commit to Gitlab.
 
@@ -54,7 +55,7 @@ Needed since Openshift app is in the Gitlab repo
 
 - In your Gitlab repo, go to "Settings:" > "Repository", under "Deploy Keys" add a new key, with the public part you just copied. Also ensure that `Write access allowed` is ticked.
 
-- We can now setup our project in Openshift. From the Openshift dashboard: "Add to Project" > "Browse Catalog" > "Python". In the popup box, hit "Next". Then leave the python version at "Latest", give it the name "uhh2-integration", and for the git repository give it your Gitlab **SSH** URL: e.g. `ssh://git@gitlab.cern.ch:7999/XXX/UHH2-integration.git`. Then hit "Create".
+- We can now setup our project in Openshift. From the Openshift dashboard: "Add to Project" > "Browse Catalog" > "Python". In the popup box, hit "Next". Then leave the python version at "Latest", give it the name "uhh2-integration", and for the git repository give it your Gitlab **SSH** URL: e.g. `ssh://git@gitlab.cern.ch:7999/<yourCERNname>/UHH2-integration.git`. Then hit "Create".
 
 > Must be SSH, not https, otherwise deploy key won't work
 
@@ -68,7 +69,7 @@ Needed since Openshift app is in the Gitlab repo
 
 - Test this by clicking the "Test" dropdown box, and selecting "Push event". It should say "Hook executed successfully: HTTP 200". 
 
-- You can test your app is running & accessible by going to `http://uhh2-paas.web.cern.ch/`. It should say "Hello. This is your new app."
+- You can test your app is running & accessible by going to `http://<openshift_name>.web.cern.ch/`. It should say "Hello. This is your new app."
 
 > How pages are routed is determined in `openshiftapp.py`. The contents of this index pages is defined by the function decorated with [`@app.route('/')`](https://gitlab.cern.ch/UHH2/UHH2-integration/-/blob/4b76208225f0e404ee04c3441a7ebc4ea7a085d0/openshiftapp.py#L97-99) 
 
@@ -130,8 +131,12 @@ Needed since Openshift app is in the Gitlab repo
   - `DFS_WEBSITE_USERNAME`: your CERN service account username
   - `DFS_WEBSITE_PASSWORD`: your CERN service account password
 
+- The website will be available at https://uhh2-integration.web.cern.ch/
+
 ## Links
 
 https://cern.service-now.com/nav_to.do?uri=%2Fkb_view.do%3Fsysparm_article%3DKB0004358
 
 https://cern.service-now.com/service-portal/?sys_kb_id=1423fd0a4f2cb2807db7d3ef0310c734&id=kb_article_view&sysparm_rank=12&sysparm_tsqueryId=ad5bbda51bada450f86e40498b4bcbbe
+
+https://account.cern.ch/account/Help/?kbid=011010
