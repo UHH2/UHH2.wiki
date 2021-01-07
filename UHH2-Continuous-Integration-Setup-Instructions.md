@@ -5,15 +5,14 @@ Steps:
 - Enable UHH2 Github webhook
 - Setup Gitlab repo
 - Setup Openshift app
+- Setup Github collaborator account
 - Setup Gitlab CI
 - Copy input MINIAOD files
 - Setup webpage
-- Setup Github collaborator account
 
 ## Assumptions
 
 - This assumes the Openshift website is named `uhh2-paas`
-- 
 
 ## Enable UHH2 Github webhook
 
@@ -73,7 +72,9 @@ Needed since Openshift app is in the Gitlab repo
 
 > How pages are routed is determined in `openshiftapp.py`. The contents of this index pages is defined by the function decorated with [`@app.route('/')`](https://gitlab.cern.ch/UHH2/UHH2-integration/-/blob/4b76208225f0e404ee04c3441a7ebc4ea7a085d0/openshiftapp.py#L97-99) 
 
-## Allowing Gitlab to write stuff to Github
+- You can monitor what happens when a PR / label is added to Github: if you go to your Openshift application deployment page, and click "View log", you can see it printout the JSON that it gets from Github, as well as other info.
+
+## Setup Github collaborator account (Allowing Gitlab to write stuff to Github)
 
 - The last connection is allowing Gitlab to add labels, write comments etc to GitHub. To do this, I use a separate Github account, whose only purpose is this (to avoid any security leaking), `raggleton-bot`.
 
@@ -81,7 +82,39 @@ Needed since Openshift app is in the Gitlab repo
 
 - We then add this to the Gitlab CI as an environment variable: In your Gitlab repo: "Settings" > "CI/CD" > expand "Variables". Add variable with key `GITHUB_TOKEN` and paste your deploy key in the "Value" field.
 
-## Add other env vars to Gitlab
+## Setup Gitlab CI
+
+- Gitlab CI is automatically enabled when you have a `.gitlab-ci.yml` file.
+
+- However, we need to define some more things & env vars.
+
+### Kerberos token / CERN service account
+
+- A kerberos token is needed to authenticate with CERN services, e.g. for copying files from EOS. You will need a CERN service account to get a kerberos token. Do not use your main CERN account.
+
+- Go to https://account.cern.ch/account/Management/NewAccount.aspx, select "Service", click "Next" button, then:
+  - Login: `uhh2integration`
+  - Name: `UHH2 integration`
+  - Email: `uhh2.integrationNOSPAM@cern.ch`
+  - Description: `UHH2 integration CERN account`
+
+- Set password
+
+- In Gitlab, "Settings" > "CI/CD" > "Variables". Add `KRB_USERNAME` as the service account login, and `KRB_PASSWORD` as the service account password.
+
+## Copy input MINIAOD files
+
+- To get MINIAOD input files for ntuples, we put them on EOS/cernbox beforehand, then in the CI job we use `xrdcp` to copy then from EOS to the CI worker.
+
+- First, the MINIAOD files must be copied across to your EOS. The list of files is stored as part of the cmsRun configs in `cmsrun_jobs.py`. Use the `generateXrdcpCmds.py` to create the commands to copy the files across to EOS, first modifying the destination (i.e. your EOS directory). I find it useful to pipe them into a script and execute it. This step only needs to be done once, or when you add new jobs to `cmsrun_jobs.py`.
+
+**TODO**: use service account EOS for this?
+
+- Then in Gitlab add a variable `EOS_USERNAME` with your CERN username
+
+## Setup webpage
+
+
 
 ## Links
 
