@@ -1,5 +1,10 @@
 Robin gave a tutorial on git & github: https://indico.desy.de/indico/event/23084/
 
+Links to the files:
+
+- PDF: [Git tutorial PDF](files/git_tutorial.pdf "Git tutorial PDF")
+- Keynote: [Git tutorial Keynote](files/git_tutorial.key "Git tutorial Keynote")
+
 ## General git links
 
 - https://git-scm.com/book/en/v2 - ProGit book, very comprehensive
