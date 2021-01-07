@@ -35,7 +35,7 @@ Needed since Openshift app is in the Gitlab repo
 
 - "Settings" > "General": `Project visibility: Internal` (must be Internal or Public to work)
 
-## Setup Openshift repo
+## Setup Openshift app
 
 - Request an Openshift project:
   - Go to the [Web Services portal](https://webservices.web.cern.ch/)
@@ -67,7 +67,19 @@ Needed since Openshift app is in the Gitlab repo
 
 - We can also set the building of the app to happen automatically, whenever the gitlab repo is updated. From the sidebar, click on "Builds" > "Builds". Then click on your app's name. This will show you info about the building of the app, and show past versions. You should see 4 tabs: "History", "Configuration", "Environment", "Events". Click on "Configuration". Copy the "Generic Webhook URL". Now go into your Gitlab repo, "Settings" > "Webhooks". Paste the copied URL into the "URL" field. Tick `Push events`, and type `master` into the "Branch name or wildcard pattern to trigger on" field. (This ensures builds only happen for master branch; other branches are for PR testing, so we don't want them to trigger a rebuild!). Also tick `Enable SSL verification`. Then click the "Add webhook" button.
 
-- Test this by clicking the "Test" dropdown box, and selecting "Push event". It should say "Hook executed successfully: HTTP 200".
+- Test this by clicking the "Test" dropdown box, and selecting "Push event". It should say "Hook executed successfully: HTTP 200". 
+
+- You can test your app is running & accessible by going to `http://uhh2-paas.web.cern.ch/`. It should say "Hello. This is your new app."
+
+> How pages are routed is determined in `openshiftapp.py`. The contents of this index pages is defined by the function decorated with [`@app.route('/')`](https://gitlab.cern.ch/UHH2/UHH2-integration/-/blob/4b76208225f0e404ee04c3441a7ebc4ea7a085d0/openshiftapp.py#L97-99) 
+
+## Allowing Gitlab to write stuff to Github
+
+- The last connection is allowing Gitlab to add labels, write comments etc to GitHub. To do this, I use a separate Github account, whose only purpose is this (to avoid any security leaking), `raggleton-bot`.
+
+- To authenticate, we need a "Personal access token" for this account from Github: "Settings" > "Developer Settings" > "Personal access tokens". Click "Generate new token" button. Give it a name, and ensure that only `public_repo` is ticked. Then copy the token.
+
+- We then add this to the Gitlab CI as an environment variable: In your Gitlab repo: "Settings" > "CI/CD" > expand "Variables". Add variable with key `GITHuB_TOKEN` and paste your deploy key in the "Value" field.
 
 ## Links
 
