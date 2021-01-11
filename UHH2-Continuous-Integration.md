@@ -99,7 +99,7 @@ There are then many ntuple jobs, one per {data, MC} * {year}. Each one does the 
 - Get the reference input file from EOS (previously put there manually by me)
 - Run `cmsRun` with the chosen ntuple configuration over it to make a ntuple
 - Save timings to JSON, and save branch size info to JSON
-- Also save branch data (values) to JSON (yes, horribly inefficient, but we need a ROOT/dictionary-independent format since the class variables may differ)
+- Also save flattened branch data (values) to awkward array
 - Do this for both the new & reference UHH2 versions
 - Make plots comparing the branch values for all variables in all branches
 - Also do comparison of values, e.g. which variables have all 0s, which differ between the new & reference UHH2 ntuples.
@@ -140,14 +140,11 @@ There are a few files necessary for the Openshift python app:
 - Why not XXX?
 	- Either I didn't know about it, was too much of a faff, or didn't understand it. This was setup relatively quickly, and I wanted to keep it as simple as possible.
 
-- Why save all the branch data as JSON?!
-	- Each ntuple must have its values extracted in the UHH2 area it was created, since the class structure may change, and therefore it is unreadable in e.g. the modified version. JSON isn't the best, but it beat a quick pickle. Perhaps uproot/awkwrad-array would be better here.
-	
 ## Improvements
 
 - Move from DFS web hosting to EOS, especially since CERN is killing off DFS in favour of EOS
 
-- More tests? e.g. check all python files (not just cmsRun configs) for spaces vs tab mixture, run clang-format on C++ files
+- More tests? e.g. check all python files (not just cmsRun configs) for spaces vs tab mixture (pylint?), run clang-format on C++ files
 
 - An easy way for users to cancel running CI pipelines
 
