@@ -46,3 +46,18 @@ Please ask Hartmut if you need to be given permission to write to the area.
 ❌ Doesn't get replicated, so no backup incase things go 💩 
 
 ❌ Harder to track ownership of files in XMLs
+
+## Accessing ntuples from outside NAF/DESY
+
+Although the majority of UHH2 users are working on NAF machines, and can therefore easily access the ntuples, there are outside collaborators e.g. at CERN, KIT, USA.
+
+In order to access our ntuples in sframe, they can modify the filepaths of ROOT files in the XML files, by prepending `root://dcache-cms-xrootd.desy.de` to the filename.
+
+e.g. 
+`/pnfs/desy.de/cms/tier2/store/group/uhh/uhh2ntuples/RunII_102X_v2/2018/BulkGravToWW_narrow_M-1200_TuneCP5_PSWeights_13TeV-madgraph/crab_BulkGravToWW_narrow_M-1200_TuneCP5_PSWeights_13TeV-madgraph_Autumn18_v2/200611_135602/0000/Ntuple_1.root`
+
+becomes
+
+`root://dcache-cms-xrootd.desy.de/pnfs/desy.de/cms/tier2/store/group/uhh/uhh2ntuples/RunII_102X_v2/2018/BulkGravToWW_narrow_M-1200_TuneCP5_PSWeights_13TeV-madgraph/crab_BulkGravToWW_narrow_M-1200_TuneCP5_PSWeights_13TeV-madgraph_Autumn18_v2/200611_135602/0000/Ntuple_1.root`
+
+Note that you first need a valid voms proxy: `voms-proxy-init -voms cms`
