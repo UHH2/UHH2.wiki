@@ -61,3 +61,7 @@ becomes
 `root://dcache-cms-xrootd.desy.de/pnfs/desy.de/cms/tier2/store/group/uhh/uhh2ntuples/RunII_102X_v2/2018/BulkGravToWW_narrow_M-1200_TuneCP5_PSWeights_13TeV-madgraph/crab_BulkGravToWW_narrow_M-1200_TuneCP5_PSWeights_13TeV-madgraph_Autumn18_v2/200611_135602/0000/Ntuple_1.root`
 
 Note that you first need a valid voms proxy: `voms-proxy-init -voms cms`
+
+## Debugging xrootd issues
+
+To show what xrootd is doing, you can first set `export XRD_LOGLEVEL="Debug"`, then run your command.
