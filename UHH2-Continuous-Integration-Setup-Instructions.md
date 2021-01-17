@@ -142,3 +142,5 @@ https://cern.service-now.com/nav_to.do?uri=%2Fkb_view.do%3Fsysparm_article%3DKB0
 https://cern.service-now.com/service-portal/?sys_kb_id=1423fd0a4f2cb2807db7d3ef0310c734&id=kb_article_view&sysparm_rank=12&sysparm_tsqueryId=ad5bbda51bada450f86e40498b4bcbbe
 
 https://account.cern.ch/account/Help/?kbid=011010
+
+https://espace.cern.ch/webservices-help/Websitemanagement/ConfiguringAFSSites/Pages/DirectoryBrowsingforAFSsites.aspx
