@@ -105,35 +105,41 @@ Needed since Openshift app is in the Gitlab repo
 
 - In Gitlab, "Settings" > "CI/CD" > "Variables". Add `KRB_USERNAME` as the service account login, and `KRB_PASSWORD` as the service account password.
 
+- You should also ask for an EOS project space: https://cernbox-manual.web.cern.ch/cernbox-manual/en/project_space/requesting_for_project_space.html Ours is currently `/eos/project/u/uhh2integration/`
+
+- You should then add your personal CERN account to the admin egroup, and the writers egroup (in theory the latter inherits from the former, but it didn't work for me).
+
 ## Copy input MINIAOD files
 
-- To get MINIAOD input files for ntuples, we put them on EOS/cernbox beforehand, then in the CI job we use `xrdcp` to copy then from EOS to the CI worker.
+- To get MINIAOD input files for ntuples, we put them on the project EOS/cernbox beforehand, then in the CI job we use `xrdcp` to copy then from EOS to the CI worker.
 
-- First, the MINIAOD files must be copied across to the service account EOS. The list of files is stored as part of the cmsRun configs in `cmsrun_jobs.py`. Use the `generateXrdcpCmds.py` to create the commands to copy the files across to EOS. I find it useful to pipe them into a script and execute it. This step only needs to be done once, or when you add new jobs to `cmsrun_jobs.py`. Note that this has to be done on LXPLUS as NAF can't access EOS. Also, you have to do `voms-proxy-init` beforehand, as well as a `kinit` for the service account, so that you can (a) get files via xrootd, (b) put them in service account EOS.
+- First, the MINIAOD files must be copied across to the project EOS. The list of files is stored as part of the cmsRun configs in `cmsrun_jobs.py`. Use the `generateXrdcpCmds.py` to create the commands to copy the files across to EOS. I find it useful to pipe them into a script and execute it. This step only needs to be done once, or when you add new jobs to `cmsrun_jobs.py`. Note that this has to be done on LXPLUS as NAF can't access EOS. Also, you have to do `voms-proxy-init` beforehand, as well as a `kinit` for the service account, so that you can (a) get files via xrootd, (b) put them in service account EOS.
 
-- Then in Gitlab add a variable `EOS_USERNAME` with service account username
+- Then in Gitlab add a CI variable (like for `KRB_USERNAME`) of `EOS_ACCOUNT_USERNAME` with service account username, and `EOS_ACCOUNT_PASSWORD` with the service account password. These will be needed for the website as well.
 
 ## Setup webpage
 
-- Currently, we use a DFS website to publish results from testing. **TODO** move to EOS website, since DFS is slow and horrible to maintain
+- We use an EOS website. This is much faster to upload to than DFS, and to maintain, and has more space.
 
-- To get a DFS page: go to web services: https://webservices.web.cern.ch/webservices/, "Create a new website"
+- To get an EOS page: go to web services: https://webservices.web.cern.ch/webservices/, "Create a new website"
   - "Site category": `Official website`
-  - "Site name": `uhh2-integration`
+  - "Site name": `uhh2-integration-results`
   - "Description": `UHH2 integration test results`
-  - "Site type": `Centrally hosted on DFS`
+  - "Site type": `EOS`
+  - "Project directory": `/eos/project/u/uhh2integration/www`
 
-- Once created, one the management page for your site, go to "Site Access & Permissions":
-  - CERN (SSO) Authentication: Change to `CERN Authentication` if it isn't already
-  - Add your CERN service account to the list of "Authorized users"
-  - Under "Visibility", select `Internet`
+- We will be putting the webpages in `/eos/project/u/uhh2integration/www/UHH2integration` subdirectory. `mkdir` this directory on lxplus.
+
+- Once created, you will need a `.htaccess` file in this directory, to enable directory listing. Create `/eos/project/u/uhh2integration/www/UHH2integration/.htaccess` with contents
+
+```
+Options +Indexes
+```
  
-- In Gitlab, add variables:
-  - `DFS_WEBSITE_NAME`: `uhh2-integration` (i.e. what you wrote for "Site name")
-  - `DFS_WEBSITE_USERNAME`: your CERN service account username
-  - `DFS_WEBSITE_PASSWORD`: your CERN service account password
+- In Gitlab, add CI variables:
+  - `EOS_PATH`: the path that website directories will be copied to. For us that's `/eos/project/u/uhh2integration/www/`
 
-- The website will be available at https://uhh2-integration.web.cern.ch/
+- The website will be available at https://uhh2-integration-results.web.cern.ch/
 
 ## Links
 
