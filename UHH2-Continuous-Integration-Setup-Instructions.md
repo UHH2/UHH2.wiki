@@ -150,3 +150,5 @@ https://cern.service-now.com/service-portal/?sys_kb_id=1423fd0a4f2cb2807db7d3ef0
 https://account.cern.ch/account/Help/?kbid=011010
 
 https://espace.cern.ch/webservices-help/Websitemanagement/ConfiguringAFSSites/Pages/DirectoryBrowsingforAFSsites.aspx
+
+https://gitlab.cern.ch/ci-tools/ci-web-deployer/-/blob/master/bin/deploy-eos
