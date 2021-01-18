@@ -104,7 +104,7 @@ There are then many ntuple jobs, one per {data, MC} * {year}. Each one does the 
 - Make plots comparing the branch values for all variables in all branches
 - Also do comparison of values, e.g. which variables have all 0s, which differ between the new & reference UHH2 ntuples.
 - Make a webpage with all plots, plus timing and size info per branch as tables
-- Deploy webpages to DFS
+- Deploy webpages to EOS
 - Post a comment on the  Github PR with a "summary" (not a Github PR Review), with tables of differing variables, delta timings, and size per branch.
 
 ## Openshift explainer
@@ -141,8 +141,6 @@ There are a few files necessary for the Openshift python app:
 	- Either I didn't know about it, was too much of a faff, or didn't understand it. This was setup relatively quickly, and I wanted to keep it as simple as possible.
 
 ## Improvements
-
-- Move from DFS web hosting to EOS, especially since CERN is killing off DFS in favour of EOS
 
 - More tests? e.g. check all python files (not just cmsRun configs) for spaces vs tab mixture (pylint?), run clang-format on C++ files
 
