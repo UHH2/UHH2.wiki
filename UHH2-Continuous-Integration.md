@@ -146,6 +146,12 @@ There are a few files necessary for the Openshift python app:
 
 - An easy way for users to cancel running CI pipelines
 
+## NTuple flattening
+
+We would like to compare ntuple content before & after a PR: more accurately, compare the `getters` from each class / collection. To compare ntuples from different codes is not trivial: each set of compiled code is accompanied by a dictionary of methods; if you change the class methods, this will change the dictionary. Hence you won't be able to properly compare all `getters` in both sets of code. So we have to dump each tree into a dictionary-independent format, that doesn't take up a lot of room. I chose awkward array, as it's lightweight and simple. Note that we use awkward0 (not the newer awkward1), and output in the awkward file format (which awkward1 doesn't support): due to changes and some bugs in the awkward package, we have to use an older version (any of 0.12 - 0.14). This is specified in `requirements_local.txt`, which gets installed prior to running tree dumping.
+
+Note that the process of dumping to a flat format is not easy: (py)ROOT has a limitation about how many nested variable-length methods it can "see", whilst our objects can break this (e.g. methods for `Jets::subjets()`). So instead we must ourselves determine the getters for each class. Then we can iterate over each, and, knowing its return type, ask for nested getters appropriately.
+
 ## Links
 
 ### Gitlab
