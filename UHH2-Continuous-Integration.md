@@ -119,6 +119,7 @@ There are a few files necessary for the Openshift python app:
 - `app.sh` - do any initial setup,  run gunicorn server. This is a "magic" filename: openshift will run this instead of `wsgi.py`
 - `wsgi.py` - for gunicorn to run
 - `openshiftapp.py` - actual server logic via Flask, handle incoming POST requests from Github on the `*/gitlab-forward` route.
+- `testPR.sh` - updates `.gitlab-ci.yml` with new variables, and pushes to new branch on gitlab. This works because the openshift app is part of the same repository as the gitlab testing repository
 
 ## Various whys
 
