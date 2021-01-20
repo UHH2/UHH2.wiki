@@ -11,6 +11,8 @@ Steps:
   - [Kerberos token / CERN service account](#Kerberos-token-/-CERN-service-account)
 - [Copy input MINIAOD files](#Copy-input-MINIAOD-files)
 - [Setup webpage](#Setup-webpage)
+- [Transferring to new admin](#Transferring-to-new-admin)
+- [Linke](#Links)
 
 ## Assumptions
 
@@ -140,6 +142,19 @@ Options +Indexes
   - `EOS_PATH`: the path that website directories will be copied to. For us that's `/eos/project/u/uhh2integration/www/`
 
 - The website will be available at https://uhh2-integration-results.web.cern.ch/
+
+## Transferring to new admin
+
+When a new person takes over the system, not every step needs to be done again, only the following:
+
+- Make sure new person has control over CERN service account
+
+- Make sure new person has control over github bot account
+
+- New person need fork of UHH2-integration repo, setup CI variables, add github bot account token
+
+- New person will have to take control over openshift website, and change the openshift server to pull from their fork
+
 
 ## Links
 
