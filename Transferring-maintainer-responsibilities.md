@@ -7,6 +7,8 @@ Things that need to be transferred to the new lead maintainer:
 - [ ] Make them fork the gitlab integration repo; make openshift point to it instead; rebuild; test PRs
 - [ ] Transfer ownership of the github bot account to them (or get them to create a new one)
 - [ ] Follow setup instructions on CI system: [Continuous Integration Setup Instructions](UHH2-Continuous-Integration-Setup-Instructions)
+- [ ] Transfer ownership of ntuple google sheets
+
 
 
 
