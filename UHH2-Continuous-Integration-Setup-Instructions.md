@@ -153,7 +153,7 @@ When a new person takes over the system, not every step needs to be done again, 
 
 - New person need fork of UHH2-integration repo, setup CI variables, add github bot account token
 
-- New person will have to take control over openshift website, and change the openshift server to pull from their fork
+- New person will have to take control over openshift website, and change the openshift server to pull from their fork (set `GIT_USERNAME` and `GIT_EMAIL` in `Deployments > uhh2-integration > Environment`, for committing and pushing the new branch to gitlab to trigger the text)
 
 
 ## Links
