@@ -81,7 +81,7 @@ Needed since Openshift app is in the Gitlab repo
 
 ## Setup Github collaborator account (Allowing Gitlab to write stuff to Github)
 
-- The last connection is allowing Gitlab to add labels, write comments etc to GitHub. To do this, I use a separate Github account, whose only purpose is this (to avoid any security leaking), `raggleton-bot`.
+- The last connection is allowing Gitlab to add labels, write comments etc to GitHub. To do this, I use a separate Github account, whose only purpose is this (to avoid any security leaking), `uhh2-bot`.
 
 - To authenticate, we need a "Personal access token" for this account from Github: "Settings" > "Developer Settings" > "Personal access tokens". Click "Generate new token" button. Give it a name, and ensure that only `public_repo` is ticked. Then copy the token.
 
@@ -149,7 +149,7 @@ When a new person takes over the system, not every step needs to be done again, 
 
 - Make sure new person has control over CERN service account
 
-- Make sure new person has control over github bot account
+- Make sure new person has control over github bot account `uhh2-bot`
 
 - New person need fork of UHH2-integration repo, setup CI variables, add github bot account token
 
