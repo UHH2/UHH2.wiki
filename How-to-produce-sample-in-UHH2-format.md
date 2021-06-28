@@ -32,7 +32,7 @@ After successful compilation, make sure everything is working as expected with t
 cd UHH2/core/python/
 cmsRun ntuplewriter_mc_2018.py
 ```
-Inspect the output Ntuple.root file with a `TBrowser` in ROOT. Does it contain any events? Are branches filled? (Caveat: Some of the samples won't be found if you do not activate your voms-proxy, see #5 below for more details on how to activate it.)
+Inspect the output Ntuple.root file with a `TBrowser` in ROOT. Does it contain any events? Are branches filled? (Caveat: Some of the input samples given in the `ntuplewriter_*.py` script won't be found if you do not activate your voms-proxy; see section 5 below for more details on how to activate it.)
 
 # 3. Select sample from the list
 The list of commonly used samples is collected here:
