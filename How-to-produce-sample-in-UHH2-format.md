@@ -27,12 +27,12 @@ If you have already checked out the repository, you should pull any recent chang
 
 # 2. Run local check
 
-After successful compilation, make sure everything is working as expected, following command below:
+After successful compilation, make sure everything is working as expected with the following command:
 ```
 cd UHH2/core/python/
 cmsRun ntuplewriter_mc_2018.py
 ```
-Inspect the output Ntuple.root file with a `TBrowser` in ROOT. Does it contain any events? Are branches filled? 
+Inspect the output Ntuple.root file with a `TBrowser` in ROOT. Does it contain any events? Are branches filled? (Caveat: Some of the samples won't be found if you do not activate your voms-proxy, see #5 below for more details on how to activate it.)
 
 # 3. Select sample from the list
 The list of commonly used samples is collected here:
