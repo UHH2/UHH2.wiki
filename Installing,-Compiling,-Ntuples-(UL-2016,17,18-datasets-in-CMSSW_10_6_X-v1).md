@@ -148,6 +148,8 @@ e.g.:
 cmsRun ntuplewriter_xxx_yyy.py maxEvents=100 outputFile=testNtuple.root wantSummary=1
 ```
 
+(Caveat: Some of the samples won't be found if you do not activate your voms-proxy, see https://github.com/UHH2/UHH2/wiki/How-to-produce-sample-in-UHH2-format#5-submission-of-crab-jobs for more details on how to activate it.)
+
 # Jet Collections
 
 The jet collections are designed to be consistent across all years/datasets.
