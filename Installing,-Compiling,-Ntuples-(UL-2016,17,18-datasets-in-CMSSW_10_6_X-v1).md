@@ -32,6 +32,8 @@ There are a few key differences with respect to the RunII_102X_V2 branch:
 
 ## The Datasets Sheet
 
+Ntuple wish list: https://docs.google.com/spreadsheets/d/1DkIeeY35Q8RjzKNu3l-V9LHBrzx795Z_T0cJbliDxBM/
+
 Can be found here: https://docs.google.com/spreadsheets/d/1xJjL1RCMNv-GNNqJ0XKARd9SYYzJftD3--QdB3wPQyw/edit?usp=sharing
 
 # Installation
