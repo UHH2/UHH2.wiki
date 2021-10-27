@@ -75,7 +75,7 @@ You can still use the classical `crab` command to interact with the jobs of indi
 crab status -d crab_Test/crab_xxx
 ```
 
-## 4c. Failed jobs
+## 4c. How to handle failed jobs
 
 CRAB jobs sometimes run perfectly; sometimes they fail. Both the above status command and the dashboard gives you information why jobs have failed in the form of job exit codes. Those are documented in the [CRAB job exit codes TWiki](https://twiki.cern.ch/twiki/bin/viewauth/CMSPublic/JobExitCodes). If you have failed jobs, you should carefully check the job logs first! **Do not blindly resubmit jobs without first checking the job logs!**
 
