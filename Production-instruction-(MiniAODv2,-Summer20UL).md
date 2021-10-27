@@ -53,7 +53,7 @@ A template for CRAB job configuration is stored in `UHH2/scripts/crab/crab_templ
 
 ## 4b. Job submission and job status checks
 
-The default `crab` command allows only one dataset per configuration file. Since this is inefficient, we use a wrapper: `UHH2/scripts/crab/multicrab.py`. Instead of `crab <command> --<option1> --<option2> ...`, you have to write `./multicrab.py -c <command> -o <option1> -o <option2> ...` The [CRAB commands TWiki](https://twiki.cern.ch/twiki/bin/view/CMSPublic/CRAB3Commands) gives a full overview of possible commands, but stick to the commands presented here if you are a CRAB novice.
+The default `crab` command allows only one dataset per configuration file. Since this is inefficient, we use a wrapper: `UHH2/scripts/crab/multicrab.py`. Instead of `crab <command> --<option1> --<option2> ...`, you have to write `./multicrab.py -c <command> -o <option1> -o <option2> ...` The [CRAB commands TWiki](https://twiki.cern.ch/twiki/bin/view/CMSPublic/CRAB3Commands) gives a full overview of possible commands, but stick to the commands presented here first if you are a CRAB beginner.
 
 You could submit the jobs directly, but you should always do a dryrun beforehand:
 ```
