@@ -116,7 +116,7 @@ Alternatively, you can use this:
 
 ## 5b. Count (weighted) events
 
-You now must count the number of events in all the produced ntuples. Generally, you need to distinguish between the **actual number of events** and the *sum of event weights*. You can count with
+You now must count the number of events in all the produced ntuples. Generally, you need to distinguish between the actual **number of events** and the **sum of event weights**. You can count with
 ```
 cd $CMSSW_BASE$/src/UHH2/scripts/crab/
 python readaMCatNloEntries.py 10 xxx.xml <FAST-METHOD>
