@@ -11,7 +11,7 @@ After successful compilation, make sure everything is working as expected with t
 cd $CMSSW_BASE$/src/UHH2/core/python/
 cmsRun ntuplewriter_mc_UL18.py
 ```
-Inspect the output Ntuple.root file with a `TBrowser` in ROOT. Does it contain any events? Are branches filled? (Caveat: Some of the input samples given in the `ntuplewriter_*.py` script won't be found if you do not activate your voms-proxy; see section 5 below for more details on how to activate it.)
+Inspect the output Ntuple.root file with a `TBrowser` in ROOT. Does it contain any events? Are branches filled? (Caveat: Some of the input samples given in the `ntuplewriter_*.py` script won't be found if you do not activate your voms-proxy; see section 4 below for more details on how to activate it.)
 
 # 3. Select a sample to produce
 
@@ -23,7 +23,7 @@ For Run II Ultra Legacy, there is [this PdmV overview page](https://twiki.cern.c
 
 ![MC_DAS_sample_name_example](https://raw.githubusercontent.com/MatthiesC/images/main/MC_DAS_sample_name_example.png)
 
-# 3. Running jobs with CRAB
+# 4. Running jobs with CRAB
 
 We produce our ntuples using the [CRAB3](https://twiki.cern.ch/twiki/bin/view/CMSPublic/SWGuideCrab) software (**C**MS **R**emote **A**nalysis **B**uilder). It takes the datasets chosen in the previous step, runs the UHH2 ntuple generator on them, using nodes of the [Worldwide LHC Computing Grid](https://twiki.cern.ch/twiki/bin/view/LCG/WebHome), and transfers the output to the Tier-2 storage at DESY ("dCache", mounted at `/pnfs/desy.de/cms/`).
 
@@ -35,7 +35,7 @@ voms-proxy-init -voms cms --valid 79:00
 
 Check you can write to the shared UHH2 group area: [Tier-2 UHH2 group space](https://github.com/UHH2/UHH2/wiki/Tier2-UHH2-group-space)
 
-## 3a. Job configuration
+## 4a. Job configuration
 
 A template for CRAB job configuration is stored in `UHH2/scripts/crab/crab_template.py`. Copy the template and adjust it. You **must** change / check the following:
 
@@ -49,7 +49,7 @@ A template for CRAB job configuration is stored in `UHH2/scripts/crab/crab_templ
 
 **NB:** You do not have to modify the other parameters, they should all work fine. In particular, the `maxMemoryMB` is set larger than default on purpose, since our jobs are somewhat RAM-hungry. Nevertheless, you can find documentation on all the CRAB config parameters in the [CRAB configuration file TWiki](https://twiki.cern.ch/twiki/bin/view/CMSPublic/CRAB3ConfigurationFile).
 
-## 3b. Job submission and job status checks
+## 4b. Job submission and job status checks
 
 The default `crab` command allows only one dataset per configuration file. Since this is inefficient, we use a wrapper: `UHH2/scripts/crab/multicrab.py`. Instead of `crab <command> --<option1> --<option2> ...`, you have to write `./multicrab.py -c <command> -o <option1> -o <option2> ...` The [CRAB commands TWiki](https://twiki.cern.ch/twiki/bin/view/CMSPublic/CRAB3Commands) gives a full overview of possible commands, but stick to the commands presented here if you are a CRAB novice.
 
@@ -75,7 +75,7 @@ You can still use the classical `crab` command to interact with the jobs of indi
 crab status -d crab_Test/crab_xxx
 ```
 
-## 3c. Failed jobs
+## 4c. Failed jobs
 
 CRAB jobs sometimes run perfectly; sometimes they fail. Both the above status command and the dashboard gives you information why jobs have failed in the form of job exit codes. Those are documented in the [CRAB job exit codes TWiki](https://twiki.cern.ch/twiki/bin/viewauth/CMSPublic/JobExitCodes). If you have failed jobs, you should carefully check the job logs first! **Do not blindly resubmit jobs without first checking the job logs!**
 
@@ -97,9 +97,9 @@ If something doesn't work, please ask us first rather than posting on the Hypern
 
 If you only part of the jobs finish, you may need to kill the task and submit a new one with only the missing events, with modifications to `unitsPerJob`, etc. More instructions here: [crab kill, follow-up tasks, duplicates](https://github.com/UHH2/UHH2/wiki/crab-kill,-follow-up-tasks,-duplicates)
 
-# 4. After CRAB jobs are done
+# 5. After CRAB jobs are done
 
-## 4a. Create XML file
+## 5a. Create XML file
 
 After all jobs are successfully done, you should create an XML file for each dataset with a list of the output files:
 ```
@@ -112,7 +112,7 @@ Alternatively, you can use this:
 ./create_dataset_xmlfile.py "/pnfs/desy.de/cms/tier2/store/group/uhh/uhh2ntuples/RunII_106X_v2/<PATH-TO-OUTPUT>/*.root" xxx.xml
 ```
 
-## 4b. Count (weighted) events
+## 5b. Count (weighted) events
 
 You now must count the number of events in all the produced ntuples. Generally, you need to distinguish between the **actual number of events** and the *sum of event weights*. You can count with
 ```
@@ -132,6 +132,6 @@ This number has already been put into the [Google Spreadsheet](https://docs.goog
 
 :warning: **For real data, you really need to make sure that the number of events matches exactly! Data is sacred! In other words: Every single CRAB job must finish!**
 
-For MC, please do both the fast and the slow counting method. Again, the number of events counted with the fast method should match the DAS number. However, for MC, we can be a bit more relaxed: If some jobs fail and the number of missing events is 1-2%, it's fine. But please do your best with resubmitting jobs before giving up on some stubborn jobs that simply don't want to finish. The sum of event weights is needed to correctly apply MC lumi weights later on in analysis.
+For MC, please do both the fast and the slow counting method. Again, the number of events counted with the fast method should match the DAS number. However, for MC, we can be a bit more relaxed: If some jobs fail and the number of missing events is 1-2%, it's fine. But please do your best with resubmitting jobs before giving up on some stubborn jobs that simply don't want to finish. As said before, please also compute the sum of weights with the slow method; the sum of event weights is needed to correctly apply MC lumi weights later on in analysis.
 
 :warning: It can happen that you count more events in your output ntuples than shown in DAS, hinting that there is duplicate data. This is an absolute No-Go! Please check what causes this if you encounter this issue. One possible reason is described [here](https://github.com/UHH2/UHH2/wiki/crab-kill,-follow-up-tasks,-duplicates#producing-xml-for-the-original-killed-task). In the unfortunate case that you cannot trace it down, you will need to start a fresh CRAB config and restart from scratch (but ask other people beforehand in case they have an idea how to fix things in order to not waste computing resources).
