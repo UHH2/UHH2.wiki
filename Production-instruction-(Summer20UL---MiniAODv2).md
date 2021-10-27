@@ -55,7 +55,11 @@ You could submit the jobs directly, but you should always do a dryrun beforehand
 ```
 ./multicrab.py -c submit -o dryrun -o skip-estimates crab_template.py
 ```
-The `skip-estimates` option 
+This will usually take some minutes. After finishing, it will show you some information about how the jobs are split etc. Make sure that everything makes sense. (Using the `skip-estimates` option skips estimates of runtime and memory consumption; the CRAB client will also not run a local test job, so splitting results will be shown faster.)
+
+
+
+Look at the print-out you get on the terminal. Does 
 
 You can then check their status either via `crab status -d crab_Test/xxx`, `./multicrab.py --status xxx`, or the Dashboard webpage (see link in `crab status -d xxx`).
 
