@@ -4,6 +4,8 @@ If there are any errors or unclear parts in these instructions, please contact A
 
 # 1. Install CMSSW + UHH2 + SFrame
 
+UPDATE THIS FOR v2
+
 # 2. Run local check
 
 After successful compilation, make sure everything is working as expected with the following command:
@@ -119,9 +121,10 @@ You now must count the number of events in all the produced ntuples. Generally, 
 cd $CMSSW_BASE$/src/UHH2/scripts/crab/
 python readaMCatNloEntries.py 10 xxx.xml <FAST-METHOD>
 ```
-where 10 refers to the number of CPUs threads used in parallel for the counting. :warning: Please be respectful to other users on the machine and adjust this number accordingly! Replace `<FAST-METHOD>` with either `True` or `False`:
+where 10 refers to the number of CPU threads used in parallel for the counting. :warning: Please be respectful to other users on the machine and adjust this number accordingly! Replace `<FAST-METHOD>` with either `True` or `False`:
 - `True`: Opens each ntuple file and counts the **number of events** in the tree, ignoring event weights. Relatively fast.
 - `False`: Opens each ntuple file and **sums the event weights**. Very slow. Depending on the dataset size and the number of workers you choose, this can take hours. You might consider using tools like `tmux` for this such that the counting doesn't interrupt due to a broken SSH pipe and you need to start all over again.
+
 After the script is done, it will append the XML file by one line, stating the result as XML comment.
 
 For real data, it is enough to only do the fast method since real data events naturally have a weight of 1. Please make sure that the number of events you counted matches the number of events of the input dataset in DAS. You can get the unweighted number of events using this DAS query (you can execute it either in the DAS webinterface or in the command line like `dasgoclient -query "<query>"`):
