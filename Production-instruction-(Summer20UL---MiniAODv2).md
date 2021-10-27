@@ -8,7 +8,7 @@ If there are any errors or unclear parts in these instructions, please contact A
 
 After successful compilation, make sure everything is working as expected with the following command:
 ```
-cd UHH2/core/python/
+cd $CMSSW_BASE$/src/UHH2/core/python/
 cmsRun ntuplewriter_mc_UL18.py
 ```
 Inspect the output Ntuple.root file with a `TBrowser` in ROOT. Does it contain any events? Are branches filled? (Caveat: Some of the input samples given in the `ntuplewriter_*.py` script won't be found if you do not activate your voms-proxy; see section 5 below for more details on how to activate it.)
@@ -45,26 +45,93 @@ A template for CRAB job configuration is stored in `UHH2/scripts/crab/crab_templ
 
 - the events per job, specified by `config.Data.unitsPerJob`. In general it isn't recommended to process too many events in one job. We recommend about 24000 events, although for very large samples you may want to increase this to avoid having too many jobs overall (it is more efficient to have fewer longer running jobs rather than many very short jobs, the latter tends to put you further down in the queue). As a rule of thumb, it processes ~ 4000 events/hour, plus extra time for other CRAB things. Note that CRAB has a maximum of 10K jobs per dataset
 
-**NB:** You do not have to modify the other parameters, they should all work fine. In particular, the `maxMemoryMB` is set larger than default on purpose, since our jobs are somewhat RAM-hungry. Nevertheless, you can find documentation on all the CRAB config parameters here: [CRAB configuration file](https://twiki.cern.ch/twiki/bin/view/CMSPublic/CRAB3ConfigurationFile).
+- You can (but don't need to) modify `config.General.workArea = 'crab_Test'`. If you are using multiple crab configuration files, it probably makes sense to have an individual work area for each of them, using a more descriptive name than `crab_Test`. When submitting crab jobs (see next step), a working directory will be created with exactly that name: `UHH2/scripts/crab/crab_Test/`
 
-## 3b. Job submission
+**NB:** You do not have to modify the other parameters, they should all work fine. In particular, the `maxMemoryMB` is set larger than default on purpose, since our jobs are somewhat RAM-hungry. Nevertheless, you can find documentation on all the CRAB config parameters in the [CRAB configuration file TWiki](https://twiki.cern.ch/twiki/bin/view/CMSPublic/CRAB3ConfigurationFile).
 
-The default `crab` command allows only one dataset per configuration file. Since this is inefficient, we use a wrapper: `UHH2/scripts/crab/multicrab.py`. Instead of `crab <command> --<option1> --<option2> ...`, you have to write `./multicrab.py -c <command> -o <option1> -o <option2> ...`
+## 3b. Job submission and job status checks
+
+The default `crab` command allows only one dataset per configuration file. Since this is inefficient, we use a wrapper: `UHH2/scripts/crab/multicrab.py`. Instead of `crab <command> --<option1> --<option2> ...`, you have to write `./multicrab.py -c <command> -o <option1> -o <option2> ...` The [CRAB commands TWiki](https://twiki.cern.ch/twiki/bin/view/CMSPublic/CRAB3Commands) gives a full overview of possible commands, but stick to the commands presented here if you are a CRAB novice.
 
 You could submit the jobs directly, but you should always do a dryrun beforehand:
 ```
 ./multicrab.py -c submit -o dryrun -o skip-estimates crab_template.py
 ```
-This will usually take some minutes. After finishing, it will show you some information about how the jobs are split etc. Make sure that everything makes sense. (Using the `skip-estimates` option skips estimates of runtime and memory consumption; the CRAB client will also not run a local test job, so splitting results will be shown faster.)
+This will usually take some minutes. After finishing, it will show you some information about how the jobs are split etc. Make sure that everything makes sense. (Using the `skip-estimates` option skips estimates of runtime and memory consumption; the CRAB client will also not run a local test job, so splitting results will be shown faster.) It also creates the working directory `UHH2/scripts/crab/crab_Test/` which you should not touch at all.
 
+When you are sure everything is okay, start the jobs:
+```
+./multicrab.py -c proceed crab_template.py
+```
 
+You can now check the status of the jobs:
+```
+./multicrab.py -c status crab_template.py
+```
+This will display how many jobs are finished, still idle, have failed etc. Also, it shows you a URL of a dashboard monitoring webpage you can have a look at to get more detailed information (do not forget to click on "Sign in with CERN SSO" button when the Grafana dashboard asks for login).
 
-Look at the print-out you get on the terminal. Does 
+You can still use the classical `crab` command to interact with the jobs of individual datasets. Get the status of dataset with request name `xxx` with:
+```
+crab status -d crab_Test/crab_xxx
+```
 
-You can then check their status either via `crab status -d crab_Test/xxx`, `./multicrab.py --status xxx`, or the Dashboard webpage (see link in `crab status -d xxx`).
+## 3c. Failed jobs
 
-**DATA**: try to ensure **all** jobs are completed - data is sacred!
+CRAB jobs sometimes run perfectly; sometimes they fail. Both the above status command and the dashboard gives you information why jobs have failed in the form of job exit codes. Those are documented in the [CRAB job exit codes TWiki](https://twiki.cern.ch/twiki/bin/viewauth/CMSPublic/JobExitCodes). If you have failed jobs, you should carefully check the job logs first! **Do not blindly resubmit jobs without first checking the job logs!**
 
-**MC**: 1 or 2 failed jobs (<1%) are acceptable 
+You can get the job logs either by:
+- looking at the Grafana monitoring page, there is a JobLog link for each job
+- using `crab getlog --jobids x,y,z -d crab_Test/crab_xxx`, see [CRAB3Commands-crab getlog](https://twiki.cern.ch/twiki/bin/view/CMSPublic/CRAB3Commands#crab_getlog)
 
+In the event of CRAB-related issues, e.g. FileReadErrors, this is often solved by `crab resubmit`.
 
+However, errors such as MissingFileError, Segmentation Faults, too much RSS used, Wall Clock time limit, etc. hint that there are errors in our setup and must be fixed by us. **Please inform experts like Matthias, Andrea, Christopher, etc. or open a GitHub Issue, if that happens. Those errors are not expected.**
+
+If you run out of Wall Clock time (exit code 50664), you can resubmit with a longer time limit:
+```
+crab resubmit --maxjobruntime 2750 -d crab_Test/crab_xxx
+```
+where `2750` is the requested wall clock time in minutes (default is ca. 20 hours).
+
+If something doesn't work, please ask us first rather than posting on the Hypernews - it may be an easy fix, or something specific to our framework code.
+
+If you only part of the jobs finish, you may need to kill the task and submit a new one with only the missing events, with modifications to `unitsPerJob`, etc. More instructions here: [crab kill, follow-up tasks, duplicates](https://github.com/UHH2/UHH2/wiki/crab-kill,-follow-up-tasks,-duplicates)
+
+# 4. After CRAB jobs are done
+
+## 4a. Create XML file
+
+After all jobs are successfully done, you should create an XML file for each dataset with a list of the output files:
+```
+./multicrab.py --xml crab_template.py
+```
+The resulting XML file will be called `xxx.xml`, with `xxx` being the request name. You should not rename the XML file, unless there is a specific reason to do so. As discussed earlier, the request name should be descriptive and should make clear which DAS dataset was used to avoid any confusion for other people (and for yourself).
+
+Alternatively, you can use this:
+```
+./create_dataset_xmlfile.py "/pnfs/desy.de/cms/tier2/store/group/uhh/uhh2ntuples/RunII_106X_v2/<PATH-TO-OUTPUT>/*.root" xxx.xml
+```
+
+## 4b. Count (weighted) events
+
+You now must count the number of events in all the produced ntuples. Generally, you need to distinguish between the **actual number of events** and the *sum of event weights*. You can count with
+```
+cd $CMSSW_BASE$/src/UHH2/scripts/crab/
+python readaMCatNloEntries.py 10 xxx.xml <FAST-METHOD>
+```
+where 10 refers to the number of CPUs threads used in parallel for the counting. :warning: Please be respectful to other users on the machine and adjust this number accordingly! Replace `<FAST-METHOD>` with either `True` or `False`:
+- `True`: Opens each ntuple file and counts the **number of events** in the tree, ignoring event weights. Relatively fast.
+- `False`: Opens each ntuple file and **sums the event weights**. Very slow. Depending on the dataset size and the number of workers you choose, this can take hours. You might consider using tools like `tmux` for this such that the counting doesn't interrupt due to a broken SSH pipe and you need to start all over again.
+After the script is done, it will append the XML file by one line, stating the result as XML comment.
+
+For real data, it is enough to only do the fast method since real data events naturally have a weight of 1. Please make sure that the number of events you counted matches the number of events of the input dataset in DAS. You can get the unweighted number of events using this DAS query (you can execute it either in the DAS webinterface or in the command line like `dasgoclient -query "<query>"`):
+```
+dataset=/SingleMuon/Run2018A-UL2018_MiniAODv2-v2/MINIAOD | grep dataset.nevents
+```
+This number has already been put into the [Google Spreadsheet](https://docs.google.com/spreadsheets/d/1DkIeeY35Q8RjzKNu3l-V9LHBrzx795Z_T0cJbliDxBM/edit#gid=1768447514) for most samples, but please verify it yourself to double-check!
+
+:warning: **For real data, you really need to make sure that the number of events matches exactly! Data is sacred! In other words: Every single CRAB job must finish!**
+
+For MC, please do both the fast and the slow counting method. Again, the number of events counted with the fast method should match the DAS number. However, for MC, we can be a bit more relaxed: If some jobs fail and the number of missing events is 1-2%, it's fine. But please do your best with resubmitting jobs before giving up on some stubborn jobs that simply don't want to finish. The sum of event weights is needed to correctly apply MC lumi weights later on in analysis.
+
+:warning: It can happen that you count more events in your output ntuples than shown in DAS, hinting that there is duplicate data. This is an absolute No-Go! Please check what causes this if you encounter this issue. One possible reason is described [here](https://github.com/UHH2/UHH2/wiki/crab-kill,-follow-up-tasks,-duplicates#producing-xml-for-the-original-killed-task). In the unfortunate case that you cannot trace it down, you will need to start a fresh CRAB config and restart from scratch (but ask other people beforehand in case they have an idea how to fix things in order to not waste computing resources).
