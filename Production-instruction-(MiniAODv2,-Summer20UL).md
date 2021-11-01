@@ -35,21 +35,26 @@ source /cvmfs/cms.cern.ch/crab3/crab.sh
 voms-proxy-init -voms cms --valid 79:00
 ```
 
-Check you can write to the shared UHH2 group area: [Tier-2 UHH2 group space](https://github.com/UHH2/UHH2/wiki/Tier2-UHH2-group-space)
+Check you can write to the shared UHH2 group area: [Tier-2 UHH2 group space](https://github.com/UHH2/UHH2/wiki/Tier2-UHH2-group-space) (follow this link to check)
 
 ## 4a. Job configuration
 
 A template for CRAB job configuration is stored in `UHH2/scripts/crab/crab_template.py`. Copy the template and adjust it. You **must** change / check the following:
 
-- the DAS name of the sample(s) specified by the `inputDatasets` variable
+- :warning: The DAS name of the sample(s) specified by the `inputDatasets` variable (list of strings; you can use wildcards `*` which will be resolved automatically, but be careful using those).
 
-- the ntuplewriter config file used, specified by `config.JobType.psetName`. There should already exist specific configs for processing 16/17/18 for data/MC in the `UHH2/core/python` directory. There are also configs for running with jet constituents stored
-
-- the events per job, specified by `config.Data.unitsPerJob`. In general it isn't recommended to process too many events in one job. We recommend about 24000 events, although for very large samples you may want to increase this to avoid having too many jobs overall (it is more efficient to have fewer longer running jobs rather than many very short jobs, the latter tends to put you further down in the queue). As a rule of thumb, it processes ~ 4000 events/hour, plus extra time for other CRAB things. Note that CRAB has a maximum of 10K jobs per dataset
-
-- You can (but don't need to) modify `config.General.workArea = 'crab_Test'`. If you are using multiple crab configuration files, it probably makes sense to have an individual work area for each of them, using a more descriptive name than `crab_Test`. When submitting crab jobs (see next step), a working directory will be created with exactly that name: `UHH2/scripts/crab/crab_Test/`
+- :warning: If you want to run the jobs with or without storing jet constituents in the output ntuples. This is specified by the `storeJetConstituents` (boolean) variable. Have a look into the "Comments" column in the Google spreadsheet for each sample if people need the jet constituents or not.
 
 **NB:** You do not have to modify the other parameters, they should all work fine. In particular, the `maxMemoryMB` is set larger than default on purpose, since our jobs are somewhat RAM-hungry. Nevertheless, you can find documentation on all the CRAB config parameters in the [CRAB configuration file TWiki](https://twiki.cern.ch/twiki/bin/view/CMSPublic/CRAB3ConfigurationFile).
+
+**Optionally**, you could change the following parameters:
+
+- The ntuplewriter config file used, specified by `config.JobType.psetName`. There should already exist specific configs for processing 16/17/18 for data/MC in the `UHH2/core/python` directory. There are also configs for running with jet constituents stored.
+
+- The events per job, specified by `config.Data.unitsPerJob`. In general it isn't recommended to process too many events in one job. We recommend about 24000 events, although for very large samples you may want to increase this to avoid having too many jobs overall (it is more efficient to have fewer longer running jobs rather than many very short jobs, the latter tends to put you further down in the queue). As a rule of thumb, it processes ~ 4000 events/hour, plus extra time for other CRAB things. Note that CRAB has a maximum of 10K jobs per dataset.
+
+- You can (but don't need to) modify `config.General.workArea = 'crab_Test'`. If you are using multiple crab configuration files, it probably makes sense to have an individual work area for each of them, using a more descriptive name than `crab_Test`. When submitting crab jobs (see next step), a working directory will be created with exactly that name: `UHH2/scripts/crab/crab_Test/`.
+
 
 ## 4b. Job submission and job status checks
 
@@ -138,3 +143,7 @@ This number has already been put into the [Google Spreadsheet](https://docs.goog
 For MC, please do both the fast and the slow counting method. Again, the number of events counted with the fast method should match the DAS number. However, for MC, we can be a bit more relaxed: If some jobs fail and the number of missing events is 1-2%, it's fine. But please do your best with resubmitting jobs before giving up on some stubborn jobs that simply don't want to finish. As said before, please also compute the sum of weights with the slow method; the sum of event weights is needed to correctly apply MC lumi weights later on in analysis.
 
 :warning: It can happen that you count more events in your output ntuples than shown in DAS, hinting that there is duplicate data. This is an absolute No-Go! Please check what causes this if you encounter this issue. One possible reason is described [here](https://github.com/UHH2/UHH2/wiki/crab-kill,-follow-up-tasks,-duplicates#producing-xml-for-the-original-killed-task). In the unfortunate case that you cannot trace it down, you will need to start a fresh CRAB config and restart from scratch (but ask other people beforehand in case they have an idea how to fix things in order to not waste computing resources).
+
+## 5c. Make the XML file available to the group
+
+FIXME
