@@ -49,12 +49,19 @@ A template for CRAB job configuration is stored in `UHH2/scripts/crab/crab_templ
 
 **Optionally**, you could change the following parameters:
 
-- The ntuplewriter config file used, specified by `config.JobType.psetName`. There should already exist specific configs for processing 16/17/18 for data/MC in the `UHH2/core/python` directory. There are also configs for running with jet constituents stored.
+- The ntuplewriter config file used, specified by `config.JobType.psetName`. There are specific configs for processing UL/non-UL 16/17/18 data/MC samples in the `UHH2/core/python` directory. There are also configs for running with jet constituents stored. In the newest version of `crab_template.py`, the correct ntuplewriter is chosen automatically (the information is taken from the DAS dataset name; this so far only works for UL samples).
 
 - The events per job, specified by `config.Data.unitsPerJob`. In general it isn't recommended to process too many events in one job. We recommend about 24000 events, although for very large samples you may want to increase this to avoid having too many jobs overall (it is more efficient to have fewer longer running jobs rather than many very short jobs, the latter tends to put you further down in the queue). As a rule of thumb, it processes ~ 4000 events/hour, plus extra time for other CRAB things. Note that CRAB has a maximum of 10K jobs per dataset.
 
 - You can (but don't need to) modify `config.General.workArea = 'crab_Test'`. If you are using multiple crab configuration files, it probably makes sense to have an individual work area for each of them, using a more descriptive name than `crab_Test`. When submitting crab jobs (see next step), a working directory will be created with exactly that name: `UHH2/scripts/crab/crab_Test/`.
 
+***
+
+Please run the crab template:
+```
+python crab_template.py
+```
+This prints the so-called request names per dataset. Those request names are generated automatically by a function within the template. They are used to name work directories etc. but also they will be the default name of the XML file generated later on (see section 5 below). Please make sure that the request names look reasonable, containing enough information such that people later on still know which DAS dataset was used.
 
 ## 4b. Job submission and job status checks
 
