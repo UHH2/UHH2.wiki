@@ -1,6 +1,21 @@
 For analyses with the UHH2 framework, one needs ntuples in UHH2 format. Such samples can be produced following the steps described below. The instructions are written for the UHH2:RunII_106X_v2 branch, but the workflow is generally the same for older/later branches.
 
-If there are any errors or unclear parts in these instructions, please contact Andrea or Christopher (or edit it yourself).
+**Please read everything from the beginning to the end before you start!**
+
+If there are any errors or unclear parts in these instructions, please contact Andrea, Steffen, or Christopher (or edit it yourself).
+
+### Table of contents
+1. Install CMSSW + UHH2 + SFrame
+1. Run local check
+1. Select a sample to produce
+1. Running jobs with CRAB
+    1. Job configuration
+    1. Job submission and job status checks
+    1. How to handle failed jobs
+1. After CRAB jobs are done
+    1. Create XML file
+    1. Count (weighted) events
+    1. Make the XML file available to the group
 
 # 1. Install CMSSW + UHH2 + SFrame
 
@@ -99,13 +114,16 @@ You can get the job logs either by:
 
 In the event of CRAB-related issues, e.g. FileReadErrors, this is often solved by `crab resubmit`.
 
-However, errors such as MissingFileError, Segmentation Faults, too much RSS used, Wall Clock time limit, etc. hint that there are errors in our setup and must be fixed by us. **Please inform experts like Matthias, Andrea, Christopher, etc. or open a GitHub Issue, if that happens. Those errors are not expected.**
+However, errors such as MissingFileError, Segmentation Faults, too much RSS used, Wall Clock time limit, etc. hint that there are errors in our setup and must be fixed by us. **Please inform experts like Matthias, Andrea, Steffen, Christopher, etc. or open a GitHub Issue, if that happens. Those errors are not expected.**
 
 If you run out of Wall Clock time (exit code 50664), you can resubmit with a longer time limit:
 ```
 crab resubmit --maxjobruntime 2750 -d crab_Test/crab_xxx
 ```
-where `2750` is the requested wall clock time in minutes (default is ca. 20 hours).
+where `2750` is the requested wall clock time in minutes (default is ca. 20 hours; the value of 2750 is the maximum one can request). Alternatively, you can use
+```
+./multicrab.py --extratime crab_template.py
+```
 
 If something doesn't work, please ask us first rather than posting on the Hypernews - it may be an easy fix, or something specific to our framework code.
 
@@ -137,7 +155,13 @@ where 10 refers to the number of CPU threads used in parallel for the counting. 
 - `True`: Opens each ntuple file and counts the **number of events** in the tree, ignoring event weights. Relatively fast.
 - `False`: Opens each ntuple file and **sums the event weights**. Very slow. Depending on the dataset size and the number of workers you choose, this can take hours. You might consider using tools like `tmux` for this such that the counting doesn't interrupt due to a broken SSH pipe and you need to start all over again.
 
-After the script is done, it will append the XML file by one line, stating the result as XML comment.
+Alternatively, you can use these commands to run over all XML files and not type the above command individually:
+```
+./multicrab.py --readEntriesFast 10 crab_template.py
+./multicrab.py --readEntries 10 crab_template.py
+```
+
+When done, it will append the XML file by one line, stating the result as XML comment.
 
 For real data, it is enough to only do the fast method since real data events naturally have a weight of 1. Please make sure that the number of events you counted matches the number of events of the input dataset in DAS. You can get the unweighted number of events using this DAS query (you can execute it either in the DAS webinterface or in the command line like `dasgoclient -query "<query>"`):
 ```
