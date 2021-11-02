@@ -10,7 +10,7 @@
 
 # Differences vs RunII_102X_v2
 
-There are a few key differences with respect to the RunII_102X_V2 branch:
+There are a few key differences with respect to the RunII_102X_v2 branch:
 
 - Made to handle Legacy samples for RunII!**
 
@@ -24,7 +24,7 @@ There are a few key differences with respect to the RunII_102X_V2 branch:
 
 ## Other things of note
 
-- Ntuples made in 102X are unfortunately not compatible with this branch
+- This branch is unfortunately only very selectively (if at all) backwards-compatible with old ntuples made in 102X
 
 - Issues/TODOs of improvements: https://github.com/UHH2/UHH2/issues/1520
 
@@ -32,15 +32,13 @@ There are a few key differences with respect to the RunII_102X_V2 branch:
 
 Ntuple wish list: https://docs.google.com/spreadsheets/d/1DkIeeY35Q8RjzKNu3l-V9LHBrzx795Z_T0cJbliDxBM/
 
-Can be found here: https://docs.google.com/spreadsheets/d/1xJjL1RCMNv-GNNqJ0XKARd9SYYzJftD3--QdB3wPQyw/edit?usp=sharing
-
 # Installation
 
 Installing requires installing FastJet, SFrame, and UHH2. This is now done via one script. It is assumed that a CMS environment is available on the machine.
 
 ❗ This branch requires an EL7 machine. e.g. `naf-cms-el7.desy.de`.
 
-**Before you begin:** it is a good idea to create an empty directory, and in there run the following commands. This ensures it will not clash with any existing installations of FastJet, SFrame, & UHH2.
+**Before you begin:** it is a good idea to create an empty directory (e.g. `/nfs/dust/cms/user/<username>/uhh2-106X_v1/`), and in there run the following commands. This ensures it will not clash with any existing installations of FastJet, SFrame, & UHH2.
 
 **Also** please don't skip installing FastJet & SFrame - fresh copies are needed, otherwise you will get issues linking & compiling things.
 
