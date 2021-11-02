@@ -5,17 +5,17 @@ For analyses with the UHH2 framework, one needs ntuples in UHH2 format. Such sam
 If there are any errors or unclear parts in these instructions, please contact Andrea, Steffen, or Christopher (or edit it yourself).
 
 ### Table of contents
-1. Install CMSSW + UHH2 + SFrame
-1. Run local check
-1. Select a sample to produce
-1. Running jobs with CRAB
-    1. Job configuration
-    1. Job submission and job status checks
-    1. How to handle failed jobs
-1. After CRAB jobs are done
-    1. Create XML file
-    1. Count (weighted) events
-    1. Make the XML file available to the group
+1. [Install CMSSW + UHH2 + SFrame](#1-install-cmssw--uhh2--sframe)
+1. [Run local check](#2-run-local-check)
+1. [Select a sample to produce](#3-select-a-sample-to-produce)
+1. [Running jobs with CRAB](#4-running-jobs-with-crab)
+    1. [Job configuration](#4a-job-configuration)
+    1. [Job submission and job status checks]()#4b-job-submission-and-job-status-checks)
+    1. [How to handle failed jobs](#4c-how-to-handle-failed-jobs)
+1. [After CRAB jobs are done](#5-after-crab-jobs-are-done)
+    1. [Create XML file](#5a-create-xml-file)
+    1. [Count (weighted) events](#5b-count-weighted-events)
+    1. [Make the XML file available to the group](#5c-make-the-xml-file-available-to-the-group)
 
 # 1. Install CMSSW + UHH2 + SFrame
 
