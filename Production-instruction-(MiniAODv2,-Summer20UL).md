@@ -76,7 +76,7 @@ Please run the crab template:
 ```
 python crab_template.py
 ```
-This prints the so-called request names per dataset. Those request names are generated automatically by a function within the template. They are used to name work directories etc. but also they will be the default name of the XML file generated later on (see section 5 below). Please make sure that the request names look reasonable, containing enough information such that people later on still know which DAS dataset was used.
+This prints the so-called request names per dataset. Those request names are generated automatically by a function within the template. They are used to name work directories etc. but also they will be the default name of the XML file generated later on (see section 5 below). Please make sure that the request names look reasonable, containing enough information such that people later on can easily recognize which DAS dataset was used - albeit we will keep the "truth information" in a database (see section 5c).
 
 ## 4b. Job submission and job status checks
 
@@ -127,7 +127,7 @@ where `2750` is the requested wall clock time in minutes (default is ca. 20 hour
 
 If something doesn't work, please ask us first rather than posting on the Hypernews - it may be an easy fix, or something specific to our framework code.
 
-If you only part of the jobs finish, you may need to kill the task and submit a new one with only the missing events, with modifications to `unitsPerJob`, etc. More instructions here: [crab kill, follow-up tasks, duplicates](https://github.com/UHH2/UHH2/wiki/crab-kill,-follow-up-tasks,-duplicates)
+If only part of the jobs finish, you may need to kill the task and submit a new one with only the missing events, with modifications to `unitsPerJob`, etc. More instructions here: [crab kill, follow-up tasks, duplicates](https://github.com/UHH2/UHH2/wiki/crab-kill,-follow-up-tasks,-duplicates)
 
 # 5. After CRAB jobs are done
 
