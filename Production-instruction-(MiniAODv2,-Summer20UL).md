@@ -139,7 +139,7 @@ After all jobs are successfully done, you should create an XML file for each dat
 ```
 The resulting XML file will be called `xxx.xml`, with `xxx` being the request name. You should not rename the XML file, unless there is a specific reason to do so. As discussed earlier, the request name should be descriptive and should make clear which DAS dataset was used to avoid any confusion for other people (and for yourself).
 
-Alternatively, you can use this:
+Alternatively, you can use the pattern-matching script, which is called with the above command for all datasets behind the scenes, manually:
 ```
 ./create_dataset_xmlfile.py "/pnfs/desy.de/cms/tier2/store/group/uhh/uhh2ntuples/RunII_106X_v2/<PATH-TO-OUTPUT>/*.root" xxx.xml
 ```
