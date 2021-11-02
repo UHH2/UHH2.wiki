@@ -10,7 +10,7 @@ If there are any errors or unclear parts in these instructions, please contact A
 1. [Select a sample to produce](#3-select-a-sample-to-produce)
 1. [Running jobs with CRAB](#4-running-jobs-with-crab)
     1. [Job configuration](#4a-job-configuration)
-    1. [Job submission and job status checks]()#4b-job-submission-and-job-status-checks)
+    1. [Job submission and job status checks](#4b-job-submission-and-job-status-checks)
     1. [How to handle failed jobs](#4c-how-to-handle-failed-jobs)
 1. [After CRAB jobs are done](#5-after-crab-jobs-are-done)
     1. [Create XML file](#5a-create-xml-file)
