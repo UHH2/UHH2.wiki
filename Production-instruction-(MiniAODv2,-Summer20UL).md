@@ -48,6 +48,8 @@ cmsRun ntuplewriter_mc_UL18.py
 ```
 Inspect the output Ntuple.root file with a `TBrowser` in ROOT. Does it contain any events? Are branches filled? (Caveat: Some of the input samples given in the `ntuplewriter_*.py` script won't be found if you do not activate your voms-proxy; see section 4 below for more details on how to activate it.)
 
+ℹ️ You can type `cmsRun ntuplewriter_mc_UL18.py help` for a list of additional command line options (e.g. number of events to process).
+
 # 3. Select a sample to produce
 
 Commonly used samples, which we want to produce, are listed in [this Google Spreadsheet](https://docs.google.com/spreadsheets/d/1DkIeeY35Q8RjzKNu3l-V9LHBrzx795Z_T0cJbliDxBM/edit#gid=1768447514) (see "Data" and "SM MC" pages). Please enter your name in the "Responsible person" column, but do this before submitting any jobs to prevent multiple people producing the same sample.
