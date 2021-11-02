@@ -24,9 +24,7 @@ There are a few key differences with respect to the RunII_102X_V2 branch:
 
 ## Other things of note
 
-- Ntuples made in 102X can also be used
-
-- Please commit XML files to the 106X_**v1** branch.
+- Ntuples made in 102X are unfortunately not compatible with this branch
 
 - Issues/TODOs of improvements: https://github.com/UHH2/UHH2/issues/1520
 
@@ -134,9 +132,10 @@ The possible `year`s are:
 - `2017v1`: for 2017 Prompt data & RunIIFall17MiniAOD MC
 - `2017v2`: for 2017 ReReco Data "31Mar18" & RunIIFall17MiniAODv2 MC
 - `2018`: for 2018 data & Autumn18 MC
-- `UL16`: for Legacy 2016 data & MC ❗ This is not yet supported. Check with Robin or Andrea first.
-- `UL17`: for Legacy 2017 data & MC
-- `UL18`: for Legacy 2018 data & MC
+- `UL16preVFP`: for Ultra Legacy 2016 data & MC in the preVFP era (also called "APV" or "HIPM")
+- `UL16postVFP`: for Ultra Legacy 2016 data & MC in the postVFP era
+- `UL17`: for Ultra Legacy 2017 data & MC
+- `UL18`: for Ultra Legacy 2018 data & MC
 
 You can then simply run each script: `cmsRun ntuplewriter_<type>_<year>.py`
 
