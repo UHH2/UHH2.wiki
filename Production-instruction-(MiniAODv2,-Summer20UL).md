@@ -5,7 +5,7 @@ For analyses with the UHH2 framework, one needs ntuples in UHH2 format. Such sam
 If there are any errors or unclear parts in these instructions, please contact Andrea, Steffen, or Christopher (or edit it yourself).
 
 ### Table of contents
-1. [Install CMSSW + UHH2 + SFrame](#1-install-cmssw--uhh2--sframe)
+1. [Install CMSSW + UHH2 + SFrame](#1-install-the-framework-cmssw-sframe-fastjet-uhh2)
 1. [Run local check](#2-run-local-check)
 1. [Select a sample to produce](#3-select-a-sample-to-produce)
 1. [Running jobs with CRAB](#4-running-jobs-with-crab)
@@ -17,9 +17,27 @@ If there are any errors or unclear parts in these instructions, please contact A
     1. [Count (weighted) events](#5b-count-weighted-events)
     1. [Make the XML file available to the group](#5c-make-the-xml-file-available-to-the-group)
 
-# 1. Install CMSSW + UHH2 + SFrame
+# 1. Install the framework (CMSSW, SFrame, FastJet, UHH2)
 
-UPDATE THIS FOR v2
+You need to install the newest UHH2 branch :exclamation: `RunII_106X_v2`. This section lists all necessary steps. For more detailed instructions, you can have a look at the [installation instructions for the `RunII_106X_v1` branch](https://github.com/UHH2/UHH2/wiki/Installing,-Compiling,-Ntuples-(UL-2016,17,18-datasets-in-CMSSW_10_6_X-v1)).
+
+Make sure that you have no other UHH2/CMSSW environment active (i.e. open a clean shell). Then create a new, empty directory, e.g. `/nfs/dust/cms/user/<username>/uhh2-106X_v2/`, download the installation script to the new directory, and execute it:
+```
+wget https://raw.githubusercontent.com/UHH2/UHH2/RunII_106X_v2/scripts/install.sh
+source install.sh
+```
+(**For csh users**: use the `install.csh` script instead. **For zsh users**: `source install.sh` should work.)
+
+Immediately after running the install script, assuming you are now in CMSSW_*/src/UHH2/:
+```
+cmsenv
+cd ../../../SFrame
+source setup.sh
+make -j4
+cd ../CMSSW_*/src/UHH2
+make -j9
+```
+**NB**: each time you log back in, you need to run both `cmsenv` and `source setup.sh`.
 
 # 2. Run local check
 
