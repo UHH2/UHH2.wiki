@@ -197,4 +197,23 @@ For MC, please do both the fast and the slow counting method. Again, the number 
 
 ## 5c. Make the XML file available to the group
 
-FIXME
+Inside `UHH2/common/` you can find the `UHH2-datasets` repository. It is a git repo disconnected from the other parts of UHH2, holding all XML files of all UHH2 ntuples. Enter the directory and type
+```
+git remote -v
+```
+You will see that the remote repo `origin` is located at our central UHH2 GitHub: `https://github.com/UHH2/UHH2-datasets.git`. Please visit https://github.com/UHH2/UHH2-datasets and fork the repo if you haven't done so yet. Add your fork as another remote:
+```
+git remote add fork https://github.com/<YOUR-GITHUB-USERNAME>/UHH2-datasets.git
+```
+Now place your created XML file into the directory `UHH2-datasets/RunII_106X_v2/<year>/<data/SM/BSM>` (be careful not to overwrite existing files in the unlikely case that the same filename already exists). In addition to adding the XML files to the repo, you are also asked to update the database `UHH2-datasets/CrossSectionHelper.py` which keeps track of all the samples in the repo. The minimum information one needs to add to the database is:
+- a short name of the dataset (i.e. the key in the dictionary `__values_dict`)
+- FIXME
+- FIXME
+
+Upload your changes to your fork:
+```
+git add <THE-NEW-XML-FILES>
+git commit -m '<MEANINGFUL-MESSAGE>' # e.g. 'QCD HT-binned UL18 samples'
+git push fork
+```
+Now go to GitHub again and open a Pull Request (PR: pull the changes from your fork to the central `UHH2-datasets` repo). After the PR is merged by Matthias or another person in charge, you should do `git fetch origin` to update the local git log.
