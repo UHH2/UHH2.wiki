@@ -46,7 +46,9 @@ After successful compilation, make sure everything is working as expected with t
 cd $CMSSW_BASE$/src/UHH2/core/python/
 cmsRun ntuplewriter_mc_UL18.py
 ```
-Inspect the output Ntuple.root file with a `TBrowser` in ROOT. Does it contain any events? Are branches filled? (Caveat: Some of the input samples given in the `ntuplewriter_*.py` script won't be found if you do not activate your voms-proxy; see section 4 below for more details on how to activate it.)
+Inspect the output Ntuple.root file with a `TBrowser` in ROOT. Does it contain any events? Are branches filled?
+
+ℹ️ Caveat: Some of the input samples given in the `ntuplewriter_*.py` script won't be found if you do not activate your voms-proxy; see section 4 below for more details on how to activate it.
 
 ℹ️ You can type `cmsRun ntuplewriter_mc_UL18.py help` for a list of additional command line options (e.g. number of events to process).
 
