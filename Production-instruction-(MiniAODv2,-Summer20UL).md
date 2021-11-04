@@ -207,6 +207,11 @@ You will see that the remote repo `origin` is located at our central UHH2 GitHub
 ```
 git remote add fork https://github.com/<YOUR-GITHUB-USERNAME>/UHH2-datasets.git
 ```
+Please pull the latest changes of the central repo to your local copy:
+```
+git pull origin
+```
+
 Now place your created XML file into the directory `UHH2-datasets/RunII_106X_v2/<year>/<data/SM/BSM>` (be careful not to overwrite existing files in the unlikely case that the same filename already exists). In addition to adding the XML files to the repo, you are also asked to update the database `UHH2-datasets/CrossSectionHelper.py` which keeps track of all the samples in the repo. The minimum information one needs to add to the database is:
 - a short name of the dataset (i.e. the key in the dictionary `__values_dict`)
 - FIXME
