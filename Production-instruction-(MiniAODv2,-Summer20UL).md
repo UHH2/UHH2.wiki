@@ -219,7 +219,7 @@ Now place your created XML file into the directory `UHH2-datasets/RunII_106X_v2/
 
 Upload your changes to your fork:
 ```
-git add <THE-NEW-XML-FILES>
+git add CrossSectionHelper.py <THE-NEW-XML-FILES>
 git commit -m '<MEANINGFUL-MESSAGE>' # e.g. 'QCD HT-binned UL18 samples'
 git push fork
 ```
