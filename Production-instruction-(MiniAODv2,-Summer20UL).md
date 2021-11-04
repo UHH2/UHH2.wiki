@@ -203,13 +203,13 @@ Inside `UHH2/common/` you can find the `UHH2-datasets` repository. It is a git r
 ```
 git remote -v
 ```
-You will see that the remote repo `origin` is located at our central UHH2 GitHub: `https://github.com/UHH2/UHH2-datasets.git`. Please visit https://github.com/UHH2/UHH2-datasets and fork the repo if you haven't done so yet. Add your fork as another remote:
+You will see that the remote repo `UHH2` is located at our central UHH2 GitHub: `https://github.com/UHH2/UHH2-datasets.git`. Please visit https://github.com/UHH2/UHH2-datasets and fork the repo if you haven't done so yet. Add your fork as another remote:
 ```
 git remote add fork https://github.com/<YOUR-GITHUB-USERNAME>/UHH2-datasets.git
 ```
 Please pull the latest changes of the central repo to your local copy:
 ```
-git pull origin
+git pull UHH2
 ```
 
 Now place your created XML file into the directory `UHH2-datasets/RunII_106X_v2/<year>/<data/SM/BSM>` (be careful not to overwrite existing files in the unlikely case that the same filename already exists). In addition to adding the XML files to the repo, you are also asked to update the database `UHH2-datasets/CrossSectionHelper.py` which keeps track of all the samples in the repo. The minimum information one needs to add to the database is:
@@ -223,4 +223,4 @@ git add <THE-NEW-XML-FILES>
 git commit -m '<MEANINGFUL-MESSAGE>' # e.g. 'QCD HT-binned UL18 samples'
 git push fork
 ```
-Now go to GitHub again and open a Pull Request (PR: pull the changes from your fork to the central `UHH2-datasets` repo). After the PR is merged by Matthias or another person in charge, you should do `git fetch origin` to update the local git log.
+Now go to GitHub again and open a Pull Request (PR: pull the changes from your fork to the central `UHH2-datasets` repo). After the PR is merged by Matthias or another person in charge, you should do `git fetch UHH2` to update the local git log.
