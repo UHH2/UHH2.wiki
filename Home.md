@@ -47,7 +47,7 @@ A history of all branches/tags:
 
 - `RunII_106X_v1`: building upon 102X, development branch to handle Ultra-Legacy ("UL") datasets 
 
-- `RunII_106X_v2`: for UL ntuple production and analyses (building upon 106X_v1)
+- `RunII_106X_v2`: for UL ntuple production and analyses, using MiniAODv2 UL samples (building upon 106X_v1)
 
 
 ❗️ Please look through the links in the sidebar
