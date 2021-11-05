@@ -16,7 +16,7 @@ There are a few key differences with respect to the RunII_102X_v2 branch:
 
 ## Who needs this
 
-- In general, everybody who does an analysis of the Run-2 data
+- In general, everybody who does an analysis of the Run-2 data. This branch is designed to handle the MiniAODv2 UL samples
 
 ## Other things of note
 
