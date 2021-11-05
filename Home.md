@@ -9,7 +9,7 @@ In the menu on the right you can find wiki pages for installation/compiling and 
 > :heavy_exclamation_mark: 
 > For new analyses *not* using ultra-legacy, we recommend to **use the RunII_102X_v2 branch**.
 >
-> For analyses using ultra-legacy, use the RunII_106X_v1 branch.
+> For analyses using ultra-legacy, use the RunII_106X_v2 branch.
 
 A history of all branches/tags:
 
@@ -45,7 +45,10 @@ A history of all branches/tags:
 
 - `RunII_102X_v2`: update of the 102X_v1 branch, adding in new DeepAK8 training to handle 2016v3/17/18 samples. 
 
-- `RunII_106X_v1`: building upon 102X, designed to handle Ultra-Legacy ("UL") datasets 
+- `RunII_106X_v1`: building upon 102X, development branch to handle Ultra-Legacy ("UL") datasets 
+
+- `RunII_106X_v2`: for UL ntuple production and analyses (building upon 106X_v1)
+
 
 ❗️ Please look through the links in the sidebar
 
