@@ -16,11 +16,7 @@ There are a few key differences with respect to the RunII_102X_v2 branch:
 
 ## Who needs this
 
-- For the moment is for development and JER, Puppi, Top tagging analysis.
-
-- Can be used for normal data analysis, but it's not recommended yet.
-
-- Check with Robin or Andrea in case of doubts.
+- In general, everybody who does an analysis of the Run-2 data
 
 ## Other things of note
 
@@ -38,14 +34,14 @@ Installing requires installing FastJet, SFrame, and UHH2. This is now done via o
 
 ❗ This branch requires an EL7 machine. e.g. `naf-cms-el7.desy.de`.
 
-**Before you begin:** it is a good idea to create an empty directory (e.g. `/nfs/dust/cms/user/<username>/uhh2-106X_v1/`), and in there run the following commands. This ensures it will not clash with any existing installations of FastJet, SFrame, & UHH2.
+**Before you begin:** it is a good idea to create an empty directory (e.g. `/nfs/dust/cms/user/<username>/uhh2-106X_v2/`), and in there run the following commands. This ensures it will not clash with any existing installations of FastJet, SFrame, & UHH2.
 
 **Also** please don't skip installing FastJet & SFrame - fresh copies are needed, otherwise you will get issues linking & compiling things.
 
 Download the installation script from GitHub and execute it:
 
 ```
-wget https://raw.githubusercontent.com/UHH2/UHH2/RunII_106X_v1/scripts/install.sh
+wget https://raw.githubusercontent.com/UHH2/UHH2/RunII_106X_v2/scripts/install.sh
 source install.sh
 ```
 
@@ -125,11 +121,6 @@ In order to facilitate this, we now use a generic function, `generate_process(..
 
 The possible `year`s are:
 
-- `2016v2`: for 2016 MiniAODv2 / 03Feb2017 data
-- `2016v3`: for 2016 MiniAODv3 / rereco data
-- `2017v1`: for 2017 Prompt data & RunIIFall17MiniAOD MC
-- `2017v2`: for 2017 ReReco Data "31Mar18" & RunIIFall17MiniAODv2 MC
-- `2018`: for 2018 data & Autumn18 MC
 - `UL16preVFP`: for Ultra Legacy 2016 data & MC in the preVFP era (also called "APV" or "HIPM")
 - `UL16postVFP`: for Ultra Legacy 2016 data & MC in the postVFP era
 - `UL17`: for Ultra Legacy 2017 data & MC
@@ -164,7 +155,7 @@ A brief explainer of what is in each jet collection:
 | **Substructure/interesting variables** | None                             | PUPPI multiplicities, DeepFlavour      | DeepFlavour                                                             | PUPPI multiplicities, DeepFlavour                                       | DeepFlavour, DeepBoostedJetTags (i.e. DeepJet), Nsubjettiness (tau_1,2,3,4, groomed & ungroomed), Energy correlation functions (N=2,3 * beta=1,2, groomed only)  | PUPPI multiplicities, DeepFlavour, DeepBoostedJetTags (i.e. DeepJet), Nsubjettiness (tau_1,2,3,4, groomed & ungroomed), Energy correlation functions (N=2,3 * beta=1,2, groomed only) |
 | **Other notes**                        | Is just slimmedJets from MiniAOD | slimmedJetsPuppi from MiniAOD + extras | Reclustered with low pT threshold (10 GeV), especially for JERC studies | Reclustered with low pT threshold (10 GeV), especially for JERC studies | Reclustered AK8 CHS jets with groomed subjets, higher pT threshold (150 GeV). Main jet kinematics are **ungroomed**. Designed for boosted/high pT jet studies.             | Reclustered AK8 PUPPI jets with groomed subjets, higher pT threshold (150 GeV). Main jet kinematics are **ungroomed**. Designed for boosted/high pT jet studies.                                |
 
-**NB** DeepCSV, combinedSecondaryVertices, and combinedSecondaryVerticesMVA are only valid on CHS jets - BTV POG don't support PUPPI jets (as of last edit). For all jets we take those values from MiniAOD - these may or may not be sensible or valid. For 2016v2 datasets, we recalculate those values ourselves, since they were not in MiniAOD originally.
+**NB** DeepCSV only valid on CHS jets - BTV POG don't support PUPPI jets (as of last edit). For all jets we take those values from MiniAOD - these may or may not be sensible or valid.
 
 
 # GenJet Collections
