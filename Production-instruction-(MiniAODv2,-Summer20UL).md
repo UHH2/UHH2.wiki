@@ -19,7 +19,7 @@ If there are any errors or unclear parts in these instructions, please contact A
 
 # 1. Install the framework (CMSSW, SFrame, FastJet, UHH2)
 
-You need to install the newest UHH2 branch :exclamation: `RunII_106X_v2`. This section lists all necessary steps. For more detailed instructions, you can have a look at the [installation instructions for the `RunII_106X_v1` branch](https://github.com/UHH2/UHH2/wiki/Installing,-Compiling,-Ntuples-(UL-2016,17,18-datasets-in-CMSSW_10_6_X-v1)) (the instructions are basically the same across branches; just replace the `v1` with `v2`).
+You need to install the newest UHH2 branch :exclamation: `RunII_106X_v2`. This section lists all necessary steps. For more detailed instructions, you can have a look at the [installation instructions for the `RunII_106X_v2` branch](https://github.com/UHH2/UHH2/wiki/Installing,-Compiling,-Ntuples-(UL-2016,17,18-datasets-in-CMSSW_10_6_X-v2)).
 
 Make sure that you have no other UHH2/CMSSW environment active (i.e. open a clean shell). Then create a new, empty directory, e.g. `/nfs/dust/cms/user/<username>/uhh2-106X-v2/`, download the installation script to the new directory, and execute it:
 ```
