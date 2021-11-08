@@ -1,4 +1,4 @@
-For analyses with the UHH2 framework, one needs ntuples in UHH2 format. Such samples can be produced following the steps described below. The instructions are written for the UHH2:RunII_106X_v2 branch, but the workflow is generally the same for older/later branches.
+For analyses with the UHH2 framework, one needs ntuples in UHH2 format. Such samples can be produced following the steps described below. The instructions are written for the `RunII_106X_v2` branch, but the workflow is generally the same for older/later branches.
 
 **Please read everything from the beginning to the end before you start!**
 
