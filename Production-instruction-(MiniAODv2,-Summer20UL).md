@@ -170,7 +170,7 @@ Alternatively, you can use the pattern-matching script, which is called with the
 
 You now must count the number of events in all the produced ntuples. Generally, you need to distinguish between the actual **number of events** and the **sum of event weights**. You can count with
 ```
-cd $CMSSW_BASE$/src/UHH2/scripts/crab/
+cd $CMSSW_BASE/src/UHH2/scripts/crab/
 python readaMCatNloEntries.py 10 xxx.xml <FAST-METHOD>
 ```
 where 10 refers to the number of CPU threads used in parallel for the counting. :warning: Please be respectful to other users on the machine and adjust this number accordingly! Replace `<FAST-METHOD>` with either `True` or `False`:
