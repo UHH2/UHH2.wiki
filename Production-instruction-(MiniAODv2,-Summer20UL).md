@@ -43,7 +43,7 @@ make -j9
 
 After successful compilation, make sure everything is working as expected with the following command:
 ```
-cd $CMSSW_BASE$/src/UHH2/core/python/
+cd $CMSSW_BASE/src/UHH2/core/python/
 cmsRun ntuplewriter_mc_UL18.py
 ```
 Inspect the output `Ntuple.root` file with a `TBrowser` in ROOT. Does it contain any events? Are branches filled?
