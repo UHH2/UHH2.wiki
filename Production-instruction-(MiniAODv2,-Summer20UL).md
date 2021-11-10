@@ -68,6 +68,7 @@ We produce our ntuples using the [CRAB3](https://twiki.cern.ch/twiki/bin/view/CM
 
 Make sure you can use CRAB commands and you have a valid grid proxy:
 ```
+source /cvmfs/grid.desy.de/etc/profile.d/grid-ui-env.sh # enables grid commands (cf. login message of naf-cms)
 source /cvmfs/cms.cern.ch/crab3/crab.sh
 voms-proxy-init -voms cms --valid 79:00
 ```
