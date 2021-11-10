@@ -66,9 +66,12 @@ For Run II Ultra Legacy, there is [this PdmV overview page](https://twiki.cern.c
 
 We produce our ntuples using the [CRAB3](https://twiki.cern.ch/twiki/bin/view/CMSPublic/SWGuideCrab) software (**C**MS **R**emote **A**nalysis **B**uilder). It takes the datasets chosen in the previous step, runs the UHH2 ntuple generator on them, using nodes of the [Worldwide LHC Computing Grid](https://twiki.cern.ch/twiki/bin/view/LCG/WebHome), and transfers the output to the Tier-2 storage at DESY ("dCache", mounted at `/pnfs/desy.de/cms/`).
 
+Enable grid commands:
+```
+source /cvmfs/grid.desy.de/etc/profile.d/grid-ui-env.sh
+```
 Make sure you can use CRAB commands and you have a valid grid proxy:
 ```
-source /cvmfs/grid.desy.de/etc/profile.d/grid-ui-env.sh # enables grid commands (cf. login message of naf-cms)
 source /cvmfs/cms.cern.ch/crab3/crab.sh
 voms-proxy-init -voms cms --valid 79:00
 ```
