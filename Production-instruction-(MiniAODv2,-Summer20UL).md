@@ -223,6 +223,9 @@ Now place your created XML file into the directory `UHH2-datasets/RunII_106X_v2/
 - `XmlValues`: the path to the XML file (beginning with `RunII_106X_v2/...`) and the original DAS sample name (`XmlSource` fields)
 - if applicable, also provide the branching ratio (`BRValues`) - only really needed for TTbar and SingleTop samples (for e.g. DYJetsToLL and WJetsToLNu, the branching ratio is already accounted for in the cross section)
 
+⚠️ You can always give fields ending with `_13TeV` or `_<year>`; if a `_13TeV` field is given, that one will be used and not the year-dependent fields (so, it does not make sense to provide both).
+⚠️ Please stick to the given formatting (and use spaces, not tabs)! Else, maintaining the database becomes a hassle!
+
 Upload your changes to your fork:
 ```
 git add CrossSectionHelper.py <THE-NEW-XML-FILES>
