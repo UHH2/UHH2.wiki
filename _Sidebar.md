@@ -4,6 +4,7 @@
   - **10_6_X, UL16/17/18**
     - [Installing, Compiling and Ntuples (UL 2016,17,18 datasets in CMSSW_10_6_X v2)](Installing,-Compiling,-Ntuples-(UL-2016,17,18-datasets-in-CMSSW_10_6_X-v2))
     - [Production instruction (MiniAODv2)](Production-instruction-(MiniAODv2,-Summer20UL))
+    - [Cross sections from GenXSecAnalyzer](https://github.com/UHH2/UHH2/wiki/How-to-use-GenXSecAnalyzer)
   - **10_2_X, 2016/17/18**
     - [Installing, Compiling and Ntuples (RunII 2016,17,18 datasets in CMSSW_10_2_X v2)](Installing,-Compiling,-Ntuples-(RunII-2016,17,18-datasets-in-CMSSW_10_2_X-v2))
     - [Installing, Compiling and Ntuples (RunII 2016,17,18 datasets in CMSSW_10_2_X v1)](Installing,-Compiling,-Ntuples-(RunII-2016,17,-18-datasets-in-CMSSW_10_2_X-v1))
