@@ -10,6 +10,8 @@ Login to lxplus:
 ssh cern-username@lxplus7.cern.ch
 ```
 
+⚠️ You need to make sure to have your `.pem` files for the grid proxy setup in your `.globus` directory here on lxplus as well!
+
 Create a new empty directory, e.g. `genprod`:
 
 ```
