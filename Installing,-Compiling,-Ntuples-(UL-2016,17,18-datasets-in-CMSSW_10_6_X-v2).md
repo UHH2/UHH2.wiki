@@ -33,6 +33,7 @@ Ntuple wish list: https://docs.google.com/spreadsheets/d/1DkIeeY35Q8RjzKNu3l-V9L
 Installing requires installing FastJet, SFrame, and UHH2. This is now done via one script. It is assumed that a CMS environment is available on the machine.
 
 ❗ This branch requires an EL7 machine. e.g. `naf-cms-el7.desy.de`.
+❗ In order for the GitHub repo cloning in the install script to work `git config --global user.name <user_name>` needs to be set.
 
 **Before you begin:** it is a good idea to create an empty directory (e.g. `/nfs/dust/cms/user/<username>/uhh2-106X_v2/`), and in there run the following commands. This ensures it will not clash with any existing installations of FastJet, SFrame, & UHH2.
 
