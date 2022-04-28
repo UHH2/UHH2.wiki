@@ -1,10 +1,12 @@
 **Work in progress**
 
 So far, UHH2 ntuples only include genparticles (in `event.genparticles`) with the following statusses:
+
 * 21 (initial state, matrix element)
 * 22 (intermediate state, matrix element)
 * 23 (final state, matrix element)
 * 1 (status of particles that will be included in genparticles list if a `core/python/ntuplewriter_mc_*_leadingjetConstits.py` PSet has been used to generate the ntuple)
+
 The first three are official status ids from Pythia, see [1].
 
 # Particle level objects
@@ -39,10 +41,17 @@ To be expanded...
 # References
 
 [1] https://pythia.org/latest-manual/ParticleProperties.html
+
 [2] https://cds.cern.ch/record/2267573/files/NOTE2017_004.pdf **(read this!)**
+
 [3] https://github.com/cms-sw/cmssw/blob/CMSSW_8_0_X/GeneratorInterface/RivetInterface/python/particleLevel_cfi.py (caveat: old CMSSW version!)
+
 [4] https://github.com/cms-sw/cmssw/blob/CMSSW_8_0_X/GeneratorInterface/RivetInterface/interface/RivetAnalysis.h#L71-L160 (caveat: old CMSSW version!)
+
 [5] https://github.com/cms-sw/cmssw/blob/CMSSW_8_0_X/GeneratorInterface/RivetInterface/plugins/ParticleLevelProducer.cc (caveat: old CMSSW version!)
+
 [6] https://gitlab.cern.ch/cms-gen/Rivet/blob/master/GEN/src/ParticleLevelProducerTemplate.cc
+
 [7] https://pdg.lbl.gov/2021/reviews/rpp2021-rev-monte-carlo-numbering.pdf
+
 [8] https://github.com/cms-sw/cmssw/blob/master/TopQuarkAnalysis/TopEventProducers/python/producers/TopDecaySubset_cfi.py
