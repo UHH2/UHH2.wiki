@@ -25,16 +25,16 @@ An easy way to have access to these objects in our ntuples would be to add the o
 
 According to [7] (page 5), some numbers are reserved for MC-interal use, so users can define custom particle ids alongside the offical PDG ids. The following numbers are free to use: 81-100, 901-930, 998-999, 1901-1930, 2901-2930, and 3901-3930. For the objects that come out of the ParticleLevelProducer, we will use the following custom particle ids (**proposal**):
 
-* dressed electrons: 911 (-911 for anti-electrons)
-* electron neutrinos: 912 / -912
-* dressed muons: 913 (-913 for anti-muons)
-* muon neutrinos: 914 / -914
-* _dressed taus: 915 (-915 for anti-taus) (are taus a thing on particle level?????)_
-* _tau neutrinos: 916 / -916_
+* prompt dressed electrons: 911 (-911 for anti-electrons)
+* prompt electron neutrinos: 912 / -912
+* prompt dressed muons: 913 (-913 for anti-muons)
+* prompt muon neutrinos: 914 / -914
+* _prompt dressed taus: 915 (-915 for anti-taus) (are taus a thing on particle level?????)_
+* _prompt tau neutrinos: 916 / -916_
 * AK4 jets: 901 (set `m_hadronFlavor = 5` if ghost B hadron clustered into it, else `m_hadronFlavor = 0`; `m_hadronFlavor` is member of `GenParticle`'s parent class `FlavorParticle`)
 * AK8 jets: 902
 * MET: 930
-* Photons: 922
+* prompt photons: 922
 
 # Parton level objects
 
