@@ -1,5 +1,3 @@
-_This is a WiP page that will be completed later this week. If there are any comments or suggestions what to add in the meantime, let me know!_
-
 This page documents what one needs to do in case crab jobs keep failing, and follow-up jobs are not able to fix the issue. The instructions given here are meant only as a last resort, and should only be used in case the first two steps have been tried and failed:
 
 * [Production instruction (MiniAODv2, Summer20UL)](https://github.com/UHH2/UHH2/wiki/Production-instruction-(MiniAODv2,-Summer20UL))
