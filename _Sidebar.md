@@ -27,6 +27,7 @@
 
 - **Analysis info**
   - [crab kill, follow-up tasks, duplicates](crab-kill,-follow-up-tasks,-duplicates)
+  - [Running failing crab jobs locally](Running-failing-crab-jobs-locally)
   - [Checking & Reprocessing of missing ntuples](Checking-&-Reprocessing-of-missing-ntuples)
   - [Creating & using luminosity ROOT file in SFrame](Creating-&-using-luminosity-ROOT-file-in-SFrame)
   - [Finding a MINIAOD file from an ntuple event](Finding-a-MINIAOD-file-from-an-ntuple-event)
